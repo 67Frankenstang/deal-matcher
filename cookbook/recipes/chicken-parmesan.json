@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "id": "chicken-parmesan",
+  "title": "Chicken parmesan",
+  "subtitle": "Panko-Parmesan cutlets pan-fried in cast iron, topped with marinara and mozzarella",
+  "sources": [
+    {
+      "name": "The Pioneer Woman",
+      "author": "Josh Miller",
+      "url": "",
+      "role": "adapted from",
+      "note": "Air Fryer Chicken Parmesan, updated January 26, 2024. Web address not confirmed."
+    },
+    {
+      "name": "DeWayne",
+      "author": "",
+      "url": "",
+      "role": "reference",
+      "note": "Cornstarch in the dredge and pan-frying in cast iron are DeWayne's changes, replacing the air fryer"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Cup-to-gram conversions for flour, panko and Parmesan"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "chicken",
+    "dinner",
+    "Italian"
+  ],
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "presets": [
+    2,
+    4,
+    8
+  ],
+  "facts": [
+    {
+      "label": "Prep",
+      "text": "10 min"
+    },
+    {
+      "label": "Cook",
+      "text": "3–4 min per side in cast iron, to 165°F"
+    },
+    {
+      "label": "Pan",
+      "text": "cast-iron skillet"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Chicken",
+      "items": [
+        {
+          "id": "chicken",
+          "name": "Chicken cutlets",
+          "short": "chicken cutlets",
+          "kind": "count",
+          "qty": 4,
+          "name_one": "Chicken cutlet",
+          "prep": "2 boneless skinless breasts, halved horizontally, or 4 store-bought cutlets"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Ground black pepper",
+          "short": "ground black pepper",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Dredge",
+      "items": [
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "short": "all-purpose flour",
+          "kind": "dry",
+          "qty": 40,
+          "unit": "g",
+          "ref": "⅓ cup",
+          "est": true
+        },
+        {
+          "id": "cornstarch",
+          "name": "Cornstarch",
+          "short": "cornstarch",
+          "kind": "small",
+          "qty": 2,
+          "unit": "tsp",
+          "prep": "DeWayne's addition"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic powder",
+          "short": "garlic powder",
+          "kind": "small",
+          "qty": 2,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Egg",
+      "items": [
+        {
+          "id": "eggs",
+          "name": "Large eggs, lightly beaten",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 2,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Large egg, lightly beaten"
+        }
+      ]
+    },
+    {
+      "name": "Crumb coating",
+      "items": [
+        {
+          "id": "panko",
+          "name": "Panko breadcrumbs",
+          "short": "panko breadcrumbs",
+          "kind": "dry",
+          "qty": 25,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": true
+        },
+        {
+          "id": "parm",
+          "name": "Finely ground Parmesan",
+          "short": "finely ground Parmesan",
+          "kind": "dry",
+          "qty": 50,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": true,
+          "prep": "The fine, powdery store-bought kind sticks best"
+        },
+        {
+          "id": "italian",
+          "name": "Italian seasoning",
+          "short": "Italian seasoning",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        }
+      ]
+    },
+    {
+      "name": "For frying",
+      "items": [
+        {
+          "id": "oil",
+          "name": "Canola oil",
+          "short": "canola oil",
+          "kind": "note",
+          "text": "about ¼ inch of",
+          "prep": "⚠ No amount given. ¼ inch is an estimate; use enough to come partway up the cutlets."
+        }
+      ]
+    },
+    {
+      "name": "Topping",
+      "items": [
+        {
+          "id": "marinara",
+          "name": "Marinara sauce",
+          "short": "marinara sauce",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "cup",
+          "prep": "About 2 Tbsp per cutlet; the source lists 1 cup"
+        },
+        {
+          "id": "mozz",
+          "name": "Mozzarella slices",
+          "short": "mozzarella slices",
+          "kind": "count",
+          "qty": 4,
+          "name_one": "Mozzarella slice",
+          "prep": "About 4 oz in all"
+        },
+        {
+          "id": "basil",
+          "name": "Fresh basil, chopped",
+          "short": "chopped fresh basil",
+          "kind": "note",
+          "text": "some",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Season both sides of {chicken} with {salt} and {pepper}.",
+    "Set out three shallow bowls. In the first, stir {flour} together with {cornstarch} and {garlic}. In the second, put {eggs}. In the third, mix {panko} with {parm} and {italian}.",
+    "Working one piece at a time, coat the chicken in the flour mix, dip it in the egg, then press it firmly into the panko mix until covered. Do the same with every piece.",
+    "Pour {oil} into a cast-iron skillet and heat over medium to medium-high until it shimmers.",
+    "Fry the cutlets in a single layer without crowding the pan, working in batches if needed, 3–4 minutes per side. They're done when they're golden and an instant-read thermometer in the thickest part reads 165°F, the safe temperature for poultry. Rest them briefly on a rack.",
+    "Heat the broiler. Pour off most of the oil and put the cutlets back in the skillet. Spoon about 2 Tbsp marinara over each cutlet (the source lists {marinara} in all, so there's extra for serving), and lay {mozz} on top, one per cutlet. Broil 2–3 minutes, watching closely, until the cheese is bubbly and browned. ⚠ The source finished the cheese in the air fryer; broiling in the cast iron is a substitute.",
+    "Scatter {basil} over the top and serve."
+  ],
+  "notes": [
+    {
+      "title": "Changes from the source",
+      "text": "\"Air fryer\" is dropped from the title. 2 tsp cornstarch is added to the flour. The cutlets are pan-fried in canola oil in cast iron instead of air-fried at 375°F, and cooked to 165°F."
+    },
+    {
+      "title": "Parmesan",
+      "text": "The source's tip: finely ground, store-bought Parmesan works best because it's light and powdery and sticks to the cutlets."
+    },
+    {
+      "title": "No broiler",
+      "text": "Alternatively, cover the skillet off the heat for a few minutes until the cheese melts."
+    }
+  ],
+  "scaling": {
+    "note": "Fry in batches so the pan isn't crowded. Time and the 165°F target don't change with batch size. Add oil between batches if it runs low."
+  },
+  "photos": [],
+  "log": []
+}
