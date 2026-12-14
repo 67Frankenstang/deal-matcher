@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family Cookbook</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="A family cookbook web app that reads each recipe from its own JSON file. Pick a recipe, change the servings, and every ingredient and step rescales, with weights in grams and liquids by volume. Each recipe has a photo strip and a kitchen log where people add how it turned out, suggestions and pictures. Green and cream recipe-card layout that prints cleanly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141a12);--ink:light-dark(#1c2218,#e9eee4);--mute:light-dark(#5b6555,#a7b2a0);--band:light-dark(#2f4a2a,#22351f);--bandink:#f1f6ea;--acc:light-dark(#9a7b1c,#d9b84f);--rule:light-dark(#dfe5da,#2e3a2a);--chip:light-dark(#eef3ea,#1d261a);--head:light-dark(#2f4a2a,#bcd5a8);--gold:#e6cf7a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.1;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:var(--bandink);padding:22px 0 20px}
+header a.back{color:inherit;font-size:15px;opacity:.9;text-decoration:none;display:inline-block;padding:6px 0;margin-bottom:4px}
+header a.back:hover{text-decoration:underline}
+header h1{font-size:clamp(32px,6vw,48px)}
+header .sub{font-family:Spectral,serif;font-style:italic;opacity:.88;margin-top:4px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:15px}
+.meta b{color:var(--gold)}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.ctl button{min-width:46px;height:46px;border-radius:10px;border:1px solid #ffffff55;background:#ffffff14;font-weight:600;padding:0 12px;cursor:pointer}
+.ctl button.on{background:var(--gold);color:#1c2218;border-color:var(--gold)}
+.ctl output{font:700 24px Spectral,serif;min-width:2.2em;text-align:center}
+.ctl .lbl{font-size:15px;opacity:.9}
+.ctl .gap{flex:1 1 20px}
+</style>
+<header><div class="wrap" id="head"><h1>Family Cookbook</h1></div></header>
+
+<style>
+main{padding:22px 0 40px}
+.msg{color:var(--mute);padding:20px 0}
+/* list */
+.find{width:100%;height:48px;border-radius:10px;border:1px solid var(--rule);background:var(--bg);padding:0 14px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+a.card{display:block;border:1px solid var(--rule);border-radius:12px;padding:16px;text-decoration:none;color:inherit;background:var(--chip)}
+a.card:hover{border-color:var(--acc)}
+a.card .thumb{width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;margin-bottom:12px}
+a.card h3{font-size:22px;color:var(--head)}
+a.card p{margin:6px 0 10px;font-size:15px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--rule);border-radius:99px;padding:1px 9px;margin:0 4px 4px 0;background:var(--bg)}
+.tag.st{border-color:var(--acc);color:var(--acc);font-weight:700}
+/* recipe */
+.warn{background:var(--chip);border-left:4px solid var(--acc);padding:10px 14px;border-radius:0 8px 8px 0;font-size:15px;margin:0 0 18px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px}
+@media(max-width:680px){.cols{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:25px;color:var(--head);margin:0 0 8px}
+.grp{font-size:13px;font-weight:700;color:var(--mute);margin:14px 0 2px}
+ul.ing{list-style:none;padding:0;margin:0}
+ul.ing li{display:grid;grid-template-columns:28px 6.4em minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--rule);align-items:start}
+ul.ing input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--acc)}
+ul.ing .q{font-weight:700;font-variant-numeric:tabular-nums}
+ul.ing small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+ul.ing li.done .q,ul.ing li.done .n{opacity:.45;text-decoration:line-through}
+.est{color:var(--acc);font-weight:700;font-size:13px}
+ol.steps{padding-left:1.4em;margin:0}
+ol.steps li{margin:0 0 12px;padding-left:4px}
+ol.steps li::marker{font:700 18px Spectral,serif;color:var(--acc)}
+ol.steps b{white-space:nowrap}
+.note{background:var(--chip);border-left:4px solid var(--acc);padding:10px 14px;border-radius:0 8px 8px 0;font-size:15px;margin:12px 0}
+section.blk{margin-top:30px}
+.src{color:var(--mute);font-size:13px;margin-top:26px;line-height:1.45}
+</style>
+<style>
+/* photos */
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip figure{margin:0;flex:0 0 auto;width:min(62vw,230px);scroll-snap-align:start}
+.strip img{width:100%;height:300px;object-fit:cover;border-radius:10px;display:block;background:var(--chip)}
+.strip figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.empty{color:var(--mute);font-size:15px;border:1px dashed var(--rule);border-radius:10px;padding:14px}
+/* log */
+.entry{border:1px solid var(--rule);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.entry .who{font-size:14px;color:var(--mute);margin-bottom:4px}
+.entry .who b{color:var(--ink)}
+.entry img{max-width:220px;width:100%;border-radius:8px;margin-top:8px;display:block}
+.entry.pending{border-style:dashed;border-color:var(--acc)}
+.entry .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{min-height:44px;border-radius:10px;border:1px solid var(--rule);background:var(--chip);padding:0 14px;font-weight:600;cursor:pointer}
+.btn.pri{background:var(--band);color:var(--bandink);border-color:var(--band)}
+form.add{border:1px solid var(--rule);border-radius:12px;padding:14px;margin-top:14px;display:grid;gap:10px}
+form.add label{font-size:14px;font-weight:600;display:grid;gap:4px}
+form.add input[type=text],form.add select,form.add textarea{border:1px solid var(--rule);border-radius:8px;background:var(--bg);padding:10px;width:100%}
+form.add textarea{min-height:90px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.hint{font-size:13px;color:var(--mute)}
+.srcrow{padding:10px 0;border-bottom:1px solid var(--rule)}
+.srcrow .role{font-size:13px;font-weight:700;color:var(--mute)}
+.srcrow a{color:var(--head);overflow-wrap:anywhere;display:inline-block;padding:6px 0}
+header .sub a{color:inherit}
+#sendbox{width:100%;min-height:120px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);padding:10px;font:13px/1.4 ui-monospace,monospace;margin-top:8px}
+</style>
+<main class="wrap" id="app"><p class="msg">Loading recipes…</p></main>
+
+<style>
+@media print{
+ :root{color-scheme:light}
+ body{background:#fff;color:#000;font-size:11.5pt}
+ header{background:#fff;color:#000;border-bottom:2px solid #000;padding:0 0 8px}
+ .meta b{color:#000}
+ .ctl,.back,form.add,.acts,ul.ing input,.noprint{display:none!important}
+ ul.ing li{grid-template-columns:6.4em 1fr}
+ h2{color:#000!important}
+ .note,.warn{background:#fff;border-left-color:#000}
+ .est{color:#000}
+ .wrap{max-width:none;padding:0}
+ .cols{grid-template-columns:1fr 1.15fr!important;gap:18px}
+ @page{margin:0.5in}
+}
+</style>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+let book={cookbook:"Family Cookbook",keeper:"",recipes:[]},recipes={},cur=null,serv=0,lock=null;
+
+/* ---------- number formatting: the house rules live here ---------- */
+const TSP={tsp:1,Tbsp:3,cup:48};
+const FR=[[0,""],[.125,"⅛"],[.25,"¼"],[1/3,"⅓"],[.5,"½"],[2/3,"⅔"],[.75,"¾"],[.875,"⅞"],[1,""]];
+function frac(x){let w=Math.floor(x),r=x-w,b=FR[0];for(const f of FR)if(Math.abs(f[0]-r)<Math.abs(b[0]-r))b=f;if(b[0]===1){w++;b=FR[0]}return ((w?w:"")+(w&&b[1]?" ":"")+b[1])||"0"}
+function fv(x){const w=Math.floor(x),r=x-w;let b=FR[0];for(const f of FR)if(Math.abs(f[0]-r)<Math.abs(b[0]-r))b=f;return w+b[0]}
+function vol(t){ // t is teaspoons
+ if(t>=12){const c=t/48;if(t>=48||Math.abs(fv(c)-c)/c<=0.04)return frac(c)+(c>1.06?" cups":" cup")}
+ if(t>=3){const tb=Math.floor(t/3+0.07),r=t-3*tb;if(Math.abs(r)<0.2)return tb+" Tbsp";if(Math.abs(r-1.5)<0.2)return (tb?tb:"")+"½ Tbsp";return tb+" Tbsp + "+frac(r)+" tsp"}
+ return frac(t)+" tsp"}
+const gr=g=>g>=2000?(Math.round(g/100)/10)+" kg":g<10?(Math.round(g*2)/2)+" g":Math.round(g)+" g";
+const ml=t=>{const m=t*4.93;return (m<20?Math.round(m):Math.round(m/5)*5)+" ml"};
+function qty(it,k){ // -> {q, sub}
+ const sub=[];
+ if(it.kind==="note")return{q:it.text||"",sub};
+ if(it.kind==="dry"){if(it.ref&&k===1)sub.push(it.ref);return{q:gr(it.qty*k),sub}}
+ if(it.kind==="count"){const h=x=>it.grams_each?x:Math.max(0.5,Math.round(x*2)/2),n=h(it.qty*k),near=x=>Math.abs(x-Math.round(x))<0.06,f=x=>near(x)?String(Math.round(x)):frac(x);
+  if(!near(n)&&it.grams_each)sub.push("≈ "+Math.round(n*it.grams_each)+" g"+(it.grams_label?" "+it.grams_label:""));
+  return{q:f(n)+(it.qty_max?"–"+f(h(it.qty_max*k)):""),sub,one:!it.qty_max&&n<=1.06}}
+ if(it.unit==="ml"){const m=it.qty*k;return{q:(k===1||m<20?Math.round(m):Math.round(m/5)*5)+" ml",sub}}
+ const t=it.qty*(TSP[it.unit]||1)*k;let q=vol(t);
+ if(it.qty_max){const hi=vol(it.qty_max*(TSP[it.unit]||1)*k),u=q.split(" ").pop();q=(hi.endsWith(" "+u)&&q.split(" ").length===2&&hi.split(" ").length===2?q.split(" ")[0]:q)+"–"+hi}
+ if(it.kind==="wet"&&t>=3)sub.push(ml(t));
+ if(it.packet){const p=Math.round(t/it.packet*4)/4;sub.push((k===1?"":"≈ ")+p+(p===1?" packet":" packets"))}
+ return{q,sub}}
+function derived(d,k){const v=d.base*k;if(d.round==="g")return Math.round(v)+" g";return String(Math.max(d.min||0,Math.round(v)))}
+function fill(text,r,k){ // escape first, then swap {id} for the scaled amount
+ return esc(text).replace(/\{([a-z0-9_-]+)\}/gi,(m,id)=>{
+  for(const g of r.groups)for(const it of g.items)if(it.id===id){const o=qty(it,k),q=o.q;let n=it.short||it.name.toLowerCase();if(o.one)n=it.short_one||n.replace(/s$/,"");return "<b>"+esc(q)+"</b> "+esc(n)}
+  const d=(r.derived||[]).find(x=>x.id===id);return d?"<b>"+esc(derived(d,k))+"</b>":m})}
+
+/* ---------- list view ---------- */
+function showList(){
+ cur=null;releaseLock();document.title=book.cookbook;
+ $("head").innerHTML=`<h1>${esc(book.cookbook)}</h1><div class="sub">${Object.keys(recipes).length} recipes · weights in grams, liquids by volume</div>`;
+ $("app").innerHTML=`<input class="find" id="find" type="search" placeholder="Search by name or tag" aria-label="Search recipes"><div class="cards" id="cards"></div>`;
+ const draw=()=>{const f=$("find").value.trim().toLowerCase();
+  const list=book.recipes.map(id=>recipes[id]).filter(r=>r&&(!f||(r.title+" "+(r.tags||[]).join(" ")).toLowerCase().includes(f)));
+  $("cards").innerHTML=list.length?list.map(r=>`<a class="card" href="#${esc(r.id)}">${(r.photos||[])[0]?`<img class="thumb" src="${esc(r.photos[0].file)}" alt="" loading="lazy">`:""}<h3>${esc(r.title)}</h3><p>${esc(r.subtitle||"")}</p><span class="tag st">${esc(r.status||"")}</span>${(r.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}<p style="margin:8px 0 0">${r.yield.label?esc(r.yield.label)+" "+esc(r.yield.amount):"Makes "+esc(r.yield.amount)+" "+esc(r.yield.unit)} · ${(r.log||[]).length} notes · ${(r.photos||[]).length} photos</p></a>`).join(""):`<p class="msg">No recipe matches that search.</p>`};
+ $("find").addEventListener("input",draw);draw()}
+
+/* ---------- recipe view ---------- */
+function showRecipe(r){
+ cur=r;document.title=r.title+" · "+book.cookbook;
+ const saved=store.get("cookbook.serv."+r.id,0);serv=saved>0&&saved<=200?saved:r.yield.amount;
+ const isWeb=u=>/^https?:\/\//.test(u||"");
+ const m=(r.sources||[]).find(x=>x.role!=="reference"),nm=m?(isWeb(m.url)?`<a href="${esc(m.url)}" target="_blank" rel="noopener"><i>${esc(m.name)}</i></a>`:`<i>${esc(m.name)}</i>`):"";
+ const src=m?`${esc(m.role)} ${nm}${m.author?" ("+esc(m.author)+")":""}`:"";
+ $("head").innerHTML=`<a class="back" href="#">← All recipes</a><h1>${esc(r.title)}</h1>
+ <div class="sub">${esc(r.subtitle||"")}${src?" · "+src:""}</div>
+ <div class="meta"><span>${r.yield.label?esc(r.yield.label)+' <b id="mServ"></b>':'Makes <b id="mServ"></b> '+esc(r.yield.unit)}</span>${(r.facts||[]).map(f=>`<span>${esc(f.label)} <b>${esc(f.text)}</b></span>`).join("")}</div>
+ <div class="ctl"><span class="lbl">${esc(r.yield.label||r.yield.unit[0].toUpperCase()+r.yield.unit.slice(1))}</span>
+  <button id="dn" aria-label="Fewer">−</button><output id="sv" aria-live="polite"></output><button id="up" aria-label="More">+</button>
+  <span id="presets">${(r.presets||[]).map(v=>`<button data-v="${v}">${v}</button>`).join(" ")}</span>
+  <span class="gap"></span><button id="cook" hidden aria-pressed="false">Keep screen on</button></div>`;
+ $("app").innerHTML=`<div id="warn"></div>
+ <div class="cols"><section><h2>Ingredients</h2><div id="ings"></div></section>
+ <section><h2>Method</h2><ol class="steps" id="steps"></ol><div id="notes"></div></section></div>
+ <section class="blk"><h2>Photos</h2><div id="photos"></div></section>
+ <section class="blk"><h2>Kitchen log</h2><div id="log"></div>
+  <form class="add noprint" id="add"><h3 style="font-size:20px">Add a note or photo</h3>
+   <div class="row2"><label>Your name<input type="text" id="fBy" maxlength="40" required></label>
+   <label>Kind<select id="fType"><option value="outcome">How it turned out</option><option value="suggestion">Suggestion</option></select></label></div>
+   <label>Note<textarea id="fText" maxlength="1200" required></textarea></label>
+   <label>Photo (optional)<input type="file" id="fPhoto" accept="image/*"></label>
+   <div><button class="btn pri" type="submit">Save note</button></div>
+   <p class="hint" id="fMsg">A new note is saved on this device first. Send it to ${esc(book.keeper||"the cookbook keeper")} so it can be added for the whole family.</p>
+  </form></section>
+ <section class="blk"><h2>Sources</h2><div id="srcs"></div></section>
+ <p class="src">Amounts marked <span class="est">est.</span> are gram weights converted from a cup measure, so weigh them and adjust once you have baked it. Recipe file: recipes/${esc(r.id)}.json</p>`;
+ $("fBy").value=store.get("cookbook.name","");
+ $("dn").onclick=()=>{if(serv>1){serv--;render()}};
+ $("up").onclick=()=>{if(serv<200){serv++;render()}};
+ $("presets").onclick=e=>{const v=e.target.dataset&&e.target.dataset.v;if(v){serv=+v;render()}};
+ $("ings").onchange=e=>{if(e.target.type==="checkbox")e.target.closest("li").classList.toggle("done",e.target.checked)};
+ $("add").onsubmit=addNote;
+ $("log").onclick=logClick;
+ if("wakeLock" in navigator){$("cook").hidden=false;$("cook").onclick=toggleLock}
+ render();drawPhotos();drawLog();drawSources();window.scrollTo(0,0)}
+function drawSources(){
+ const list=cur.sources||[],isWeb=u=>/^https?:\/\//.test(u||"");
+ $("srcs").innerHTML=list.length?list.map(s=>`<div class="srcrow"><div class="role">${esc(s.role||"source")}</div><b>${esc(s.name)}</b>${s.author?" · "+esc(s.author):""}${s.note?`<div class="hint">${esc(s.note)}</div>`:""}${isWeb(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\/(www\.)?/,""))}</a>`:""}</div>`).join(""):`<div class="empty">No source recorded.</div>`}
+
+function render(){
+ const r=cur,k=serv/r.yield.amount;
+ $("sv").textContent=serv;$("mServ").textContent=serv;
+ const checked=new Set([...document.querySelectorAll("#ings input:checked")].map(i=>i.dataset.id));
+ $("ings").innerHTML=r.groups.map(g=>`<div class="grp">${esc(g.name)}</div><ul class="ing">`+g.items.map(it=>{
+  const o=qty(it,k),q=o.q,sub=o.sub,nm=o.one&&it.name_one?it.name_one:it.name;if(it.prep)sub.push(it.prep);const on=checked.has(it.id);
+  return `<li class="${on?"done":""}"><input type="checkbox" data-id="${esc(it.id)}" ${on?"checked":""} aria-label="Got ${esc(it.name)}"><span class="q">${esc(q)}</span><span class="n">${esc(nm)}${it.est?' <span class="est">est.</span>':""}${sub.length?`<small>${esc(sub.join(" · "))}</small>`:""}</span></li>`}).join("")+"</ul>").join("");
+ $("steps").innerHTML=r.steps.map(s=>`<li>${fill(s,r,k)}</li>`).join("");
+ $("notes").innerHTML=(r.notes||[]).map(n=>`<div class="note"><b>${esc(n.title)}.</b> ${fill(n.text,r,k)}</div>`).join("");
+ $("warn").innerHTML=k!==1&&r.scaling&&r.scaling.note?`<div class="warn"><b>Scaled to ${Math.round(k*100)/100}× the tested batch.</b> ${esc(r.scaling.note)}</div>`:"";
+ document.querySelectorAll("#presets button").forEach(b=>b.classList.toggle("on",+b.dataset.v===serv));
+ store.set("cookbook.serv."+r.id,serv)}
+
+/* ---------- photos and kitchen log ---------- */
+const pendKey=()=>"cookbook.pending."+cur.id;
+const pending=()=>store.get(pendKey(),[]);
+function drawPhotos(){
+ const r=cur,all=[...(r.photos||[]).map(p=>({src:p.file,cap:[p.caption,p.by,p.date].filter(Boolean).join(" · ")})),
+  ...(r.log||[]).filter(e=>e.photo).map(e=>({src:e.photo,cap:[e.by,e.date].filter(Boolean).join(" · ")})),
+  ...pending().filter(e=>e.photo).map(e=>({src:e.photo,cap:e.by+" · on this device only"}))];
+ $("photos").innerHTML=all.length?`<div class="strip">${all.map(p=>`<figure><img src="${esc(p.src)}" alt="${esc(p.cap||r.title)}" loading="lazy"><figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div>`:`<div class="empty">No photos yet. Add one with a note below.</div>`}
+const kind=t=>t==="suggestion"?"Suggestion":"How it turned out";
+function drawLog(){
+ const r=cur,pub=(r.log||[]).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")),pen=pending();
+ const one=(e,i,p)=>`<div class="entry${p?" pending":""}"><div class="who"><b>${esc(e.by)}</b> · ${esc(e.date)} · ${kind(e.type)}${p?" · <b>on this device only</b>":""}</div><div>${esc(e.text)}</div>${e.photo?`<img src="${esc(e.photo)}" alt="Photo from ${esc(e.by)}">`:""}${p?`<div class="acts"><button class="btn pri" data-send="${i}">Send to ${esc(book.keeper||"keeper")}</button><button class="btn" data-del="${i}">Remove</button></div>`:""}</div>`;
+ $("log").innerHTML=(pen.map((e,i)=>one(e,i,true)).join("")+pub.map(e=>one(e,0,false)).join(""))||`<div class="empty">No notes yet. Be the first to say how it turned out.</div>`}
+function shrink(file){return new Promise(res=>{const img=new Image(),u=URL.createObjectURL(file);
+ img.onload=()=>{const m=900,s=Math.min(1,m/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL("image/jpeg",0.72))};
+ img.onerror=()=>{URL.revokeObjectURL(u);res("")};img.src=u})}
+async function addNote(ev){
+ ev.preventDefault();const by=$("fBy").value.trim(),text=$("fText").value.trim();if(!by||!text)return;
+ const f=$("fPhoto").files[0],photo=f?await shrink(f):"";
+ const d=new Date(),date=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+ const list=pending();list.unshift({date,by,type:$("fType").value,text,photo});
+ const ok=store.set(pendKey(),list)||(list[0].photo="",store.set(pendKey(),list));
+ store.set("cookbook.name",by);
+ $("fMsg").textContent=ok?"Saved on this device. Use Send so it can be added for everyone.":"This browser would not save the note. Copy your text before leaving the page.";
+ if(ok){$("fText").value="";$("fPhoto").value=""}
+ drawLog();drawPhotos()}
+function message(e){const j={date:e.date,by:e.by,type:e.type,text:e.text,photo:e.photo?"photos/"+cur.id+"/"+e.date+"-"+e.by.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".jpg":""};
+ return `Cookbook note for "${cur.title}"\nFrom ${e.by} on ${e.date} (${kind(e.type)}):\n${e.text}\n${e.photo?"\nPhoto attached or sent with this message.\n":""}\nLine for recipes/${cur.id}.json, in "log":\n${JSON.stringify(j)}`}
+async function logClick(ev){
+ const t=ev.target,list=pending();
+ if(t.dataset.del!=null){list.splice(+t.dataset.del,1);store.set(pendKey(),list);drawLog();drawPhotos();return}
+ if(t.dataset.send==null)return;
+ const e=list[+t.dataset.send],text=message(e);let how="";
+ try{ if(navigator.share){const data={title:"Cookbook note",text};
+   if(e.photo&&navigator.canShare){const blob=await(await fetch(e.photo)).blob(),file=new File([blob],"cookbook-photo.jpg",{type:"image/jpeg"});if(navigator.canShare({files:[file]}))data.files=[file]}
+   await navigator.share(data);how="shared"}}catch(err){if(err&&err.name==="AbortError")return}
+ if(!how){try{await navigator.clipboard.writeText(text);how="copied"}catch(err){}}
+ const box=t.closest(".entry");let out=box.querySelector("#sendbox");
+ if(!out){out=document.createElement("textarea");out.id="sendbox";out.readOnly=true;box.appendChild(out)}
+ out.value=text;
+ let tip=box.querySelector(".hint");if(!tip){tip=document.createElement("p");tip.className="hint";box.appendChild(tip)}
+ tip.textContent=how==="shared"?"Handed to your share sheet.":how==="copied"?"Copied. Paste it into a text or email"+(e.photo?", and send the photo with it.":"."):"Select the text above, copy it, and send it by text or email"+(e.photo?", along with the photo.":".")}
+
+/* ---------- keep screen on ---------- */
+async function toggleLock(){
+ if(lock){releaseLock();return}
+ try{lock=await navigator.wakeLock.request("screen");lock.addEventListener("release",()=>{lock=null;btn()});}catch(e){lock=null}
+ btn()}
+function releaseLock(){if(lock){try{lock.release()}catch(e){}lock=null}btn()}
+function btn(){const b=$("cook");if(b){b.classList.toggle("on",!!lock);b.setAttribute("aria-pressed",String(!!lock));b.textContent=lock?"Screen stays on":"Keep screen on"}}
+document.addEventListener("visibilitychange",()=>{const b=$("cook");if(document.visibilityState==="visible"&&b&&b.dataset.want==="1"&&!lock)toggleLock()});
+document.addEventListener("click",e=>{if(e.target.id==="cook")setTimeout(()=>{e.target.dataset.want=lock?"1":"0"},300)});
+
+/* ---------- load ---------- */
+function route(){const id=location.hash.replace(/^#/,"");if(id&&recipes[id])showRecipe(recipes[id]);else showList()}
+async function load(){
+ try{
+  book=await(await fetch("recipes/index.json")).json();
+  const got=await Promise.all(book.recipes.map(id=>fetch("recipes/"+id+".json").then(r=>r.json()).catch(()=>null)));
+  got.forEach(r=>{if(r&&r.id)recipes[r.id]=r});
+  route();window.addEventListener("hashchange",route);
+ }catch(e){$("app").innerHTML=`<p class="msg">The recipe files could not be loaded. This page has to be opened from a web server such as GitHub Pages, not straight from a folder.</p>`}}
+load();
+}
+</script>
+</body>
+</html>
