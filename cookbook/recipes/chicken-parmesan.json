@@ -7,9 +7,9 @@
     {
       "name": "The Pioneer Woman",
       "author": "Josh Miller",
-      "url": "",
+      "url": "https://www.thepioneerwoman.com/food-cooking/recipes/a39476632/air-fryer-chicken-parmesan-recipe/",
       "role": "adapted from",
-      "note": "Air Fryer Chicken Parmesan, updated January 26, 2024. Web address not confirmed."
+      "note": "Original recipe: Air Fryer Chicken Parmesan, updated January 26, 2024"
     },
     {
       "name": "DeWayne",
@@ -24,6 +24,27 @@
       "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
       "role": "reference",
       "note": "Cup-to-gram conversions for flour, panko and Parmesan"
+    },
+    {
+      "name": "Alpha Foodie",
+      "author": "",
+      "url": "https://www.alphafoodie.com/wprm_print/chicken-parmesan",
+      "role": "reference",
+      "note": "Pan-fried version: broil 3–5 min, or bake at 450°F about 10 min to melt the cheese"
+    },
+    {
+      "name": "Once Upon a Chef",
+      "author": "Jennifer Segal",
+      "url": "https://onceuponachef.com/recipes/easy-chicken-parmesan.html",
+      "role": "reference",
+      "note": "Pan-fry check: about ⅛ inch of oil, 2–3 min per side, broil 1–2 min"
+    },
+    {
+      "name": "Food Network Kitchen",
+      "author": "",
+      "url": "https://www.foodnetwork.com/fnk/recipes/chicken-parmesan-7151348",
+      "role": "reference",
+      "note": "Oil depth check: a little more than halfway up the cutlets"
     }
   ],
   "status": "testing",
@@ -176,7 +197,7 @@
           "short": "canola oil",
           "kind": "note",
           "text": "about ¼ inch of",
-          "prep": "⚠ No amount given. ¼ inch is an estimate; use enough to come partway up the cutlets."
+          "prep": "⚠ The source gives no amount. ¼ inch is an estimate; comparable pan-fried recipes use anywhere from ⅛ inch to halfway up the cutlets."
         }
       ]
     },
@@ -219,7 +240,7 @@
     "Working one piece at a time, coat the chicken in the flour mix, dip it in the egg, then press it firmly into the panko mix until covered. Do the same with every piece.",
     "Pour {oil} into a cast-iron skillet and heat over medium to medium-high until it shimmers.",
     "Fry the cutlets in a single layer without crowding the pan, working in batches if needed, 3–4 minutes per side. They're done when they're golden and an instant-read thermometer in the thickest part reads 165°F, the safe temperature for poultry. Rest them briefly on a rack.",
-    "Pour off most of the oil and put the cutlets back in the skillet. Spoon about 2 Tbsp marinara over each cutlet (the source lists {marinara} in all, so there's extra for serving), and lay {mozz} on top, one per cutlet. Melt the cheese any of three ways: broil 2–3 minutes, watching closely, until bubbly and browned; cover the skillet off the heat for a few minutes until melted; or bake in the skillet until melted. ⚠ The source melted the cheese in the air fryer, so all three are substitutes. Its bake time and temperature are not given; about 5 minutes at 400°F is an estimate.",
+    "Pour off most of the oil and put the cutlets back in the skillet. Spoon about 2 Tbsp marinara over each cutlet (the source lists {marinara} in all, so there's extra for serving), and lay {mozz} on top, one per cutlet. Melt the cheese any of three ways: broil 2–3 minutes, watching closely, until bubbly and browned; cover the skillet off the heat for a few minutes until melted; or bake in the skillet at 450°F until melted, about 10 minutes. ⚠ The source melted the cheese in the air fryer, so all three are substitutes.",
     "Scatter {basil} over the top and serve."
   ],
   "notes": [
@@ -230,6 +251,10 @@
     {
       "title": "Parmesan",
       "text": "The source's tip: finely ground, store-bought Parmesan works best because it's light and powdery and sticks to the cutlets."
+    },
+    {
+      "title": "Cheese finishes compared",
+      "text": "Broiling is fastest and browns the cheese. Baking at 450°F takes about 10 minutes, per a comparable pan-fried recipe. Covering the skillet melts the cheese without an oven, but the trapped steam softens the crust, so uncover as soon as it melts."
     }
   ],
   "scaling": {
