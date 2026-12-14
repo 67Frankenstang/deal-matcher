@@ -27,7 +27,8 @@ List every source under `"sources"`. Use role `adapted from` for the original re
 
 ## Photos and the kitchen log
 - Put photos in `photos/<id>/` and list them under `"photos"`.
-- A note from the page arrives as one JSON line. Paste it into that recipe's `"log"` list.
+- Shared notes: create a GitHub issue for the recipe and put its number in `notes_issue`. Comments on that issue show on the recipe page, photos included. Leave it at 0 for none.
+- Without `notes_issue`, a note from the page arrives as one JSON line to paste into that recipe's `log` list.
 
 ## Publish
 Repo Settings → Pages → deploy from the main branch root. Open the site from the Pages URL; it will not load straight from a folder.
