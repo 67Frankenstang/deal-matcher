@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "grilled-tilapia-with-garlic-aioli",
+  "title": "Grilled tilapia with garlic aioli",
+  "subtitle": "Cajun-and-Old-Bay seasoned tilapia grilled fast and served with a cold lemony garlic aioli",
+  "sources": [
+    {
+      "name": "Food.com",
+      "author": "Sageca",
+      "url": "https://www.food.com/recipe/grilled-tilapia-208470",
+      "role": "adapted from",
+      "note": "Original recipe"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "seafood",
+    "grilling",
+    "dinner"
+  ],
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "presets": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "facts": [
+    {
+      "label": "Ready",
+      "text": "about 15 min"
+    },
+    {
+      "label": "Grill",
+      "text": "medium-high · 4–5 min, turning once"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Fish",
+      "items": [
+        {
+          "id": "tilapia",
+          "name": "Tilapia fillets",
+          "short": "tilapia fillets",
+          "kind": "dry",
+          "qty": 907,
+          "unit": "g",
+          "ref": "2 lb",
+          "est": false
+        }
+      ]
+    },
+    {
+      "name": "Seasoning",
+      "items": [
+        {
+          "id": "oil",
+          "name": "Olive oil",
+          "short": "olive oil",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "cajun",
+          "name": "Cajun seasoning",
+          "short": "Cajun seasoning",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "oldbay",
+          "name": "Old Bay Seasoning",
+          "short": "Old Bay Seasoning",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Garlic aioli",
+      "items": [
+        {
+          "id": "mayo",
+          "name": "Mayonnaise",
+          "short": "mayonnaise",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "cup"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic cloves, minced",
+          "short": "minced garlic cloves",
+          "kind": "count",
+          "qty": 6,
+          "name_one": "Garlic clove, minced"
+        },
+        {
+          "id": "lemon",
+          "name": "Lemon juice",
+          "short": "lemon juice",
+          "kind": "wet",
+          "qty": 1.5,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "dijon",
+          "name": "Dijon mustard",
+          "short": "Dijon mustard",
+          "kind": "wet",
+          "qty": 1.5,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "tarragon",
+          "name": "Dried tarragon",
+          "short": "dried tarragon",
+          "kind": "small",
+          "qty": 0.75,
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Make the aioli first so it can chill. In a bowl, stir together {mayo}, {garlic}, {lemon}, {dijon} and {tarragon}. Cover and refrigerate until you're ready to serve.",
+    "Heat the grill to medium-high.",
+    "Rub {oil} over both sides of {tilapia}.",
+    "Sprinkle the fillets with {cajun} and {oldbay}.",
+    "Grill the fillets over medium-high heat for about 4–5 minutes, turning once. ⚠ The source says about 4–5 minutes, turning once, and doesn't say whether that is per side or total. Thin fillets may be done in that time total; cook until the fish is opaque and flakes easily.",
+    "Serve the tilapia hot with the chilled aioli."
+  ],
+  "notes": [
+    {
+      "title": "Serving",
+      "text": "The source author served it with boiled new potatoes and green beans to dip in the aioli."
+    },
+    {
+      "title": "Swaps",
+      "text": "The author uses low-fat mayonnaise and says any seasoning blend works."
+    },
+    {
+      "title": "Other fish",
+      "text": "The source says it also works for cod, monkfish, scallops and sole. Cook time will vary with thickness."
+    }
+  ],
+  "scaling": {
+    "note": "Grill time and temperature don't change with batch size. Grill in batches if the grates get crowded."
+  },
+  "photos": [],
+  "log": []
+}
