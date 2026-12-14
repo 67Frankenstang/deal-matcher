@@ -10,6 +10,13 @@
       "url": "https://www.christinascucina.com/wprm_print/perfect-yeast-doughnuts",
       "role": "adapted from",
       "note": "Original recipe, print version"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Teaspoon equivalent for the yeast"
     }
   ],
   "status": "testing",
@@ -75,7 +82,10 @@
           "short": "yeast",
           "kind": "dry",
           "qty": 5,
-          "unit": "g"
+          "unit": "g",
+          "ref": "about 1¾ tsp",
+          "est": true,
+          "prep": "King Arthur lists 2 tsp instant yeast at 6 g"
         },
         {
           "id": "csugar",
@@ -174,11 +184,11 @@
     "Cover and let rise until at least doubled, 1–2 hours depending on the yeast and the room.",
     "Knead the dough lightly on a floured counter and divide it in half. Keep one half covered so it doesn't form a skin. Roll the other to about ½ inch thick.",
     "Cut rings with a 3-inch round cutter and a 1-inch cutter for the holes, or use a doughnut cutter. Keep the holes.",
-    "Divide the covered half into {balls} equal pieces and roll each into a smooth ball.",
-    "Set every doughnut on its own square of parchment on a baking sheet. Warm the oven for 1 minute only, with a timer, then turn it off. Put the trays in with a jug of just-boiled water so the steam stops a skin forming. Let rise until doubled.",
+    "Set the rings and the holes on their own squares of parchment on a baking sheet. Warm the oven for 1 minute only, setting a timer, then turn it off. Put the tray in the oven with a jug of just-boiled water, so the steam keeps a skin from forming.",
+    "Divide the covered half of the dough into quarters, then cut each quarter in half to make {balls} equal pieces. Roll each into a smooth ball and set each on its own parchment square on a baking sheet. Put them in the oven with the rings and let everything rise until doubled.",
     "Heat {oil} to about 350°F (180°C). Without a thermometer, test with a doughnut hole: if it doesn't fry at once the oil is too cold, and if it browns at once the oil is too hot.",
     "Lower each doughnut in on its paper. Turn it as soon as the underside is golden, and drain on paper towels when both sides are done.",
-    "When cool, roll in {csugar}. To fill, push a skewer into the center to make a hole and pipe in room-temperature jam or slightly warmed chocolate hazelnut spread. For cream, split the doughnut and pipe it in just before serving."
+    "When cool, roll in {csugar}. To fill, push a skewer into the center to make a hole and pipe in room-temperature jam or slightly warmed chocolate hazelnut spread. For cream, see the note below."
   ],
   "notes": [
     {
@@ -194,8 +204,12 @@
       "text": "Prep, rise and fry times are the author's minimum estimates."
     },
     {
-      "title": "⚠ Gap in the saved copy",
-      "text": "The ball-shaping instruction was cut off mid-sentence in the saved file, so the two steps about shaping and proofing are a reconstruction. Check them against the original."
+      "title": "Bread machine",
+      "text": "Put {water}, {buttermilk}, {egg} (beaten) and {butter} in the bread machine pan. Add the weighed {flour}, {sugar} and {salt}, make a small dip in the top and add {yeast}, then run the dough setting. Then shape and fry from step 5 on."
+    },
+    {
+      "title": "Filling with cream",
+      "text": "With an iSi whipper or a piping bag, fill split doughnuts just before serving."
     }
   ],
   "scaling": {

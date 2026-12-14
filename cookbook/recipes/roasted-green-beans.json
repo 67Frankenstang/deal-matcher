@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "id": "roasted-green-beans",
+  "title": "Roasted green beans",
+  "subtitle": "Green beans roasted hot on a sheet pan until crisp-tender and spotted golden",
+  "sources": [
+    {
+      "name": "Allrecipes",
+      "author": "samanathon",
+      "url": "https://www.allrecipes.com/recipe/229349/roasted-green-beans/",
+      "role": "adapted from",
+      "note": "Original recipe"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "vegetables",
+    "side dish"
+  ],
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "presets": [
+    2,
+    4,
+    8
+  ],
+  "facts": [
+    {
+      "label": "Prep",
+      "text": "10 min"
+    },
+    {
+      "label": "Roast",
+      "text": "400°F · 15–25 min"
+    },
+    {
+      "label": "Pan",
+      "text": "rimmed baking sheet"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "beans",
+          "name": "Fresh green beans, trimmed",
+          "short": "green beans",
+          "kind": "dry",
+          "qty": 907,
+          "unit": "g",
+          "ref": "2 lb",
+          "est": false,
+          "prep": "Converted from the source's 2 lb"
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "salt",
+          "name": "Kosher salt",
+          "short": "kosher salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Freshly ground black pepper",
+          "short": "freshly ground black pepper",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "oil",
+          "name": "Olive oil",
+          "short": "olive oil",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "Tbsp",
+          "prep": "or as needed"
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "pans",
+      "base": 1,
+      "round": "int",
+      "min": 1
+    }
+  ],
+  "steps": [
+    "Heat the oven to 400°F.",
+    "Rinse {beans} and pat them dry. Spread them on a rimmed baking sheet ({pans} for this batch).",
+    "Drizzle with {oil}, season with {salt} and {pepper}, and toss with your hands to coat. Spread the beans in a single layer.",
+    "Roast until crisp-tender, slightly shriveled and spotted golden, 15–25 minutes."
+  ],
+  "notes": [
+    {
+      "title": "Single layer",
+      "text": "Tip: crowded beans steam instead of browning. If they don't fit in one layer, use a second sheet."
+    }
+  ],
+  "scaling": {
+    "note": "Plan on about 2 lb of beans per sheet. Oven temperature and time stay the same."
+  },
+  "photos": [],
+  "log": []
+}
