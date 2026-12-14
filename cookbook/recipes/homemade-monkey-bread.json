@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "id": "homemade-monkey-bread",
+  "title": "Homemade monkey bread",
+  "subtitle": "Pull-apart cinnamon-sugar dough balls in a Bundt pan, finished with a buttery brown sugar glaze",
+  "sources": [
+    {
+      "name": "Red Star Yeast",
+      "author": "Sally McKenney (Sally's Baking Addiction)",
+      "url": "https://redstaryeast.com/recipes/homemade-monkey-bread-cinnamon-roll-bites/",
+      "role": "adapted from",
+      "note": "Original recipe"
+    },
+    {
+      "name": "Sally's Baking Addiction",
+      "author": "Sally McKenney",
+      "url": "https://sallysbakingaddiction.com/homemade-monkey-bread-aka-cinnamon-roll-bites/",
+      "role": "reference",
+      "note": "The author's own post of the same recipe"
+    },
+    {
+      "name": "DeWayne",
+      "author": "",
+      "url": "",
+      "role": "reference",
+      "note": "Top glaze is DeWayne's change, replacing the source's powdered-sugar icing"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Gram weights for DeWayne's glaze"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "bread",
+    "breakfast",
+    "baking"
+  ],
+  "yield": {
+    "amount": 12,
+    "unit": "servings"
+  },
+  "presets": [
+    12,
+    24
+  ],
+  "facts": [
+    {
+      "label": "Prep",
+      "text": "about 40 min, plus 2–2½ hr rising"
+    },
+    {
+      "label": "Bake",
+      "text": "350°F · 35–45 min, lower rack"
+    },
+    {
+      "label": "Pan",
+      "text": "10–12 cup Bundt pan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Dough",
+      "items": [
+        {
+          "id": "milk",
+          "name": "Whole milk, warmed to 110°F",
+          "short": "milk",
+          "kind": "wet",
+          "qty": 1.5,
+          "unit": "cup"
+        },
+        {
+          "id": "yeast",
+          "name": "Instant yeast (Red Star Platinum, or active dry)",
+          "short": "instant yeast",
+          "kind": "small",
+          "qty": 2.25,
+          "unit": "tsp",
+          "packet": 2.25,
+          "prep": "7 g, one packet. Active dry works but rises a little slower."
+        },
+        {
+          "id": "sugar",
+          "name": "Granulated sugar",
+          "short": "granulated sugar",
+          "kind": "dry",
+          "qty": 50,
+          "unit": "g",
+          "ref": "¼ cup",
+          "est": false
+        },
+        {
+          "id": "eggs",
+          "name": "Large eggs",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 2,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Large egg"
+        },
+        {
+          "id": "butter",
+          "name": "Unsalted butter, melted and slightly cooled",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 70,
+          "unit": "g",
+          "ref": "5 Tbsp",
+          "est": false
+        },
+        {
+          "id": "salt",
+          "name": "Table salt",
+          "short": "table salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "flour",
+          "name": "All-purpose flour, spooned and leveled",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 625,
+          "unit": "g",
+          "ref": "5 cups",
+          "est": false
+        }
+      ]
+    },
+    {
+      "name": "Coating",
+      "items": [
+        {
+          "id": "dipbutter",
+          "name": "Unsalted butter, melted, for dipping",
+          "short": "melted butter for dipping",
+          "kind": "dry",
+          "qty": 115,
+          "unit": "g",
+          "ref": "½ cup / 1 stick",
+          "est": false
+        },
+        {
+          "id": "coatsugar",
+          "name": "Granulated sugar",
+          "short": "granulated sugar",
+          "kind": "dry",
+          "qty": 250,
+          "unit": "g",
+          "ref": "1¼ cups",
+          "est": false
+        },
+        {
+          "id": "cinnamon",
+          "name": "Ground cinnamon",
+          "short": "ground cinnamon",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        }
+      ]
+    },
+    {
+      "name": "Brown sugar sauce · before baking",
+      "items": [
+        {
+          "id": "sbutter",
+          "name": "Unsalted butter, melted",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 60,
+          "unit": "g",
+          "ref": "4 Tbsp",
+          "est": false
+        },
+        {
+          "id": "sbrown",
+          "name": "Packed light or dark brown sugar",
+          "short": "brown sugar",
+          "kind": "dry",
+          "qty": 130,
+          "unit": "g",
+          "ref": "⅔ cup",
+          "est": false
+        },
+        {
+          "id": "svanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Glaze · DeWayne's",
+      "items": [
+        {
+          "id": "gbutter",
+          "name": "Unsalted butter",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 57,
+          "unit": "g",
+          "ref": "4 Tbsp",
+          "est": true
+        },
+        {
+          "id": "gbrown",
+          "name": "Packed brown sugar",
+          "short": "brown sugar",
+          "kind": "dry",
+          "qty": 71,
+          "unit": "g",
+          "ref": "⅓ cup",
+          "est": true,
+          "prep": "From King Arthur's 213 g per packed cup"
+        },
+        {
+          "id": "gvanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "pans",
+      "base": 1,
+      "round": "int",
+      "min": 1
+    },
+    {
+      "id": "balls",
+      "base": 42,
+      "round": "int",
+      "min": 1
+    }
+  ],
+  "steps": [
+    "In the bowl of a stand mixer, whisk {milk}, {yeast} and {sugar}. Cover and leave it for 5 minutes until it looks foamy.",
+    "Add {eggs}, {butter}, {salt} and about a fifth of {flour} (1 cup at the base size). Beat on low for 30 seconds, scrape down the bowl, then add the rest of the flour. Beat on medium for about 2 minutes, until the dough pulls away from the sides. Without a mixer, a wooden spoon will do the job with some effort.",
+    "Knead for 2 more minutes in the mixer, or 2 minutes by hand on a lightly floured counter.",
+    "Grease a large bowl, turn the dough in it to coat, and cover. Let it rise in a fairly warm spot until doubled, 1–2 hours. The source author's dough takes about 2 hours on the counter.",
+    "Grease a 10–12 cup Bundt pan generously, {pans} for this batch. Nonstick spray works best.",
+    "Put {dipbutter} in one bowl. Stir {coatsugar} and {cinnamon} together in another.",
+    "Punch the dough down and roll small pieces into balls about 1¼ inches across. You need about {balls} of them, so keep them small. Dip each in the butter, roll it well in the cinnamon sugar, and layer it in the pan. Mix more cinnamon sugar if you run short. Cover and rest 20 minutes while the balls puff a little.",
+    "Move an oven rack to a lower position and heat the oven to 350°F, so the top doesn't burn.",
+    "Melt {sbutter} and whisk in {sbrown} and {svanilla}. Pour it evenly over the dough balls.",
+    "Bake 35–45 minutes, until golden on top. If it browns too fast, tent it loosely with foil. Cool in the pan 5–10 minutes, then turn it out onto a large plate.",
+    "For the glaze, melt {gbutter} with {gbrown} and {gvanilla} in a small saucepan, stirring, and bring it to a gentle boil. Take it off the heat and pour it over the top of the turned-out bread. This replaces the source's icing.",
+    "Serve warm. Pull the balls apart or slice."
+  ],
+  "notes": [
+    {
+      "title": "Glaze change",
+      "text": "This top glaze is DeWayne's change. It replaces the source's powdered-sugar icing; none of the icing ingredients are used."
+    },
+    {
+      "title": "Storing",
+      "text": "Best the same day. Covered, it keeps 1 day at room temperature or up to 4 days in the fridge."
+    },
+    {
+      "title": "Overnight",
+      "text": "Make the dough through the kneading step, cover tightly and refrigerate up to about 15 hours. At least 3 hours before serving, let it rise covered on the counter for 1–2 hours, then carry on from greasing the pan."
+    },
+    {
+      "title": "Freezing",
+      "text": "After the first rise, punch the dough down and roll it into balls without coating. Chill them on a sheet for 30 minutes so they don't stick, then freeze in a bag up to 3 months. Thaw in the fridge or on the counter, then coat and continue."
+    }
+  ],
+  "scaling": {
+    "note": "Use one 10–12 cup Bundt pan per 12-serving batch and bake each separately. Oven temperature and time stay the same."
+  },
+  "photos": [],
+  "log": []
+}
