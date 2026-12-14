@@ -25,11 +25,11 @@ A `wet` item may use `ml` when the source gives millilitres. `yield.label` repla
 ## Sources
 List every source under `"sources"`. Use role `adapted from` for the original recipe and `reference` for anything else you drew on. A web `url` becomes a link; leave it empty for a book.
 
-## Photos and the kitchen log
-- Put photos in `photos/<id>/` and list them under `"photos"`.
-- Shared notes: create a GitHub issue for the recipe and put its number in `notes_issue`. Comments on that issue show on the recipe page, photos included. Leave it at 0 for none.
-- Status and votes: on that same issue, the label `family-approved` or `testing` sets the recipe's status, and thumbs-up and thumbs-down reactions on the first post are the family vote. With no label, the `status` in the recipe file is used.
-- Without `notes_issue`, a note from the page arrives as one JSON line to paste into that recipe's `log` list.
+## Photos, notes and status
+- Recipe photos go in `photos/<id>/` and are listed under `"photos"`.
+- Family notes: the form on each recipe sends the note to a Google Sheet through the web app address in `notes_api` (in `recipes/index.json`). A note shows on the site once its Approved box is ticked. The script is in `notes-backend/Code.gs`.
+- The Recipes tab of that sheet sets each recipe's status. Votes come from approved notes.
+- With `notes_api` empty, notes stay on the visitor's device.
 
 ## Publish
 Repo Settings → Pages → deploy from the main branch root. Open the site from the Pages URL; it will not load straight from a folder.
