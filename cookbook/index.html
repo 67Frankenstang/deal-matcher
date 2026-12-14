@@ -51,6 +51,7 @@ a.card h3{font-size:22px;color:var(--head)}
 a.card p{margin:6px 0 10px;font-size:15px;color:var(--mute)}
 .tag{display:inline-block;font-size:13px;border:1px solid var(--rule);border-radius:99px;padding:1px 9px;margin:0 4px 4px 0;background:var(--bg)}
 .tag.st{border-color:var(--acc);color:var(--acc);font-weight:700}
+.tag.st.ok{border-color:var(--head);color:var(--head)}
 /* recipe */
 .warn{background:var(--chip);border-left:4px solid var(--acc);padding:10px 14px;border-radius:0 8px 8px 0;font-size:15px;margin:0 0 18px}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px}
@@ -168,7 +169,7 @@ function showList(){
  $("app").innerHTML=`<input class="find" id="find" type="search" placeholder="Search by name or tag" aria-label="Search recipes"><div class="cards" id="cards"></div>`;
  const draw=()=>{const f=$("find").value.trim().toLowerCase();
   const list=book.recipes.map(id=>recipes[id]).filter(r=>r&&(!f||(r.title+" "+(r.tags||[]).join(" ")).toLowerCase().includes(f)));
-  $("cards").innerHTML=list.length?list.map(r=>`<a class="card" href="#${esc(r.id)}">${(r.photos||[])[0]?`<img class="thumb" src="${esc(r.photos[0].file)}" alt="" loading="lazy">`:""}<h3>${esc(r.title)}</h3><p>${esc(r.subtitle||"")}</p><span class="tag st">${esc(r.status||"")}</span>${(r.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}<p style="margin:8px 0 0">${r.yield.label?esc(r.yield.label)+" "+esc(r.yield.amount):"Makes "+esc(r.yield.amount)+" "+esc(r.yield.unit)} · ${(r.log||[]).length} notes · ${(r.photos||[]).length} photos</p></a>`).join(""):`<p class="msg">No recipe matches that search.</p>`};
+  $("cards").innerHTML=list.length?list.map(r=>`<a class="card" href="#${esc(r.id)}">${(r.photos||[])[0]?`<img class="thumb" src="${esc(r.photos[0].file)}" alt="" loading="lazy">`:""}<h3>${esc(r.title)}</h3><p>${esc(r.subtitle||"")}</p><span class="tag st${st(r)==="family-approved"?" ok":""}">${esc(st(r))}</span>${votes(r)?`<span class="tag">${esc(votes(r))}</span>`:""}${(r.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}<p style="margin:8px 0 0">${r.yield.label?esc(r.yield.label)+" "+esc(r.yield.amount):"Makes "+esc(r.yield.amount)+" "+esc(r.yield.unit)} · ${(r.log||[]).length} notes · ${(r.photos||[]).length} photos</p></a>`).join(""):`<p class="msg">No recipe matches that search.</p>`};
  $("find").addEventListener("input",draw);draw()}
 
 /* ---------- recipe view ---------- */
@@ -180,7 +181,7 @@ function showRecipe(r){
  const src=m?`${esc(m.role)} ${nm}${m.author?" ("+esc(m.author)+")":""}`:"";
  $("head").innerHTML=`<a class="back" href="#">← All recipes</a><h1>${esc(r.title)}</h1>
  <div class="sub">${esc(r.subtitle||"")}${src?" · "+src:""}</div>
- <div class="meta"><span>${r.yield.label?esc(r.yield.label)+' <b id="mServ"></b>':'Makes <b id="mServ"></b> '+esc(r.yield.unit)}</span>${(r.facts||[]).map(f=>`<span>${esc(f.label)} <b>${esc(f.text)}</b></span>`).join("")}</div>
+ <div class="meta"><span>${r.yield.label?esc(r.yield.label)+' <b id="mServ"></b>':'Makes <b id="mServ"></b> '+esc(r.yield.unit)}</span>${(r.facts||[]).map(f=>`<span>${esc(f.label)} <b>${esc(f.text)}</b></span>`).join("")}<span>Status <b id="stat">${esc(st(r))}</b></span><span ${votes(r)?"":"hidden"}>Family votes <b id="votes">${esc(votes(r))}</b></span></div>
  <div class="ctl"><span class="lbl">${esc(r.yield.label||r.yield.unit[0].toUpperCase()+r.yield.unit.slice(1))}</span>
   <button id="dn" aria-label="Fewer">−</button><output id="sv" aria-live="polite"></output><button id="up" aria-label="More">+</button>
   <span id="presets">${(r.presets||[]).map(v=>`<button data-v="${v}">${v}</button>`).join(" ")}</span>
@@ -192,7 +193,7 @@ function showRecipe(r){
  <section class="blk"><h2>Kitchen log</h2><div id="log"></div>
 ${gh(r)?`<div class="add noprint ghadd"><h3 style="font-size:20px">Add a note or photo</h3>
    <p style="margin:0">Notes for this recipe are kept on GitHub so the whole family sees them. You need a free GitHub account.</p>
-   <ol class="how"><li>Tap the button. It opens this recipe's notes page.</li><li>Write in the comment box at the bottom and attach any photos.</li><li>Tap <b>Comment</b>, then come back here and tap <b>Refresh notes</b>.</li></ol>
+   <ol class="how"><li>Tap the button. It opens this recipe's notes page.</li><li>Write in the comment box at the bottom and attach any photos.</li><li>Tap <b>Comment</b>, then come back here and tap <b>Refresh notes</b>.</li><li>To vote, tap the smiley face on the first post there: thumbs up for make again, thumbs down for needs work.</li></ol>
    <div class="acts"><a class="btn pri" href="${esc(gh(r))}" target="_blank" rel="noopener">Add a note on GitHub</a><button class="btn" type="button" id="reload">Refresh notes</button></div></div>`:`  <form class="add noprint" id="add"><h3 style="font-size:20px">Add a note or photo</h3>
    <div class="row2"><label>Your name<input type="text" id="fBy" maxlength="40" required></label>
    <label>Kind<select id="fType"><option value="outcome">How it turned out</option><option value="suggestion">Suggestion</option></select></label></div>
@@ -209,10 +210,22 @@ ${gh(r)?`<div class="add noprint ghadd"><h3 style="font-size:20px">Add a note or
  $("presets").onclick=e=>{const v=e.target.dataset&&e.target.dataset.v;if(v){serv=+v;render()}};
  $("ings").onchange=e=>{if(e.target.type==="checkbox")e.target.closest("li").classList.toggle("done",e.target.checked)};
  if($("add"))$("add").onsubmit=addNote;
- if($("reload"))$("reload").onclick=()=>loadNotes(true);
+ if($("reload"))$("reload").onclick=()=>{loadNotes(true);loadMeta(true).then(drawMeta)};
  $("log").onclick=logClick;
  if("wakeLock" in navigator){$("cook").hidden=false;$("cook").onclick=toggleLock}
  remote=[];remoteMsg="";render();drawPhotos();drawLog();drawSources();window.scrollTo(0,0);if(gh(r))loadNotes(false)}
+/* ---------- status and votes: labels and reactions on the recipe's GitHub issue ---------- */
+let meta={};
+async function loadMeta(force){
+ if(!book.github)return;
+ if(!force){const c=store.get("cookbook.meta",null);if(c&&Date.now()-c.t<300000){meta=c.m;return}}
+ try{const res=await fetch("https://api.github.com/repos/"+book.github+"/issues?state=open&per_page=100"+(force?"&t="+Date.now():""));if(!res.ok)throw 0;
+  const m={};(await res.json()).forEach(i=>{const n=(i.labels||[]).map(l=>l.name),x=i.reactions||{};
+   m[i.number]={status:n.includes("family-approved")?"family-approved":n.includes("testing")?"testing":"",up:x["+1"]||0,down:x["-1"]||0}});
+  meta=m;store.set("cookbook.meta",{t:Date.now(),m})}catch(e){}}
+const st=r=>(meta[r.notes_issue]&&meta[r.notes_issue].status)||r.status||"";
+const votes=r=>{const m=meta[r.notes_issue];return m&&(m.up||m.down)?m.up+" make again · "+m.down+" needs work":""};
+function drawMeta(){const a=$("stat"),b=$("votes");if(a)a.textContent=st(cur);if(b){b.textContent=votes(cur);b.parentNode.hidden=!votes(cur)}}
 /* ---------- shared notes: comments on the recipe's GitHub issue ---------- */
 const gh=r=>book.github&&r.notes_issue?"https://github.com/"+book.github+"/issues/"+r.notes_issue:"";
 let remote=[],remoteMsg="";
@@ -307,6 +320,7 @@ async function load(){
   book=await(await fetch("recipes/index.json")).json();
   const got=await Promise.all(book.recipes.map(id=>fetch("recipes/"+id+".json").then(r=>r.json()).catch(()=>null)));
   got.forEach(r=>{if(r&&r.id)recipes[r.id]=r});
+  await Promise.race([loadMeta(false),new Promise(r=>setTimeout(r,2500))]);
   route();window.addEventListener("hashchange",route);
  }catch(e){$("app").innerHTML=`<p class="msg">The recipe files could not be loaded. This page has to be opened from a web server such as GitHub Pages, not straight from a folder.</p>`}}
 load();
