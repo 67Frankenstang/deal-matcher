@@ -197,7 +197,7 @@
   "derived": [],
   "steps": [
     "Cut {onion} into slivers and slice {peppers}.",
-    "Cut the chicken into strips. In a bowl, mix {oil1}, the juice of half the lime, {chili}, {paprika}, {onionp}, {pepper}, {cumin} and {salt1}. Toss {chicken} with the spice mix.",
+    "Cut the chicken into strips. In a bowl, mix {oil1}, the juice of half of each lime, {chili}, {paprika}, {onionp}, {pepper}, {cumin} and {salt1}. Toss {chicken} with the spice mix.",
     "Heat {oil2} in a large skillet over medium-high. Cook the chicken in two batches, about 3–5 minutes per batch, until cooked through (165°F inside). Set it aside. ⚠ The source says \"until just cooked\"; 165°F is added here as the safe temperature for poultry.",
     "Add {oil3} to the pan. If you soaked the onion (see the note), drain it well. Cook the onion for 2 minutes, then add the peppers and {salt2} and cook about 2 minutes more, just until hot.",
     "Return the chicken to the pan and stir to combine.",
