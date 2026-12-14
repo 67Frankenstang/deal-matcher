@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "sweet-and-sour-chicken",
+  "title": "Sweet and sour chicken",
+  "subtitle": "Cornstarch-fried chicken tossed in sweet and sour sauce with peppers, onion and pineapple",
+  "sources": [
+    {
+      "name": "our own kitchen",
+      "author": "",
+      "url": "",
+      "role": "from",
+      "note": "House recipe"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "chicken",
+    "stir-fry",
+    "dinner"
+  ],
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "presets": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "facts": [
+    {
+      "label": "Fry",
+      "text": "350°F · 4–5 min per batch"
+    },
+    {
+      "label": "Chicken done at",
+      "text": "165°F"
+    },
+    {
+      "label": "Serve",
+      "text": "at once, over rice"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "chicken",
+          "name": "Boneless chicken thighs, in 1½-inch cubes",
+          "short": "chicken",
+          "kind": "dry",
+          "qty": 700,
+          "unit": "g",
+          "ref": "1½ lb"
+        },
+        {
+          "id": "cornstarch",
+          "name": "Cornstarch, for dredging",
+          "short": "cornstarch",
+          "kind": "dry",
+          "qty": 120,
+          "unit": "g",
+          "ref": "1 cup"
+        },
+        {
+          "id": "pineapple",
+          "name": "Pineapple chunks, drained",
+          "short": "pineapple",
+          "kind": "dry",
+          "qty": 200,
+          "unit": "g",
+          "ref": "1 cup"
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Black pepper",
+          "short": "black pepper",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "fryoil",
+          "name": "Neutral oil, for frying",
+          "short": "frying oil",
+          "kind": "wet",
+          "qty": 500,
+          "unit": "ml"
+        },
+        {
+          "id": "sauce",
+          "name": "Your sweet and sour sauce",
+          "short": "sweet and sour sauce",
+          "kind": "wet",
+          "qty": 1.5,
+          "unit": "cup"
+        },
+        {
+          "id": "oil",
+          "name": "Neutral oil, for stir-frying",
+          "short": "oil",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "Tbsp"
+        }
+      ]
+    },
+    {
+      "name": "Count",
+      "items": [
+        {
+          "id": "egg",
+          "name": "Large eggs, beaten",
+          "short": "beaten eggs",
+          "kind": "count",
+          "qty": 1,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Large egg, beaten"
+        },
+        {
+          "id": "bell",
+          "name": "Bell peppers, in 1-inch pieces",
+          "short": "bell peppers",
+          "kind": "count",
+          "qty": 1,
+          "name_one": "Bell pepper, in 1-inch pieces"
+        },
+        {
+          "id": "onion",
+          "name": "Yellow onions, in 1-inch pieces",
+          "short": "onions",
+          "kind": "count",
+          "qty": 1,
+          "name_one": "Yellow onion, in 1-inch pieces"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic cloves, minced",
+          "short": "garlic cloves",
+          "kind": "count",
+          "qty": 2,
+          "name_one": "Garlic clove, minced"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Toss {chicken} with {salt} and {pepper}. Dip each piece in {egg}, then dredge it in {cornstarch}, pressing so it sticks. Rest 5 minutes on a wire rack so the coating sets and stays on in the oil.",
+    "Heat {fryoil} in a wok or heavy pot to 350°F (175°C). Use a thermometer.",
+    "Fry in batches without crowding until golden and 165°F (74°C) inside, about 4–5 minutes per batch. Drain on a wire rack, not paper towels.",
+    "Heat {oil} in a clean wok over high heat. Stir-fry {bell}, {onion} and {garlic} for 90 seconds, until the pepper and onion just start to soften.",
+    "Add {pineapple} and {sauce} and bring to a simmer. Add the chicken and toss 60–90 seconds, until every piece is glazed and the sauce clings instead of pooling.",
+    "Serve at once over rice. The crust starts to soften as soon as it meets the sauce, so this is not a make-ahead dish."
+  ],
+  "notes": [
+    {
+      "title": "Crisper crust",
+      "text": "For a thicker, crisper crust, dredge twice: egg, cornstarch, egg, cornstarch. Do this when the sauce is thin. With a thick, reduced sauce one coat is enough."
+    },
+    {
+      "title": "Sauce amount",
+      "text": "{sauce} coats generously. Use less for a light glaze."
+    },
+    {
+      "title": "⚠ Sauce recipe missing",
+      "text": "This calls for your own sweet and sour sauce, which is not written down in the saved file yet."
+    }
+  ],
+  "scaling": {
+    "note": "Oil temperature and frying time per batch stay the same. More chicken means more batches, not a fuller pot."
+  },
+  "photos": [],
+  "log": []
+}

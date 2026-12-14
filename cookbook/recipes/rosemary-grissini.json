@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "id": "rosemary-grissini",
+  "title": "Rosemary grissini",
+  "subtitle": "Italian bread sticks, cut with a pasta machine",
+  "sources": [
+    {
+      "name": "The Tucci Cookbook",
+      "author": "Stanley Tucci",
+      "url": "",
+      "role": "adapted from",
+      "note": "Gallery Books, 2012. Print only, no web link"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Cup-to-gram conversions"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "bread",
+    "appetizer",
+    "pasta machine"
+  ],
+  "yield": {
+    "amount": 8,
+    "unit": "servings"
+  },
+  "presets": [
+    4,
+    8,
+    16,
+    24
+  ],
+  "facts": [
+    {
+      "label": "Rise",
+      "text": "about 1 hr"
+    },
+    {
+      "label": "Bake",
+      "text": "350°F · about 10 min per pan"
+    },
+    {
+      "label": "Pair with",
+      "text": "sparkling wine"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "short": "all-purpose flour",
+          "kind": "dry",
+          "qty": 360,
+          "unit": "g",
+          "ref": "3 cups",
+          "est": true
+        },
+        {
+          "id": "semolina",
+          "name": "Semolina flour",
+          "short": "semolina",
+          "kind": "dry",
+          "qty": 81.5,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": true,
+          "prep": "Plus extra for dusting the pans"
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "salt",
+          "name": "Diamond Crystal kosher salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "Sugar",
+          "short": "sugar",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "yeast",
+          "name": "Dry yeast",
+          "short": "yeast",
+          "kind": "small",
+          "qty": 2.25,
+          "unit": "tsp",
+          "packet": 2.25
+        },
+        {
+          "id": "rosemary",
+          "name": "Fresh rosemary, chopped",
+          "short": "rosemary",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "water",
+          "name": "Warm water",
+          "short": "warm water",
+          "kind": "wet",
+          "qty": 64,
+          "unit": "tsp",
+          "prep": "About 105–110°F"
+        },
+        {
+          "id": "oil",
+          "name": "Extra-virgin olive oil",
+          "short": "olive oil",
+          "kind": "wet",
+          "qty": 0.25,
+          "unit": "cup"
+        },
+        {
+          "id": "grappa",
+          "name": "Grappa or vodka",
+          "short": "grappa",
+          "kind": "wet",
+          "qty": 2,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Variation add-ins · optional, one per quarter of dough",
+      "items": [
+        {
+          "id": "parmesan",
+          "name": "Parmesan, finely grated",
+          "short": "Parmesan",
+          "kind": "dry",
+          "qty": 25,
+          "unit": "g",
+          "ref": "¼ cup",
+          "est": true,
+          "optional": true,
+          "prep": "Or the same volume of grated cheddar, about 28 g at base size"
+        },
+        {
+          "id": "herbs",
+          "name": "Fresh sage, thyme, oregano or marjoram, chopped",
+          "short": "chopped herbs",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "olive",
+          "name": "Olive paste",
+          "short": "olive paste",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "pieces",
+      "base": 6,
+      "round": "int",
+      "min": 1
+    },
+    {
+      "id": "quarter",
+      "base": 212,
+      "round": "g"
+    }
+  ],
+  "steps": [
+    "Stir {yeast} and {sugar} together, add {water}, and let it sit 5 minutes until foamy.",
+    "Mix {flour}, {semolina}, {salt} and {rosemary} in a large bowl. Make a well, then pour in the yeast mixture, {oil} and {grappa}.",
+    "Work the flour into the liquid with a fork, then by hand. Knead on a lightly floured counter until smooth and no longer sticky.",
+    "Cover the bowl with plastic and a towel. Let it rise somewhere warm until doubled, about 1 hour.",
+    "Heat the oven to 350°F. Dust several baking sheets with semolina.",
+    "Cut the dough into {pieces} equal pieces. Press one piece flat, a little narrower than the roller, and dust it with flour.",
+    "Pass it once through the roller on setting 1 to get a sheet about 12 in long. Dust again, then run it through the cutter.",
+    "Lay the strands ½ in apart on a prepared sheet. Repeat with the rest of the dough.",
+    "Bake about 5 minutes until the bottoms are golden, turn them, and bake about 5 minutes more until evenly browned. Cool on racks and store airtight."
+  ],
+  "notes": [
+    {
+      "title": "Salt",
+      "text": "Amounts are for Diamond Crystal kosher. With Morton kosher or table salt, use about half; Morton is roughly twice as dense by the spoon."
+    },
+    {
+      "title": "KitchenAid attachment",
+      "text": "3-piece set: speed 2 to roll, speed 3 for the lasagnette cutter or 5 for fettuccine. 3-in-1: speed 4 throughout. Lasagnette (12 mm) is closest to the book's wide noodle. Fettuccine (6.5 mm) gives thinner sticks, so check them early."
+    },
+    {
+      "title": "Assorted variation",
+      "text": "After the rise, split the dough into quarters of about {quarter} each. Leave one plain and knead one add-in into each of the others: {parmesan}, {herbs} or {olive}. Rest 10 minutes before rolling."
+    },
+    {
+      "title": "Weights",
+      "text": "Gram figures marked est. are converted from the book's cups with King Arthur Baking's weight chart: all-purpose flour 120 g per cup, semolina 163 g per cup. Cup-to-gram conversion varies about ±5% with how the cup is filled."
+    }
+  ],
+  "scaling": {
+    "note": "Oven temperature and bake time stay the same. Yeast and salt scale in step with the flour; above 3× the rise may run a little faster, so go by doubled volume, not the clock."
+  },
+  "photos": [],
+  "log": []
+}

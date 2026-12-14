@@ -1,0 +1,290 @@
+{
+  "schema": 1,
+  "id": "potato-soup",
+  "title": "Acree family potato soup",
+  "subtitle": "Creamy ham and potato soup with kitten britches, the family's pinched dumplings",
+  "sources": [
+    {
+      "name": "Acree family recipe",
+      "author": "",
+      "url": "",
+      "role": "from",
+      "note": "Larger version of the family recipe"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Cup-to-gram conversions"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "soup",
+    "ham",
+    "family recipe"
+  ],
+  "yield": {
+    "amount": 10,
+    "unit": "servings"
+  },
+  "presets": [
+    5,
+    10,
+    20
+  ],
+  "facts": [
+    {
+      "label": "Simmer",
+      "text": "30 min to 2 hr"
+    },
+    {
+      "label": "Servings",
+      "text": "estimated, not in the family recipe"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "butter",
+          "name": "Butter, for the soup",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "8 Tbsp"
+        },
+        {
+          "id": "hambutter",
+          "name": "Butter, for the ham",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 28,
+          "unit": "g",
+          "ref": "2 Tbsp"
+        },
+        {
+          "id": "flour",
+          "name": "Flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 75,
+          "unit": "g",
+          "ref": "10 Tbsp",
+          "est": true
+        },
+        {
+          "id": "bacon",
+          "name": "Bacon bits",
+          "short": "bacon bits",
+          "kind": "dry",
+          "qty": 85,
+          "unit": "g",
+          "ref": "3 oz"
+        },
+        {
+          "id": "monterey",
+          "name": "Monterey Jack, shredded",
+          "short": "Monterey Jack",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "1 cup",
+          "est": true
+        },
+        {
+          "id": "colby",
+          "name": "Colby Jack, shredded",
+          "short": "Colby Jack",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "1 cup",
+          "est": true
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "bouillon",
+          "name": "Chicken bouillon",
+          "short": "chicken bouillon",
+          "kind": "small",
+          "qty": 4,
+          "unit": "tsp"
+        },
+        {
+          "id": "lowsalt",
+          "name": "Salt Sense (low-sodium salt)",
+          "short": "Salt Sense",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "seasalt",
+          "name": "Sea salt",
+          "short": "sea salt",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Pepper",
+          "short": "pepper",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "garlicp",
+          "name": "Garlic powder",
+          "short": "garlic powder",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "onionp",
+          "name": "Onion powder",
+          "short": "onion powder",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "redpepper",
+          "name": "Red pepper",
+          "short": "of red pepper",
+          "kind": "note",
+          "text": "a pinch",
+          "prep": "1/32 tsp in the family recipe"
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "halfhalf",
+          "name": "Half-and-half",
+          "short": "half-and-half",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "cup"
+        },
+        {
+          "id": "water",
+          "name": "Water",
+          "short": "water",
+          "kind": "wet",
+          "qty": 4,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "name": "Count",
+      "items": [
+        {
+          "id": "potatoes",
+          "name": "Russet potatoes",
+          "short": "russet potatoes",
+          "kind": "count",
+          "qty": 5,
+          "qty_max": 6
+        },
+        {
+          "id": "onion",
+          "name": "Medium onions, chopped",
+          "short": "chopped onions",
+          "kind": "count",
+          "qty": 1,
+          "name_one": "Medium onion, chopped"
+        },
+        {
+          "id": "ham",
+          "name": "Ham steaks",
+          "short": "ham steaks",
+          "kind": "count",
+          "qty": 1,
+          "name_one": "Ham steak"
+        }
+      ]
+    },
+    {
+      "name": "Kitten britches",
+      "items": [
+        {
+          "id": "kbflour",
+          "name": "Flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 240,
+          "unit": "g",
+          "ref": "2 cups",
+          "est": true,
+          "prep": "Just enough to make a dough you can pinch"
+        },
+        {
+          "id": "kbmilk",
+          "name": "Milk",
+          "short": "milk",
+          "kind": "wet",
+          "qty": 4,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "kbsalt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "id": "kbeggs",
+          "name": "Eggs",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 2,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Egg"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Cut {ham} into small pieces. Fry it in a cast-iron pan with {onion}, {hambutter} and {bacon}. Season with salt and pepper to taste.",
+    "Bring a large pot of salted water to a boil. Cut {potatoes} into 1-inch pieces, boil them 15 minutes, then turn off the heat.",
+    "In a large stock pot, melt {butter} over medium heat. Stir in the ham mixture, then {flour} and {bouillon}.",
+    "Slowly stir in {water}. Add {halfhalf}, {lowsalt}, {seasalt}, {pepper}, {garlicp}, {onionp} and {redpepper}. Cook, stirring often, until hot and slightly thickened.",
+    "Lift the potatoes into the soup and keep the potato water. Lower the heat and simmer 30 minutes to 2 hours, stirring now and then.",
+    "For the kitten britches, mix {kbflour}, {kbeggs}, {kbmilk} and {kbsalt} into a dough.",
+    "Bring the potato water back to a boil. Pinch off pieces of dough, drop them in, and cook until they float. Add them to the soup.",
+    "Stir in {monterey} and {colby} close to serving. Taste and adjust the seasoning."
+  ],
+  "notes": [
+    {
+      "title": "Smaller batch",
+      "text": "The family's original smaller version uses 3 potatoes, 4 cups of milk and 6 Tbsp of butter, with leftover ham or kielbasa in place of the ham steak. The full list is in the saved Word file."
+    },
+    {
+      "title": "⚠ Servings",
+      "text": "The family recipe gives no yield. Ten servings is an estimate from about 10 cups of liquid plus potatoes, so correct it after the next pot."
+    }
+  ],
+  "scaling": {
+    "note": "Simmer time stays the same. A bigger batch needs a bigger stock pot and takes longer to come up to heat."
+  },
+  "photos": [],
+  "log": []
+}

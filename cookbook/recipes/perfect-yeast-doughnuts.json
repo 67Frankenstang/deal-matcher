@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "id": "perfect-yeast-doughnuts",
+  "title": "Perfect yeast doughnuts",
+  "subtitle": "Fried ring and filled doughnuts rolled in sugar",
+  "sources": [
+    {
+      "name": "Christina's Cucina",
+      "author": "Christina Conte",
+      "url": "https://www.christinascucina.com/wprm_print/perfect-yeast-doughnuts",
+      "role": "adapted from",
+      "note": "Original recipe, print version"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "doughnuts",
+    "fried",
+    "dessert"
+  ],
+  "yield": {
+    "amount": 16,
+    "unit": "doughnuts"
+  },
+  "presets": [
+    8,
+    16,
+    32
+  ],
+  "facts": [
+    {
+      "label": "Prep",
+      "text": "30 min"
+    },
+    {
+      "label": "Rise",
+      "text": "about 1 hr 30 min"
+    },
+    {
+      "label": "Fry",
+      "text": "350°F · about 15 min in all"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "flour",
+          "name": "All-purpose or bread flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 454,
+          "unit": "g"
+        },
+        {
+          "id": "sugar",
+          "name": "Sugar",
+          "short": "sugar",
+          "kind": "dry",
+          "qty": 56,
+          "unit": "g"
+        },
+        {
+          "id": "butter",
+          "name": "Butter, melted",
+          "short": "melted butter",
+          "kind": "dry",
+          "qty": 56,
+          "unit": "g"
+        },
+        {
+          "id": "yeast",
+          "name": "Quick-rise or regular dried yeast",
+          "short": "yeast",
+          "kind": "dry",
+          "qty": 5,
+          "unit": "g"
+        },
+        {
+          "id": "csugar",
+          "name": "Sugar, to coat",
+          "short": "sugar",
+          "kind": "dry",
+          "qty": 115,
+          "unit": "g",
+          "ref": "½ cup, or more as needed"
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "water",
+          "name": "Lukewarm water",
+          "short": "lukewarm water",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "buttermilk",
+          "name": "Buttermilk, room temperature",
+          "short": "buttermilk",
+          "kind": "wet",
+          "qty": 140,
+          "unit": "ml"
+        },
+        {
+          "id": "oil",
+          "name": "Olive oil, for frying",
+          "short": "oil",
+          "kind": "wet",
+          "qty": 454,
+          "unit": "ml"
+        }
+      ]
+    },
+    {
+      "name": "Count",
+      "items": [
+        {
+          "id": "egg",
+          "name": "Eggs, room temperature",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 1,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Egg, room temperature"
+        }
+      ]
+    },
+    {
+      "name": "Filling · optional",
+      "items": [
+        {
+          "id": "filling",
+          "name": "Jam, chocolate hazelnut spread or whipped cream",
+          "short": "filling",
+          "kind": "note",
+          "text": "as needed",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "balls",
+      "base": 8,
+      "round": "int",
+      "min": 1
+    }
+  ],
+  "steps": [
+    "Mix {flour}, {sugar} and {salt} in a bowl.",
+    "Sprinkle {yeast} over {water} and leave it about 5 minutes, until it starts to foam. A pinch of sugar helps.",
+    "Make a well in the dry ingredients and add {buttermilk}, {egg}, {butter} and the yeast mixture. With a dough hook, mix until a dough forms, then knead about 5 minutes. By hand, knead about 10 minutes.",
+    "Cover and let rise until at least doubled, 1–2 hours depending on the yeast and the room.",
+    "Knead the dough lightly on a floured counter and divide it in half. Keep one half covered so it doesn't form a skin. Roll the other to about ½ inch thick.",
+    "Cut rings with a 3-inch round cutter and a 1-inch cutter for the holes, or use a doughnut cutter. Keep the holes.",
+    "Divide the covered half into {balls} equal pieces and roll each into a smooth ball.",
+    "Set every doughnut on its own square of parchment on a baking sheet. Warm the oven for 1 minute only, with a timer, then turn it off. Put the trays in with a jug of just-boiled water so the steam stops a skin forming. Let rise until doubled.",
+    "Heat {oil} to about 350°F (180°C). Without a thermometer, test with a doughnut hole: if it doesn't fry at once the oil is too cold, and if it browns at once the oil is too hot.",
+    "Lower each doughnut in on its paper. Turn it as soon as the underside is golden, and drain on paper towels when both sides are done.",
+    "When cool, roll in {csugar}. To fill, push a skewer into the center to make a hole and pipe in room-temperature jam or slightly warmed chocolate hazelnut spread. For cream, split the doughnut and pipe it in just before serving."
+  ],
+  "notes": [
+    {
+      "title": "Use a scale",
+      "text": "The author says this recipe needs a kitchen scale and is likely to disappoint without one."
+    },
+    {
+      "title": "Equipment",
+      "text": "Parchment cut into roughly 4-inch squares, smaller for the holes; a pot, deep fryer or wok; a thermometer if you have one."
+    },
+    {
+      "title": "Times",
+      "text": "Prep, rise and fry times are the author's minimum estimates."
+    },
+    {
+      "title": "⚠ Gap in the saved copy",
+      "text": "The ball-shaping instruction was cut off mid-sentence in the saved file, so the two steps about shaping and proofing are a reconstruction. Check them against the original."
+    }
+  ],
+  "scaling": {
+    "note": "Frying temperature stays the same. Fry in batches without crowding; the frying oil does not need to scale exactly, only enough depth to float the doughnuts."
+  },
+  "photos": [],
+  "log": []
+}

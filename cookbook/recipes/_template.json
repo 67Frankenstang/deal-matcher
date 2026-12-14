@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "file-name-without-json",
+  "title": "Recipe name",
+  "subtitle": "One line on what it is",
+  "sources": [
+    {
+      "name": "Site or book name",
+      "author": "Author",
+      "url": "https://example.com/original-recipe",
+      "role": "adapted from",
+      "note": "Original recipe"
+    },
+    {
+      "name": "A second source",
+      "author": "",
+      "url": "",
+      "role": "reference",
+      "note": "What it was used for"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "bread"
+  ],
+  "yield": {
+    "amount": 8,
+    "unit": "servings"
+  },
+  "presets": [
+    4,
+    8,
+    16,
+    24
+  ],
+  "facts": [
+    {
+      "label": "Rise",
+      "text": "about 1 hr"
+    },
+    {
+      "label": "Bake",
+      "text": "350°F · 10 min"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "kind": "dry",
+          "qty": 120,
+          "unit": "g",
+          "ref": "1 cup",
+          "est": false,
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "salt",
+          "name": "Kosher salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "yeast",
+          "name": "Dry yeast",
+          "kind": "small",
+          "qty": 2.25,
+          "unit": "tsp",
+          "packet": 2.25
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "water",
+          "name": "Warm water",
+          "short": "warm water",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "name": "Count",
+      "items": [
+        {
+          "id": "eggs",
+          "name": "Large eggs",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 2,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Large egg"
+        }
+      ]
+    },
+    {
+      "name": "Optional",
+      "items": [
+        {
+          "id": "topping",
+          "name": "Coarse sugar",
+          "kind": "small",
+          "qty": 1,
+          "qty_max": 2,
+          "unit": "Tbsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "pieces",
+      "base": 6,
+      "round": "int",
+      "min": 1
+    }
+  ],
+  "steps": [
+    "Mix {flour} with {salt}. Write every amount as a placeholder so it scales.",
+    "Cut the dough into {pieces} pieces."
+  ],
+  "notes": [
+    {
+      "title": "Tip",
+      "text": "Notes can use placeholders too, such as {flour}."
+    }
+  ],
+  "scaling": {
+    "note": "Shown whenever the batch is not the base size. Say what does not scale: oven temperature, pan, time."
+  },
+  "photos": [
+    {
+      "file": "photos/file-name-without-json/first-batch.jpg",
+      "caption": "First batch",
+      "by": "DeWayne",
+      "date": "2026-12-14"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "by": "DeWayne",
+      "type": "outcome",
+      "text": "How it turned out.",
+      "photo": ""
+    },
+    {
+      "date": "2026-12-15",
+      "by": "Family member",
+      "type": "suggestion",
+      "text": "What to try next time.",
+      "photo": ""
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "roasted-butter-herb-turkey",
+  "title": "Roasted butter herb turkey",
+  "subtitle": "Turkey Day bird with herb butter under the skin, roasted on a bed of vegetables",
+  "sources": [
+    {
+      "name": "Food Network",
+      "author": "Sandra Lee",
+      "url": "https://www.foodnetwork.com/recipes/sandra-lee/roasted-butter-herb-turkey-recipe-2014276",
+      "role": "adapted from",
+      "note": "Original recipe"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "turkey",
+    "holiday",
+    "roast"
+  ],
+  "yield": {
+    "amount": 12,
+    "unit": "lb turkey",
+    "label": "Turkey weight, lb"
+  },
+  "presets": [
+    10,
+    12,
+    14,
+    16,
+    20
+  ],
+  "facts": [
+    {
+      "label": "Oven",
+      "text": "heat to 450°F, roast at 325°F"
+    },
+    {
+      "label": "Roast",
+      "text": "about 3 hr for 12 lb"
+    },
+    {
+      "label": "Done at",
+      "text": "180°F in the thigh, per the source"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "turkey",
+          "name": "Turkey, thawed",
+          "short": "turkey",
+          "kind": "dry",
+          "qty": 5443,
+          "unit": "g",
+          "ref": "12 lb"
+        },
+        {
+          "id": "butter",
+          "name": "Butter, softened",
+          "short": "softened butter",
+          "kind": "dry",
+          "qty": 170,
+          "unit": "g",
+          "ref": "¾ cup"
+        },
+        {
+          "id": "veg",
+          "name": "Celery and carrot sticks",
+          "short": "celery and carrot sticks",
+          "kind": "dry",
+          "qty": 907,
+          "unit": "g",
+          "ref": "32-oz bag"
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "pseason",
+          "name": "Poultry seasoning",
+          "short": "poultry seasoning",
+          "kind": "small",
+          "qty": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "mix",
+          "name": "Garlic herb sauce mix",
+          "short": "garlic herb sauce mix",
+          "kind": "small",
+          "qty": 2,
+          "unit": "Tbsp",
+          "prep": "Grill Mates Garlic, Herb & Wine packet"
+        },
+        {
+          "id": "garlic",
+          "name": "Crushed garlic",
+          "short": "crushed garlic",
+          "kind": "small",
+          "qty": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Pepper",
+          "short": "pepper",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "broth",
+          "name": "Low-sodium chicken broth",
+          "short": "chicken broth",
+          "kind": "wet",
+          "qty": 4,
+          "unit": "cup",
+          "prep": "One 32-oz container at base size"
+        }
+      ]
+    },
+    {
+      "name": "Count",
+      "items": [
+        {
+          "id": "onions",
+          "name": "Large onions, diced large",
+          "short": "onions",
+          "kind": "count",
+          "qty": 2,
+          "name_one": "Large onion, diced large"
+        },
+        {
+          "id": "herbs",
+          "name": "Fresh poultry herb packets (sage, thyme, rosemary)",
+          "short": "packets fresh poultry herbs",
+          "kind": "count",
+          "qty": 3,
+          "short_one": "packet fresh poultry herbs",
+          "grams_each": 21,
+          "prep": "¾ oz (21 g) each",
+          "name_one": "Fresh poultry herb packet (sage, thyme, rosemary)"
+        },
+        {
+          "id": "lemon",
+          "name": "Lemons, thickly sliced",
+          "short": "lemons",
+          "kind": "count",
+          "qty": 1,
+          "name_one": "Lemon, thickly sliced"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Mash {butter}, {pseason}, {mix} and {garlic} together with a fork. Cover and chill 15–30 minutes, until firm but not hard.",
+    "Heat the oven to 450°F.",
+    "Spread {veg} and half of the {onions} in a roasting pan. Pour in {broth}.",
+    "Rinse the {turkey} and pat it dry. Loosen the skin all over with your fingers. Cut the herb butter into large pieces and slide them under the skin, then rub what is left over the outside. Season with {salt} and {pepper}.",
+    "Fill the cavity with the rest of the onions, {herbs} and {lemon}. Truss if needed. If you use a pop-up thermometer, push it in at an angle in the thickest part of the breast, about 3 inches down from the neck cavity and 2 inches from the breastbone.",
+    "Set the turkey on the vegetables, put it in the oven, and turn the oven down to 325°F. Roast 1 hour, then baste with the pan juices every 20 minutes until the pop-up shows or a thermometer in the thigh reads 180°F."
+  ],
+  "notes": [],
+  "scaling": {
+    "note": "Amounts scale with the weight of the bird. Roasting time does not scale in a straight line, so go by the thermometer. The source gives about 3 hours for a 12-lb turkey."
+  },
+  "photos": [],
+  "log": []
+}
