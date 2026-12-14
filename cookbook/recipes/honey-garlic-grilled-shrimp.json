@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "honey-garlic-grilled-shrimp",
+  "title": "Honey garlic grilled shrimp",
+  "subtitle": "Shrimp in a sweet, salty honey-garlic marinade, threaded on skewers and grilled fast",
+  "sources": [
+    {
+      "name": "Cooking Classy",
+      "author": "Jaclyn Bell",
+      "url": "https://www.cookingclassy.com/grilled-shrimp/",
+      "role": "adapted from",
+      "note": "Original recipe"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "seafood",
+    "grilling",
+    "dinner"
+  ],
+  "yield": {
+    "amount": 6,
+    "unit": "servings"
+  },
+  "presets": [
+    3,
+    6,
+    12
+  ],
+  "facts": [
+    {
+      "label": "Marinate",
+      "text": "30–60 min"
+    },
+    {
+      "label": "Grill",
+      "text": "medium-high, about 400°F · 2 min per side"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "shrimp",
+          "name": "Extra-large shrimp, peeled and deveined",
+          "short": "shrimp",
+          "kind": "dry",
+          "qty": 794,
+          "unit": "g",
+          "ref": "36 extra-large, about 1¾ lb",
+          "est": false,
+          "prep": "Thawed weight"
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "flakes",
+          "name": "Red pepper flakes",
+          "short": "red pepper flakes",
+          "kind": "small",
+          "qty": 0.25,
+          "qty_max": 0.5,
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "honey",
+          "name": "Honey",
+          "short": "honey",
+          "kind": "wet",
+          "qty": 0.5,
+          "unit": "cup"
+        },
+        {
+          "id": "soy",
+          "name": "Soy sauce",
+          "short": "soy sauce",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "Tbsp",
+          "prep": "Regular or low sodium, depending how salty you want it"
+        },
+        {
+          "id": "oil",
+          "name": "Olive oil",
+          "short": "olive oil",
+          "kind": "wet",
+          "qty": 2,
+          "unit": "Tbsp",
+          "prep": "⚠ The source also calls for more oil to brush the grill but gives no amount. Use what you need."
+        }
+      ]
+    },
+    {
+      "name": "Count",
+      "items": [
+        {
+          "id": "garlic",
+          "name": "Garlic cloves, minced",
+          "short": "minced garlic cloves",
+          "kind": "count",
+          "qty": 4,
+          "name_one": "Garlic clove, minced",
+          "prep": "About 1½ Tbsp minced"
+        }
+      ]
+    },
+    {
+      "name": "Garnish · optional",
+      "items": [
+        {
+          "id": "garnish",
+          "name": "Chopped green onions or parsley",
+          "short": "green onions or parsley",
+          "kind": "note",
+          "text": "chopped",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Whisk {honey}, {soy}, {oil}, {garlic} and {flakes} together in a bowl.",
+    "Put {shrimp} in a gallon zip bag or a shallow dish and pour the marinade over. If using a bag, press out the air and seal it. Rub the shrimp to coat, then refrigerate 30–60 minutes.",
+    "If you're using wooden skewers, soak them in water for at least 30 minutes.",
+    "Heat the grill to medium-high, about 400°F.",
+    "Thread the shrimp onto the skewers. Scrub the grates clean and brush them with olive oil.",
+    "Grill about 2 minutes per side, until the shrimp are cooked through.",
+    "Top with {garnish} if you like, and serve."
+  ],
+  "notes": [
+    {
+      "title": "Marinating time",
+      "text": "The source's range tops out at 60 minutes. The soy and honey start to change the shrimp's texture if they sit much longer."
+    }
+  ],
+  "scaling": {
+    "note": "Grill time and temperature don't change with batch size. Grill in batches if the grates get crowded."
+  },
+  "photos": [],
+  "log": []
+}
