@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Family Cookbook</title>
+<title>Acree Family Cookbook</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="A family cookbook web app that reads each recipe from its own JSON file. Pick a recipe, change the servings, and every ingredient and step rescales, with weights in grams and liquids by volume. Each recipe has a photo strip and a kitchen log where people add how it turned out, suggestions and pictures. Green and cream recipe-card layout that prints cleanly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,7 +36,7 @@ header .sub{font-family:Spectral,serif;font-style:italic;opacity:.88;margin-top:
 .ctl .lbl{font-size:15px;opacity:.9}
 .ctl .gap{flex:1 1 20px}
 </style>
-<header><div class="wrap" id="head"><h1>Family Cookbook</h1></div></header>
+<header><div class="wrap" id="head"><h1>Acree Family Cookbook</h1></div></header>
 
 <style>
 main{padding:22px 0 40px}
@@ -125,7 +125,7 @@ header .sub a{color:inherit}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
-let book={cookbook:"Family Cookbook",keeper:"",recipes:[]},recipes={},cur=null,serv=0,lock=null;
+let book={cookbook:"Acree Family Cookbook",keeper:"",recipes:[]},recipes={},cur=null,serv=0,lock=null;
 
 /* ---------- number formatting: the house rules live here ---------- */
 const TSP={tsp:1,Tbsp:3,cup:48};

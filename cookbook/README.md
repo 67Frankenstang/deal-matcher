@@ -1,4 +1,4 @@
-# Family Cookbook
+# Acree Family Cookbook
 
 A static recipe site. One page (`index.html`) renders every recipe from a JSON file.
 
