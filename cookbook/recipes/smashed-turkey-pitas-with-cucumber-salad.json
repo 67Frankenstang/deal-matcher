@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "id": "smashed-turkey-pitas-with-cucumber-salad",
+  "title": "Smashed turkey pitas with cucumber salad",
+  "subtitle": "Feta and oregano turkey pressed thin onto pita and fried meat side down, topped with a cucumber, olive and feta salad",
+  "sources": [
+    {
+      "name": "America's Test Kitchen",
+      "author": "",
+      "url": "",
+      "role": "adapted from",
+      "note": "Grilled Turkey Pitas with Cucumber Salad (June 9, 2014). Ingredients and salad are theirs; the cooking method is changed."
+    },
+    {
+      "name": "foodbybrandon_ on Instagram",
+      "author": "",
+      "url": "https://www.instagram.com/reel/DgZbD8gyS66/",
+      "role": "reference",
+      "note": "The idea of pressing raw turkey onto the pita and frying it"
+    },
+    {
+      "name": "Food Network",
+      "author": "",
+      "url": "https://www.foodnetwork.com/recipes/mediterranean-smashed-turkey-pitas-22370683",
+      "role": "reference",
+      "note": "Frying times and the half-inch border"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "turkey",
+    "sandwich",
+    "dinner"
+  ],
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "presets": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "facts": [
+    {
+      "label": "Time",
+      "text": "about 30 min"
+    },
+    {
+      "label": "Fry",
+      "text": "medium-high · about 4 min, then 2 min"
+    },
+    {
+      "label": "Turkey done at",
+      "text": "165°F"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Cucumber salad",
+      "items": [
+        {
+          "id": "cucumber",
+          "name": "Cucumbers, peeled, halved lengthwise, seeded and sliced thin",
+          "name_one": "Cucumber, peeled, halved lengthwise, seeded and sliced thin",
+          "short": "cucumbers",
+          "kind": "count",
+          "qty": 1
+        },
+        {
+          "id": "olives",
+          "name": "Pitted kalamata olives, chopped",
+          "short": "olives",
+          "kind": "dry",
+          "qty": 70,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": true
+        },
+        {
+          "id": "brine",
+          "name": "Olive brine",
+          "short": "olive brine",
+          "kind": "wet",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "mayo",
+          "name": "Mayonnaise",
+          "short": "mayonnaise",
+          "kind": "wet",
+          "qty": 0.25,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "name": "Shared by the salad and the turkey",
+      "items": [
+        {
+          "id": "feta",
+          "name": "Feta cheese, crumbled",
+          "short": "feta",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "4 oz, 1 cup crumbled",
+          "prep": "A quarter goes in the salad and the rest in the turkey."
+        },
+        {
+          "id": "scallions",
+          "name": "Scallions, sliced thin, white and green parts kept separate",
+          "name_one": "Scallion, sliced thin, white and green parts kept separate",
+          "short": "scallions",
+          "kind": "count",
+          "qty": 4,
+          "prep": "Greens go in the salad and whites in the turkey."
+        },
+        {
+          "id": "sp",
+          "name": "Salt and pepper, to season the salad",
+          "kind": "note",
+          "text": "To taste"
+        }
+      ]
+    },
+    {
+      "name": "Turkey and pita",
+      "items": [
+        {
+          "id": "turkey",
+          "name": "Ground turkey",
+          "short": "ground turkey",
+          "kind": "dry",
+          "qty": 680,
+          "unit": "g",
+          "ref": "1½ lb"
+        },
+        {
+          "id": "oregano",
+          "name": "Fresh oregano, chopped",
+          "short": "oregano",
+          "kind": "small",
+          "qty": 2,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Black pepper",
+          "short": "pepper",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "pitas",
+          "name": "Pita breads, 8-inch, left whole",
+          "name_one": "Pita bread, 8-inch, left whole",
+          "short": "pitas",
+          "kind": "count",
+          "qty": 4,
+          "prep": "The original uses 2, halved. This method needs one whole pita per serving."
+        },
+        {
+          "id": "oil",
+          "name": "Olive oil or spray, for the pan",
+          "kind": "note",
+          "text": "A thin film"
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "fetasalad",
+      "base": 28,
+      "round": "g"
+    },
+    {
+      "id": "fetameat",
+      "base": 85,
+      "round": "g"
+    },
+    {
+      "id": "portions",
+      "base": 4,
+      "round": "int",
+      "min": 1
+    }
+  ],
+  "steps": [
+    {
+      "section": "Make the cucumber salad",
+      "text": "Combine {cucumber}, {fetasalad} of the feta, {olives}, {brine}, {mayo} and the scallion greens in a bowl. Season with salt and pepper to taste."
+    },
+    {
+      "section": "Smash and fry",
+      "text": "In a second bowl, knead together {turkey}, {oregano}, the remaining {fetameat} of feta, the scallion whites, {salt} and {pepper}."
+    },
+    "Divide the turkey mixture into {portions} equal portions. Press one portion onto each pita in a thin, even layer, leaving about a ½-inch border of bare pita around the edge.",
+    "Heat a large skillet or griddle over medium-high heat and film it lightly with oil. Lay a pita in **meat side down**. Press it now and then with a spatula so the meat stays flat against the pan. Cook about 4 minutes, until the turkey is browned, releases from the pan and reads 165°F.",
+    "Flip and cook about 2 minutes more, until the pita is golden and crisp. Repeat with the rest, as many at a time as fit in the pan without crowding.",
+    "Top each pita with a quarter of the cucumber salad, fold and serve."
+  ],
+  "notes": [
+    {
+      "title": "Thinner cooks faster",
+      "text": "Each pita carries a fairly thick layer of turkey. The video that inspired this uses a much thinner one. If the pita is browning before the meat reaches 165°F, lower the heat, or spread the mixture over one more pita next time."
+    },
+    {
+      "title": "Feta in the pan",
+      "text": "The feta in the turkey can stick and scorch where it touches the pan. A nonstick or well-seasoned cast-iron pan helps."
+    },
+    {
+      "title": "Original grill method",
+      "text": "The source shapes the turkey into 4 oval patties ½ inch thick with a shallow dent in the middle, grills them over a medium-hot fire 5 to 7 minutes a side, warms halved pitas about 30 seconds a side, and tucks a patty and salad into each half."
+    }
+  ],
+  "scaling": {
+    "note": "Frying time per pita stays the same. More servings means more batches, not a fuller pan."
+  },
+  "photos": [],
+  "log": []
+}
