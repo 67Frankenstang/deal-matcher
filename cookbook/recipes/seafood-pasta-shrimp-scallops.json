@@ -234,6 +234,13 @@
   "scaling": {
     "note": "Sear in batches if the seafood won't fit in a single layer; crowding steams it instead of searing. Brine time and the 10-minute soak don't change."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/seafood-pasta-shrimp-scallops/2026-01-31-a.jpg",
+      "caption": "Tossed in the pan, ready to serve",
+      "by": "DeWayne",
+      "date": "2026-01-31"
+    }
+  ],
   "log": []
 }
