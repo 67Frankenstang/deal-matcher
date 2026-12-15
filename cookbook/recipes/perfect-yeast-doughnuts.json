@@ -23,14 +23,14 @@
       "author": "Sally McKenney",
       "url": "https://sallysbakingaddiction.com/how-to-make-homemade-glazed-doughnuts/",
       "role": "reference",
-      "note": "Glaze amounts and method"
+      "note": "Glaze amounts and method, scaled to half the batch"
     },
     {
       "name": "Tornadough Alli",
       "author": "",
       "url": "https://tornadoughalli.com/cinnamon-sugar-twist-donuts/",
       "role": "reference",
-      "note": "Brown sugar and cinnamon coating, scaled 1½ times"
+      "note": "Brown sugar and cinnamon coating, scaled to half the batch"
     }
   ],
   "status": "testing",
@@ -100,15 +100,6 @@
           "ref": "about 1¾ tsp",
           "est": true,
           "prep": "King Arthur lists 2 tsp instant yeast at 6 g"
-        },
-        {
-          "id": "csugar",
-          "name": "Sugar, to coat",
-          "short": "sugar",
-          "kind": "dry",
-          "qty": 115,
-          "unit": "g",
-          "ref": "½ cup, or more as needed"
         }
       ]
     },
@@ -186,71 +177,65 @@
       ]
     },
     {
-      "name": "Glaze (optional)",
+      "name": "Glaze · for half the batch",
       "items": [
         {
           "id": "gsugar",
           "name": "Powdered sugar, sifted",
           "short": "powdered sugar",
           "kind": "dry",
-          "qty": 240,
+          "qty": 160,
           "unit": "g",
-          "ref": "2 cups",
-          "optional": true
+          "ref": "1⅓ cups"
         },
         {
           "id": "gmilk",
           "name": "Whole milk",
           "short": "milk",
           "kind": "wet",
-          "qty": 0.3333,
-          "unit": "cup",
-          "prep": "Cream or half-and-half works too.",
-          "optional": true
+          "qty": 3.5,
+          "unit": "Tbsp",
+          "prep": "Cream or half-and-half works too."
         },
         {
           "id": "gvanilla",
           "name": "Vanilla extract",
           "short": "vanilla",
           "kind": "wet",
-          "qty": 0.5,
-          "unit": "tsp",
-          "optional": true
+          "qty": 0.3333,
+          "unit": "tsp"
         }
       ]
     },
     {
-      "name": "Cinnamon sugar coating (optional)",
+      "name": "Cinnamon sugar · for half the batch",
       "items": [
         {
           "id": "cwsugar",
           "name": "Granulated sugar",
           "short": "granulated sugar",
           "kind": "dry",
-          "qty": 150,
+          "qty": 75,
           "unit": "g",
-          "ref": "¾ cup",
-          "optional": true
+          "ref": "6 Tbsp"
         },
         {
           "id": "cbsugar",
           "name": "Light brown sugar, packed",
           "short": "brown sugar",
           "kind": "dry",
-          "qty": 60,
+          "qty": 30,
           "unit": "g",
-          "ref": "4½ Tbsp",
-          "est": true,
-          "optional": true
+          "ref": "2¼ Tbsp",
+          "est": true
         },
         {
           "id": "ccinn",
           "name": "Ground cinnamon",
           "short": "cinnamon",
           "kind": "small",
-          "qty": 2.25,
-          "unit": "Tbsp",
-          "optional": true
+          "qty": 1,
+          "unit": "Tbsp"
         }
       ]
     }
@@ -287,7 +272,11 @@
       ]
     },
     {
-      "text": "When cool, roll in {csugar}. To fill, push a skewer into the center to make a hole and pipe in room-temperature jam or slightly warmed chocolate hazelnut spread. For cream, see the note below.",
+      "section": "Finish: half glazed, half cinnamon sugar",
+      "text": "For the glazed half, whisk {gsugar}, {gmilk} and {gvanilla} until smooth. Dip both sides of each doughnut while it is still warm and set it on a rack. The glaze sets in about 20 minutes."
+    },
+    {
+      "text": "For the other half, stir together {cwsugar}, {cbsugar} and {ccinn}. Roll the doughnuts in it while they are still warm.",
       "photos": [
         {
           "file": "photos/perfect-yeast-doughnuts/steps/11-coating-1.jpg",
@@ -298,7 +287,8 @@
           "caption": "Coated all over"
         }
       ]
-    }
+    },
+    "To fill, push a skewer into the center to make a hole and pipe in room-temperature jam or slightly warmed chocolate hazelnut spread. For cream, see the note below."
   ],
   "notes": [
     {
@@ -322,12 +312,8 @@
       "text": "With an iSi whipper or a piping bag, fill split doughnuts just before serving."
     },
     {
-      "title": "Glaze instead of sugar",
-      "text": "Whisk {gsugar}, {gmilk} and {gvanilla} until smooth. Dip both sides of each doughnut while it is still warm and set it on a rack. The glaze sets in about 20 minutes. The glaze amounts come from a 12-doughnut recipe."
-    },
-    {
-      "title": "Cinnamon sugar instead of plain sugar",
-      "text": "Stir together {cwsugar}, {cbsugar} and {ccinn}. Roll the doughnuts in it while they are still warm. These amounts are 1½ times the source's coating, an estimate to cover the full batch with holes."
+      "title": "Glaze and coating amounts",
+      "text": "Each is sized for half the batch. Both are estimates scaled from the sources: the glaze is two-thirds of a 12-doughnut glaze, and the cinnamon sugar is three-quarters of the source's coating with the cinnamon rounded to a level tablespoon. To finish the whole batch one way, double that one."
     }
   ],
   "scaling": {
