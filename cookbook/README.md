@@ -20,7 +20,7 @@ Volumes are US units only (`tsp`, `Tbsp`, `cup`); the page never shows millilitr
 - `est: true` marks a gram weight converted from a cup measure.
 - `ref` is the original measure, shown at base size only. It shows for any item, not just dry.
 - `qty_max` makes a range. `packet` shows yeast packets.
-- Write step amounts as `{id}` so they scale. `derived` holds counts such as pieces of dough.
+- Write step amounts as `{id}` so they scale. Wrap words in `**double asterisks**` to bold them in a step or note. `derived` holds counts such as pieces of dough.
 
 ## Sources
 List every source under `"sources"`. Use role `adapted from` for the original recipe and `reference` for anything else you drew on. A web `url` becomes a link; leave it empty for a book.

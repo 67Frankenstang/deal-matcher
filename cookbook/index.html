@@ -186,7 +186,7 @@ function qty(it,k){ // -> {q, sub}
  return{q,sub}}
 function derived(d,k){const v=d.base*k;if(d.round==="g")return Math.round(v)+" g";return String(Math.max(d.min||0,Math.round(v)))}
 function fill(text,r,k){ // escape first, then swap {id} for the scaled amount
- return esc(text).replace(/\{([a-z0-9_-]+)\}/gi,(m,id)=>{
+ return esc(text).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\{([a-z0-9_-]+)\}/gi,(m,id)=>{
   for(const g of r.groups)for(const it of g.items)if(it.id===id){const o=qty(it,k),q=o.q;let n=it.short||it.name.toLowerCase();if(o.one)n=it.short_one||n.replace(/s$/,"");return "<b>"+esc(q)+"</b> "+esc(n)}
   const d=(r.derived||[]).find(x=>x.id===id);return d?"<b>"+esc(derived(d,k))+"</b>":m})}
 
