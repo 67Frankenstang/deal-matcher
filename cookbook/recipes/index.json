@@ -2,6 +2,32 @@
   "cookbook": "Acree Family Cookbook",
   "keeper": "DeWayne",
   "updated": "2026-12-15",
+  "categories": [
+    {
+      "id": "breads",
+      "label": "Breads & breakfast"
+    },
+    {
+      "id": "appetizers",
+      "label": "Appetizers"
+    },
+    {
+      "id": "soups",
+      "label": "Soups"
+    },
+    {
+      "id": "mains",
+      "label": "Mains"
+    },
+    {
+      "id": "sides",
+      "label": "Sides"
+    },
+    {
+      "id": "desserts",
+      "label": "Desserts"
+    }
+  ],
   "recipes": [
     "blueberry-banana-muffins",
     "rosemary-grissini",

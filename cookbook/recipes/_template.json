@@ -3,6 +3,7 @@
   "id": "file-name-without-json",
   "title": "Recipe name",
   "subtitle": "One line on what it is",
+  "category": "",
   "sources": [
     {
       "name": "Site or book name",
