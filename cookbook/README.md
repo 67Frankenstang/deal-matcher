@@ -15,10 +15,10 @@ A static recipe site. One page (`index.html`) renders every recipe from a JSON f
 | `count` | none | eggs, onions; `grams_each` covers part eggs |
 | `note` | none | `text` shown as is and never scaled, such as a pinch |
 
-A `wet` item may use `ml` when the source gives millilitres. `yield.label` replaces "Makes N" when a recipe scales by something other than servings, such as turkey weight.
+Volumes are US units only (`tsp`, `Tbsp`, `cup`); the page never shows millilitres. Convert a metric source to US volume and put the source's own measure in `ref`. `yield.label` replaces "Makes N" when a recipe scales by something other than servings, such as turkey weight.
 
 - `est: true` marks a gram weight converted from a cup measure.
-- `ref` is the original measure, shown at base size only.
+- `ref` is the original measure, shown at base size only. It shows for any item, not just dry.
 - `qty_max` makes a range. `packet` shows yeast packets.
 - Write step amounts as `{id}` so they scale. `derived` holds counts such as pieces of dough.
 

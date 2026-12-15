@@ -62,8 +62,8 @@
           "name": "Canned pineapple juice",
           "short": "pineapple juice",
           "kind": "wet",
-          "qty": 250,
-          "unit": "ml",
+          "qty": 1,
+          "unit": "cup",
           "prep": "Canned or bottled only; see the pineapple juice note."
         },
         {
@@ -79,8 +79,8 @@
           "name": "Rice vinegar",
           "short": "rice vinegar",
           "kind": "wet",
-          "qty": 85,
-          "unit": "ml",
+          "qty": 0.3333,
+          "unit": "cup",
           "prep": "Apple cider vinegar works too."
         },
         {
@@ -178,8 +178,8 @@
           "name": "Neutral oil, for frying",
           "short": "frying oil",
           "kind": "wet",
-          "qty": 500,
-          "unit": "ml"
+          "qty": 2,
+          "unit": "cup"
         }
       ]
     },

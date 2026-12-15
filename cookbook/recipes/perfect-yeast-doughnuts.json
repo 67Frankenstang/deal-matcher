@@ -127,16 +127,19 @@
           "name": "Buttermilk, room temperature",
           "short": "buttermilk",
           "kind": "wet",
-          "qty": 140,
-          "unit": "ml"
+          "qty": 9.5,
+          "unit": "Tbsp",
+          "ref": "5 oz",
+          "prep": "⚠ The source gives 5 oz by weight. This volume is an estimate; weigh 142 g if you can."
         },
         {
           "id": "oil",
           "name": "Olive oil, for frying",
           "short": "oil",
           "kind": "wet",
-          "qty": 454,
-          "unit": "ml"
+          "qty": 2,
+          "unit": "cup",
+          "ref": "16 oz"
         }
       ]
     },

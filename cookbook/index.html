@@ -171,18 +171,17 @@ function vol(t){ // t is teaspoons
  if(t>=3){const tb=Math.floor(t/3+0.07),r=t-3*tb;if(Math.abs(r)<0.2)return tb+" Tbsp";if(Math.abs(r-1.5)<0.2)return (tb?tb:"")+"½ Tbsp";return tb+" Tbsp + "+frac(r)+" tsp"}
  return frac(t)+" tsp"}
 const gr=g=>g>=2000?(Math.round(g/100)/10)+" kg":g<10?(Math.round(g*2)/2)+" g":Math.round(g)+" g";
-const ml=t=>{const m=t*4.93;return (m<20?Math.round(m):Math.round(m/5)*5)+" ml"};
 function qty(it,k){ // -> {q, sub}
  const sub=[];
  if(it.kind==="note")return{q:it.text||"",sub};
- if(it.kind==="dry"){if(it.ref&&k===1)sub.push(it.ref);return{q:gr(it.qty*k),sub}}
+ if(it.ref&&k===1)sub.push(it.ref);
+ if(it.kind==="dry")return{q:gr(it.qty*k),sub};
  if(it.kind==="count"){const h=x=>it.grams_each?x:Math.max(0.5,Math.round(x*2)/2),n=h(it.qty*k),near=x=>Math.abs(x-Math.round(x))<0.06,f=x=>near(x)?String(Math.round(x)):frac(x);
   if(!near(n)&&it.grams_each)sub.push("≈ "+Math.round(n*it.grams_each)+" g"+(it.grams_label?" "+it.grams_label:""));
   return{q:f(n)+(it.qty_max?"–"+f(h(it.qty_max*k)):""),sub,one:!it.qty_max&&n<=1.06}}
- if(it.unit==="ml"){const m=it.qty*k;return{q:(k===1||m<20?Math.round(m):Math.round(m/5)*5)+" ml",sub}}
- const t=it.qty*(TSP[it.unit]||1)*k;let q=vol(t);
- if(it.qty_max){const hi=vol(it.qty_max*(TSP[it.unit]||1)*k),u=q.split(" ").pop();q=(hi.endsWith(" "+u)&&q.split(" ").length===2&&hi.split(" ").length===2?q.split(" ")[0]:q)+"–"+hi}
- if(it.kind==="wet"&&t>=3)sub.push(ml(t));
+ const tu=x=>it.unit==="ml"?x*k/4.93:x*(TSP[it.unit]||1)*k;
+ const t=tu(it.qty);let q=vol(t);
+ if(it.qty_max){const hi=vol(tu(it.qty_max)),u=q.split(" ").pop();q=(hi.endsWith(" "+u)&&q.split(" ").length===2&&hi.split(" ").length===2?q.split(" ")[0]:q)+"–"+hi}
  if(it.packet){const p=Math.round(t/it.packet*4)/4;sub.push((k===1?"":"≈ ")+p+(p===1?" packet":" packets"))}
  return{q,sub}}
 function derived(d,k){const v=d.base*k;if(d.round==="g")return Math.round(v)+" g";return String(Math.max(d.min||0,Math.round(v)))}
