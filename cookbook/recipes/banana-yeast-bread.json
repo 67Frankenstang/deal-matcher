@@ -173,6 +173,30 @@
           "kind": "small",
           "qty": 0.25,
           "unit": "tsp"
+        },
+        {
+          "id": "walnuts",
+          "name": "Walnuts, chopped",
+          "short": "chopped walnuts",
+          "kind": "dry",
+          "qty": 28,
+          "unit": "g",
+          "ref": "¼ cup",
+          "est": true,
+          "optional": true,
+          "prep": "DeWayne's addition. Use more or less to taste."
+        },
+        {
+          "id": "craisins",
+          "name": "Craisins (dried cranberries)",
+          "short": "Craisins",
+          "kind": "dry",
+          "qty": 28,
+          "unit": "g",
+          "ref": "¼ cup",
+          "est": true,
+          "optional": true,
+          "prep": "DeWayne's addition. Use more or less to taste."
         }
       ]
     }
@@ -203,7 +227,7 @@
   "notes": [
     {
       "title": "Walnuts and Craisins",
-      "text": "DeWayne adds chopped walnuts and Craisins (dried cranberries) to the swirl. He thinks it makes the loaf better. Scatter them over the cinnamon sugar before rolling up the dough."
+      "text": "DeWayne adds {walnuts} and {craisins} to the swirl of each batch, or more or less to taste. He thinks it makes the loaf better. Scatter them over the cinnamon sugar before rolling up the dough."
     },
     {
       "title": "Serving",
