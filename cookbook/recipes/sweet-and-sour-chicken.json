@@ -16,7 +16,7 @@
       "author": "",
       "url": "https://www.daringgourmet.com/best-sweet-and-sour-sauce/",
       "role": "adapted from",
-      "note": "Sweet and sour sauce, scaled to ¾ of the original 2-cup batch"
+      "note": "Sweet and sour sauce, at the original 2-cup batch"
     }
   ],
   "status": "testing",
@@ -175,7 +175,7 @@
           "name": "Canned pineapple juice",
           "short": "pineapple juice",
           "kind": "wet",
-          "qty": 190,
+          "qty": 250,
           "unit": "ml",
           "prep": "Canned or bottled only; see the pineapple juice note."
         },
@@ -184,7 +184,7 @@
           "name": "Light brown sugar, packed",
           "short": "brown sugar",
           "kind": "dry",
-          "qty": 124,
+          "qty": 165,
           "unit": "g"
         },
         {
@@ -192,7 +192,7 @@
           "name": "Rice vinegar",
           "short": "rice vinegar",
           "kind": "wet",
-          "qty": 64,
+          "qty": 85,
           "unit": "ml",
           "prep": "Apple cider vinegar works too."
         },
@@ -201,7 +201,7 @@
           "name": "Ketchup",
           "short": "ketchup",
           "kind": "wet",
-          "qty": 2.25,
+          "qty": 3,
           "unit": "Tbsp",
           "prep": "⚠ The source gives weight, not volume. This is an estimate; weigh it if you can."
         },
@@ -210,7 +210,7 @@
           "name": "Soy sauce or tamari",
           "short": "soy sauce",
           "kind": "wet",
-          "qty": 1.5,
+          "qty": 2,
           "unit": "Tbsp",
           "prep": "⚠ The source gives weight, not volume. This is an estimate; weigh it if you can."
         },
@@ -219,7 +219,7 @@
           "name": "Cornstarch, for the sauce",
           "short": "cornstarch",
           "kind": "small",
-          "qty": 1.125,
+          "qty": 1.5,
           "unit": "Tbsp"
         },
         {
@@ -227,7 +227,7 @@
           "name": "Water, for the sauce",
           "short": "water",
           "kind": "wet",
-          "qty": 1.5,
+          "qty": 2,
           "unit": "Tbsp"
         },
         {
@@ -247,7 +247,7 @@
     "Heat {fryoil} in a wok or heavy pot to 350°F (175°C). Use a thermometer.",
     "Fry in batches without crowding until golden and 165°F (74°C) inside, about 4–5 minutes per batch. Drain on a wire rack, not paper towels.",
     "Heat {oil} in a clean wok over high heat. Stir-fry {bell}, {onion} and {garlic} for 90 seconds, until the pepper and onion just start to soften.",
-    "Add {pineapple} and the sauce and bring to a simmer. Add the chicken and toss 60–90 seconds, until every piece is glazed and the sauce clings instead of pooling.",
+    "Add {pineapple} and about three-quarters of the sauce (all of it if you like it saucy) and bring to a simmer. Add the chicken and toss 60–90 seconds, until every piece is glazed and the sauce clings instead of pooling.",
     "Serve at once over rice. The crust starts to soften as soon as it meets the sauce, so this is not a make-ahead dish."
   ],
   "notes": [
@@ -256,8 +256,8 @@
       "text": "For a thicker, crisper crust, dredge twice: egg, cornstarch, egg, cornstarch. Do this when the sauce is thin. With a thick, reduced sauce one coat is enough."
     },
     {
-      "title": "Sauce amount",
-      "text": "The sauce makes about 1½ cups for 4 servings, which coats generously. For a lighter glaze, hold some back; leftover sauce keeps 2–3 weeks in the fridge."
+      "title": "It makes extra sauce",
+      "text": "The sauce makes about 2 cups, more than the chicken needs. About three-quarters coats it generously. Serve the rest on the side for anyone who likes more sauce, or keep it for leftovers; it keeps 2–3 weeks in the fridge."
     },
     {
       "title": "Make the sauce ahead",
