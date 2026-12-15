@@ -17,6 +17,13 @@
       "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
       "role": "reference",
       "note": "Teaspoon equivalent for the yeast"
+    },
+    {
+      "name": "Sally's Baking Addiction",
+      "author": "Sally McKenney",
+      "url": "https://sallysbakingaddiction.com/how-to-make-homemade-glazed-doughnuts/",
+      "role": "reference",
+      "note": "Glaze amounts and method"
     }
   ],
   "status": "testing",
@@ -170,6 +177,40 @@
           "optional": true
         }
       ]
+    },
+    {
+      "name": "Glaze (optional)",
+      "items": [
+        {
+          "id": "gsugar",
+          "name": "Powdered sugar, sifted",
+          "short": "powdered sugar",
+          "kind": "dry",
+          "qty": 240,
+          "unit": "g",
+          "ref": "2 cups",
+          "optional": true
+        },
+        {
+          "id": "gmilk",
+          "name": "Whole milk",
+          "short": "milk",
+          "kind": "wet",
+          "qty": 0.3333,
+          "unit": "cup",
+          "prep": "Cream or half-and-half works too.",
+          "optional": true
+        },
+        {
+          "id": "gvanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "kind": "wet",
+          "qty": 0.5,
+          "unit": "tsp",
+          "optional": true
+        }
+      ]
     }
   ],
   "derived": [
@@ -237,6 +278,10 @@
     {
       "title": "Filling with cream",
       "text": "With an iSi whipper or a piping bag, fill split doughnuts just before serving."
+    },
+    {
+      "title": "Glaze instead of sugar",
+      "text": "Whisk {gsugar}, {gmilk} and {gvanilla} until smooth. Dip both sides of each doughnut while it is still warm and set it on a rack. The glaze sets in about 20 minutes. The glaze amounts come from a 12-doughnut recipe."
     }
   ],
   "scaling": {
