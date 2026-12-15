@@ -184,6 +184,13 @@
   "scaling": {
     "note": "The shaping is written for 12 rolls in one 9-inch pan. For more, divide the dough into 12-roll portions and shape and bake each in its own pan. Oven temperature and time stay the same."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/fluffy-dinner-rolls/2026-11-25-a.jpg",
+      "caption": "Brushed with butter, fresh from the oven",
+      "by": "DeWayne",
+      "date": "2026-11-25"
+    }
+  ],
   "log": []
 }
