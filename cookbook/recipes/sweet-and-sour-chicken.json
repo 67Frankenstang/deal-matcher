@@ -2,14 +2,21 @@
   "schema": 1,
   "id": "sweet-and-sour-chicken",
   "title": "Sweet and sour chicken",
-  "subtitle": "Cornstarch-fried chicken tossed in sweet and sour sauce with peppers, onion and pineapple",
+  "subtitle": "Cornstarch-fried chicken tossed in a homemade pineapple sweet and sour sauce with peppers, onion and pineapple",
   "sources": [
     {
       "name": "our own kitchen",
       "author": "",
       "url": "",
       "role": "from",
-      "note": "House recipe"
+      "note": "The chicken and stir-fry"
+    },
+    {
+      "name": "The Daring Gourmet",
+      "author": "",
+      "url": "https://www.daringgourmet.com/best-sweet-and-sour-sauce/",
+      "role": "adapted from",
+      "note": "Sweet and sour sauce, scaled to ¾ of the original 2-cup batch"
     }
   ],
   "status": "testing",
@@ -29,6 +36,10 @@
     8
   ],
   "facts": [
+    {
+      "label": "Sauce",
+      "text": "about 5 min"
+    },
     {
       "label": "Fry",
       "text": "350°F · 4–5 min per batch"
@@ -108,14 +119,6 @@
           "unit": "ml"
         },
         {
-          "id": "sauce",
-          "name": "Your sweet and sour sauce",
-          "short": "sweet and sour sauce",
-          "kind": "wet",
-          "qty": 1.5,
-          "unit": "cup"
-        },
-        {
           "id": "oil",
           "name": "Neutral oil, for stir-frying",
           "short": "oil",
@@ -163,15 +166,88 @@
           "name_one": "Garlic clove, minced"
         }
       ]
+    },
+    {
+      "name": "Sweet and sour sauce",
+      "items": [
+        {
+          "id": "juice",
+          "name": "Canned pineapple juice",
+          "short": "pineapple juice",
+          "kind": "wet",
+          "qty": 190,
+          "unit": "ml",
+          "prep": "Canned or bottled only; see the pineapple juice note."
+        },
+        {
+          "id": "bsugar",
+          "name": "Light brown sugar, packed",
+          "short": "brown sugar",
+          "kind": "dry",
+          "qty": 124,
+          "unit": "g"
+        },
+        {
+          "id": "vinegar",
+          "name": "Rice vinegar",
+          "short": "rice vinegar",
+          "kind": "wet",
+          "qty": 64,
+          "unit": "ml",
+          "prep": "Apple cider vinegar works too."
+        },
+        {
+          "id": "ketchup",
+          "name": "Ketchup",
+          "short": "ketchup",
+          "kind": "wet",
+          "qty": 2.25,
+          "unit": "Tbsp",
+          "prep": "⚠ The source gives weight, not volume. This is an estimate; weigh it if you can."
+        },
+        {
+          "id": "soy",
+          "name": "Soy sauce or tamari",
+          "short": "soy sauce",
+          "kind": "wet",
+          "qty": 1.5,
+          "unit": "Tbsp",
+          "prep": "⚠ The source gives weight, not volume. This is an estimate; weigh it if you can."
+        },
+        {
+          "id": "sscorn",
+          "name": "Cornstarch, for the sauce",
+          "short": "cornstarch",
+          "kind": "small",
+          "qty": 1.125,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "sswater",
+          "name": "Water, for the sauce",
+          "short": "water",
+          "kind": "wet",
+          "qty": 1.5,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "color",
+          "name": "Red food coloring",
+          "kind": "note",
+          "text": "A drop or two",
+          "optional": true
+        }
+      ]
     }
   ],
   "derived": [],
   "steps": [
+    "Make the sauce: put {juice}, {bsugar}, {vinegar}, {ketchup} and {soy} in a small saucepan and bring to a boil. Stir {sscorn} into {sswater} until smooth, stir it into the pan, and simmer about 1 minute, stirring constantly, until thick. If you like, stir in a drop or two of red food coloring, then take it off the heat.",
     "Toss {chicken} with {salt} and {pepper}. Dip each piece in {egg}, then dredge it in {cornstarch}, pressing so it sticks. Rest 5 minutes on a wire rack so the coating sets and stays on in the oil.",
     "Heat {fryoil} in a wok or heavy pot to 350°F (175°C). Use a thermometer.",
     "Fry in batches without crowding until golden and 165°F (74°C) inside, about 4–5 minutes per batch. Drain on a wire rack, not paper towels.",
     "Heat {oil} in a clean wok over high heat. Stir-fry {bell}, {onion} and {garlic} for 90 seconds, until the pepper and onion just start to soften.",
-    "Add {pineapple} and {sauce} and bring to a simmer. Add the chicken and toss 60–90 seconds, until every piece is glazed and the sauce clings instead of pooling.",
+    "Add {pineapple} and the sauce and bring to a simmer. Add the chicken and toss 60–90 seconds, until every piece is glazed and the sauce clings instead of pooling.",
     "Serve at once over rice. The crust starts to soften as soon as it meets the sauce, so this is not a make-ahead dish."
   ],
   "notes": [
@@ -181,16 +257,39 @@
     },
     {
       "title": "Sauce amount",
-      "text": "{sauce} coats generously. Use less for a light glaze."
+      "text": "The sauce makes about 1½ cups for 4 servings, which coats generously. For a lighter glaze, hold some back; leftover sauce keeps 2–3 weeks in the fridge."
     },
     {
-      "title": "⚠ Sauce recipe missing",
-      "text": "This calls for your own sweet and sour sauce, which is not written down in the saved file yet."
+      "title": "Make the sauce ahead",
+      "text": "The sauce can be made up to 2–3 weeks ahead. Cool it, refrigerate it airtight, and warm it in the wok in step 6."
+    },
+    {
+      "title": "Pineapple juice",
+      "text": "Fresh-squeezed pineapple juice has enzymes that break down the cornstarch, so the sauce won't stay thick. Use canned or bottled juice."
     }
   ],
   "scaling": {
     "note": "Oil temperature and frying time per batch stay the same. More chicken means more batches, not a fuller pot."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/sweet-and-sour-chicken/2026-08-19-a.jpg",
+      "caption": "In the pan, ready to serve",
+      "by": "DeWayne",
+      "date": "2026-08-19"
+    },
+    {
+      "file": "photos/sweet-and-sour-chicken/2026-08-19-b.jpg",
+      "caption": "Glazed and ready",
+      "by": "DeWayne",
+      "date": "2026-08-19"
+    },
+    {
+      "file": "photos/sweet-and-sour-chicken/2026-08-19-c.jpg",
+      "caption": "Close-up",
+      "by": "DeWayne",
+      "date": "2026-08-19"
+    }
+  ],
   "log": []
 }
