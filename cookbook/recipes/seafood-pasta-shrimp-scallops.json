@@ -102,7 +102,8 @@
           "short": "kosher salt",
           "kind": "small",
           "qty": 3,
-          "unit": "Tbsp"
+          "unit": "Tbsp",
+          "prep": "Brine only, separate from the pasta salt. The source gives 3 Tbsp in 16 oz water in both its method and its recipe card."
         },
         {
           "id": "brinewater",
@@ -136,7 +137,7 @@
           "kind": "small",
           "qty": 1,
           "unit": "Tbsp",
-          "prep": "⚠ The source lists 1 Tbsp kosher salt without saying where it goes. Assumed for the pasta water."
+          "prep": "⚠ The source's card lists 1 Tbsp kosher salt and notes the brine needs more; its method only says \"well salted water\". This 1 Tbsp is taken to be for the pasta water."
         }
       ]
     },
