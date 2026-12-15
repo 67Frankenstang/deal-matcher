@@ -26,6 +26,7 @@ header{background:var(--band);color:var(--bandink);padding:22px 0 20px}
 header a.back{color:inherit;font-size:15px;opacity:.9;text-decoration:none;display:inline-block;padding:6px 0;margin-bottom:4px}
 header a.back:hover{text-decoration:underline}
 header h1{font-size:clamp(32px,6vw,48px)}
+header .upd{font-size:.8rem;opacity:.8;letter-spacing:.02em;margin-bottom:4px}header .upd:empty{display:none}
 header .sub{font-family:Spectral,serif;font-style:italic;opacity:.88;margin-top:4px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:15px}
 .meta b{color:var(--gold)}
@@ -190,10 +191,19 @@ function fill(text,r,k){ // escape first, then swap {id} for the scaled amount
   for(const g of r.groups)for(const it of g.items)if(it.id===id){const o=qty(it,k),q=o.q;let n=it.short||it.name.toLowerCase();if(o.one)n=it.short_one||n.replace(/s$/,"");return "<b>"+esc(q)+"</b> "+esc(n)}
   const d=(r.derived||[]).find(x=>x.id===id);return d?"<b>"+esc(derived(d,k))+"</b>":m})}
 
+/* ---------- last updated: newest commit touching cookbook/, falls back to index.json "updated" ---------- */
+let updated=null,updTried=false;
+function fmtDate(v){const d=/^\d{4}-\d{2}-\d{2}$/.test(v)?new Date(v+"T12:00:00"):new Date(v);return isNaN(d)?"":d.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
+function updText(){const v=updated||book.updated;const t=v?fmtDate(v):"";return t?"Last updated "+esc(t):""}
+function loadUpdated(){if(updTried)return;updTried=true;
+ fetch("https://api.github.com/repos/67Frankenstang/deal-matcher/commits?path=cookbook&per_page=1",{cache:"no-store"})
+  .then(r=>r.ok?r.json():null).then(a=>{const d=a&&a[0]&&a[0].commit&&a[0].commit.committer&&a[0].commit.committer.date;
+   if(d){updated=d;const e=document.getElementById("upd");if(e)e.innerHTML=updText()}}).catch(()=>{})}
+
 /* ---------- list view ---------- */
 function showList(){
  cur=null;releaseLock();document.title=book.cookbook;
- $("head").innerHTML=`<h1>${esc(book.cookbook)}</h1><div class="sub">${Object.keys(recipes).length} recipes · weights in grams, liquids by volume</div>`;
+ $("head").innerHTML=`<div class="upd" id="upd">${updText()}</div><h1>${esc(book.cookbook)}</h1><div class="sub">${Object.keys(recipes).length} recipes</div>`;loadUpdated();
  $("app").innerHTML=`<input class="find" id="find" type="search" placeholder="Search by name or tag" aria-label="Search recipes"><div class="cards" id="cards"></div>`;
  const draw=()=>{const f=$("find").value.trim().toLowerCase();
   const list=book.recipes.map(id=>recipes[id]).filter(r=>r&&(!f||(r.title+" "+(r.tags||[]).join(" ")).toLowerCase().includes(f)));
