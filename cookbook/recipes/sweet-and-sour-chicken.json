@@ -89,8 +89,7 @@
           "short": "ketchup",
           "kind": "wet",
           "qty": 3,
-          "unit": "Tbsp",
-          "prep": "⚠ The source gives weight, not volume. This is an estimate; weigh it if you can."
+          "unit": "Tbsp"
         },
         {
           "id": "soy",
@@ -98,8 +97,7 @@
           "short": "soy sauce",
           "kind": "wet",
           "qty": 2,
-          "unit": "Tbsp",
-          "prep": "⚠ The source gives weight, not volume. This is an estimate; weigh it if you can."
+          "unit": "Tbsp"
         },
         {
           "id": "sscorn",
