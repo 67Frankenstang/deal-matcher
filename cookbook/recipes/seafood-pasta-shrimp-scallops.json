@@ -193,6 +193,15 @@
           "qty": 0.3333,
           "unit": "cup",
           "prep": "Not Chardonnay. Pinot Grigio or Sauvignon Blanc; see the wine note. Water works if you'd rather skip wine."
+        },
+        {
+          "id": "sdt",
+          "name": "Sun-dried tomatoes, chopped",
+          "short": "sun-dried tomatoes",
+          "kind": "note",
+          "text": "To taste",
+          "optional": true,
+          "prep": "DeWayne's addition."
         }
       ]
     },
@@ -222,6 +231,10 @@
     "Serve right away with {lemon} for squeezing, and crusty bread to mop up the sauce."
   ],
   "notes": [
+    {
+      "title": "Sun-dried tomatoes",
+      "text": "DeWayne adds chopped sun-dried tomatoes to taste. Toss them in with the pasta in step 7 so they warm through in the sauce."
+    },
     {
       "title": "Wine — no Chardonnay",
       "text": "Skip Chardonnay for this dish (DeWayne's call). Use a crisp, dry, unoaked white you'd drink, ideally 10–13% alcohol: Pinot Grigio (the most neutral, safest pick), Sauvignon Blanc (sharper acidity that suits seafood), Vermentino, Verdicchio, Picpoul de Pinet, Muscadet or Vinho Verde. Avoid anything sweet and anything labeled \"cooking wine\". No wine? Use water, as the author suggests."
