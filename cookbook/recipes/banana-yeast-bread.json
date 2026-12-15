@@ -217,6 +217,25 @@
   "scaling": {
     "note": "Each loaf needs its own 9 by 5-inch pan. Divide a bigger batch after the first rise and shape each loaf separately. Oven temperature and time stay the same."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/banana-yeast-bread/2025-10-24-a.jpg",
+      "caption": "Sliced, showing the swirl",
+      "by": "DeWayne",
+      "date": "2025-10-24"
+    },
+    {
+      "file": "photos/banana-yeast-bread/2025-10-24-b.jpg",
+      "caption": "Three loaves cooling",
+      "by": "DeWayne",
+      "date": "2025-10-24"
+    },
+    {
+      "file": "photos/banana-yeast-bread/2026-05-02-a.jpg",
+      "caption": "A later batch, turned out of the pans",
+      "by": "DeWayne",
+      "date": "2026-05-02"
+    }
+  ],
   "log": []
 }
