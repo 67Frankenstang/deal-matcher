@@ -283,6 +283,19 @@
   "scaling": {
     "note": "Use one 10–12 cup Bundt pan per 12-serving batch and bake each separately. Oven temperature and time stay the same."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/homemade-monkey-bread/2025-11-26-a.jpg",
+      "caption": "Turned out of the pan",
+      "by": "DeWayne",
+      "date": "2025-11-26"
+    },
+    {
+      "file": "photos/homemade-monkey-bread/2025-11-26-b.jpg",
+      "caption": "In the oven, sauce poured over",
+      "by": "DeWayne",
+      "date": "2025-11-26"
+    }
+  ],
   "log": []
 }
