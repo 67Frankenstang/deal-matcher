@@ -190,8 +190,28 @@
     "Set the rings and the holes on their own squares of parchment on a baking sheet. Warm the oven for 1 minute only, setting a timer, then turn it off. Put the tray in the oven with a jug of just-boiled water, so the steam keeps a skin from forming.",
     "Divide the covered half of the dough into quarters, then cut each quarter in half to make {balls} equal pieces. Roll each into a smooth ball and set each on its own parchment square on a baking sheet. Put them in the oven with the rings and let everything rise until doubled.",
     "Heat {oil} to about 350°F (180°C). Without a thermometer, test with a doughnut hole: if it doesn't fry at once the oil is too cold, and if it browns at once the oil is too hot.",
-    "Lower each doughnut in on its paper. Turn it as soon as the underside is golden, and drain on paper towels when both sides are done.",
-    "When cool, roll in {csugar}. To fill, push a skewer into the center to make a hole and pipe in room-temperature jam or slightly warmed chocolate hazelnut spread. For cream, see the note below."
+    {
+      "text": "Lower each doughnut in on its paper. Turn it as soon as the underside is golden, and drain on paper towels when both sides are done.",
+      "photos": [
+        {
+          "file": "photos/perfect-yeast-doughnuts/steps/10-frying.jpg",
+          "caption": "Turn when the underside is golden"
+        }
+      ]
+    },
+    {
+      "text": "When cool, roll in {csugar}. To fill, push a skewer into the center to make a hole and pipe in room-temperature jam or slightly warmed chocolate hazelnut spread. For cream, see the note below.",
+      "photos": [
+        {
+          "file": "photos/perfect-yeast-doughnuts/steps/11-coating-1.jpg",
+          "caption": "Rolling in cinnamon sugar"
+        },
+        {
+          "file": "photos/perfect-yeast-doughnuts/steps/11-coating-2.jpg",
+          "caption": "Coated all over"
+        }
+      ]
+    }
   ],
   "notes": [
     {
@@ -218,6 +238,19 @@
   "scaling": {
     "note": "Frying temperature stays the same. Fry in batches without crowding; the frying oil does not need to scale exactly, only enough depth to float the doughnuts."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/perfect-yeast-doughnuts/2025-10-19-a.jpg",
+      "caption": "Rolled in cinnamon sugar",
+      "by": "DeWayne",
+      "date": "2025-10-19"
+    },
+    {
+      "file": "photos/perfect-yeast-doughnuts/2025-10-19-b.jpg",
+      "caption": "Glazed batch, with the holes",
+      "by": "DeWayne",
+      "date": "2025-10-19"
+    }
+  ],
   "log": []
 }
