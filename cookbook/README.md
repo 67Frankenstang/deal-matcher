@@ -27,7 +27,10 @@ List every source under `"sources"`. Use role `adapted from` for the original re
 
 ## Photos, notes and status
 - Recipe photos go in `photos/<id>/` and are listed under `"photos"`.
+- Step photos go in `photos/<id>/steps/`. A step is normally a string. To add photos, make it an object: `{"text": "Shape the dough.", "photos": [{"file": "photos/<id>/steps/03-shaping.jpg", "caption": "Seam side down"}]}`. `caption` is optional. Tapping a step photo opens it enlarged.
 - Family notes: the form on each recipe sends the note to a Google Sheet through the web app address in `notes_api` (in `recipes/index.json`). A note shows on the site once its Approved box is ticked. The script is in `notes-backend/Code.gs`.
+- A note can carry up to 4 photos (`MAX_PHOTOS` in `Code.gs`). Until the script is redeployed, the page falls back to one photo per note.
+- After changing `notes-backend/Code.gs`, paste it into the Apps Script editor, then use Deploy → Manage deployments → edit (pencil) → New version. This keeps the web app address the same, so `notes_api` does not change.
 - The Recipes tab of that sheet sets each recipe's status. Votes come from approved notes.
 - With `notes_api` empty, notes stay on the visitor's device.
 

@@ -79,12 +79,24 @@ section.blk{margin-top:30px}
 .strip figure{margin:0;flex:0 0 auto;width:min(62vw,230px);scroll-snap-align:start}
 .strip img{width:100%;height:300px;object-fit:cover;border-radius:10px;display:block;background:var(--chip)}
 .strip figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.sph{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.sph figure{margin:0;width:calc(50% - 5px);max-width:200px}
+.sph .sp{display:block;width:100%;padding:0;border:0;background:none;border-radius:10px;cursor:zoom-in}
+.sph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;background:var(--chip)}
+.sph figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+#lb{border:0;border-radius:12px;padding:12px;max-width:96vw;max-height:96vh;background:var(--bg);color:var(--ink);text-align:center}
+#lb::backdrop{background:#000000b0}
+#lb img{max-width:calc(96vw - 24px);max-height:calc(96vh - 130px);display:block;margin:0 auto;border-radius:8px}
+#lb p{margin:8px 0;font-size:15px}
 .empty{color:var(--mute);font-size:15px;border:1px dashed var(--rule);border-radius:10px;padding:14px}
 /* log */
 .entry{border:1px solid var(--rule);border-radius:12px;padding:12px 14px;margin-bottom:10px}
 .entry .who{font-size:14px;color:var(--mute);margin-bottom:4px}
 .entry .who b{color:var(--ink)}
 .entry img{max-width:220px;width:100%;border-radius:8px;margin-top:8px;display:block}
+.entry .pics{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.entry .pics img{width:calc(50% - 4px);margin-top:0}
+.entry .pics img:only-child{width:100%}
 .entry.pending{border-style:dashed;border-color:var(--acc)}
 .entry .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .btn{min-height:44px;border-radius:10px;border:1px solid var(--rule);background:var(--chip);padding:0 14px;font-weight:600;cursor:pointer}
@@ -119,6 +131,7 @@ header .sub a{color:inherit}
  h2{color:#000!important}
  .note,.warn{background:#fff;border-left-color:#000}
  .est{color:#000}
+ .sph figure{width:1.3in}
  .wrap{max-width:none;padding:0}
  .cols{grid-template-columns:1fr 1.15fr!important;gap:18px}
  @page{margin:0.5in}
@@ -129,6 +142,9 @@ header .sub a{color:inherit}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pics=e=>Array.isArray(e.photos)?e.photos:(e.photo?[e.photo]:[]);
+const stepText=s=>typeof s==="string"?s:String(s&&s.text||"");
+const stepPics=s=>s&&typeof s==="object"&&Array.isArray(s.photos)?s.photos.filter(p=>p&&p.file):[];
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
 let book={cookbook:"Acree Family Cookbook",keeper:"",recipes:[]},recipes={},cur=null,serv=0,lock=null;
 
@@ -206,30 +222,32 @@ ${gh(r)?`<div class="add noprint ghadd"><h3 style="font-size:20px">Add a note or
   </form>`}</section>
  <section class="blk"><h2>Sources</h2><div id="srcs"></div></section>
  <p class="src">Amounts marked <span class="est">est.</span> are gram weights converted from a cup measure, so weigh them and adjust once you have baked it. Recipe file: recipes/${esc(r.id)}.json</p>`;
- if($("fBy"))$("fBy").value=store.get("cookbook.name","");
+ if($("fBy"))$("fBy").value=store.get("cookbook.name","");photoUI();
  $("dn").onclick=()=>{if(serv>1){serv--;render()}};
  $("up").onclick=()=>{if(serv<200){serv++;render()}};
  $("presets").onclick=e=>{const v=e.target.dataset&&e.target.dataset.v;if(v){serv=+v;render()}};
  $("ings").onchange=e=>{if(e.target.type==="checkbox")e.target.closest("li").classList.toggle("done",e.target.checked)};
  if($("add"))$("add").onsubmit=addNote;
  if($("reload"))$("reload").onclick=()=>{loadNotes(true);loadMeta(true).then(drawMeta)};
- $("log").onclick=logClick;
+ $("log").onclick=logClick;$("steps").onclick=stepClick;
  if("wakeLock" in navigator){$("cook").hidden=false;$("cook").onclick=toggleLock}
- remote=[];remoteMsg="";render();drawPhotos();drawLog();drawSources();window.scrollTo(0,0);if(gh(r))loadNotes(false);if(API()){loadShots();loadApi(true).then(()=>{if(cur===r){drawLog();drawPhotos();drawMeta();loadShots()}})}}
+ remote=[];remoteMsg="";render();drawPhotos();drawLog();drawSources();window.scrollTo(0,0);if(gh(r))loadNotes(false);if(API()){loadShots();loadApi(true).then(()=>{if(cur===r){photoUI();drawLog();drawPhotos();drawMeta();loadShots()}})}}
 /* ---------- notes approval list: a Google Sheet behind book.notes_api ---------- */
 const API=()=>book.notes_api||"";
-let api={notes:{},votes:{},status:{}},shots={};
+let api={notes:{},votes:{},status:{},max:1},shots={};
+const lim=()=>API()?Math.max(1,+api.max||1):4;
+function photoUI(){const f=$("fPhoto");if(!f)return;const n=lim();f.multiple=n>1;f.parentNode.firstChild.nodeValue=n>1?"Photos (optional, up to "+n+")":"Photo (optional)"}
 async function loadApi(force){
  if(!API())return;
  if(!force){const c=store.get("cookbook.api",null);if(c&&Date.now()-c.t<120000){api=c.d;return}}
  try{const j=await(await fetch(API()+"?t="+Date.now())).json();if(!j.ok)throw 0;
-  api={notes:j.notes||{},votes:j.votes||{},status:j.status||{}};store.set("cookbook.api",{t:Date.now(),d:api})}catch(e){}}
+  api={notes:j.notes||{},votes:j.votes||{},status:j.status||{},max:Math.max(1,+j.max_photos||1)};store.set("cookbook.api",{t:Date.now(),d:api})}catch(e){}}
 async function sendNote(e){
- const res=await fetch(API(),{method:"POST",body:JSON.stringify({recipe:cur.id,title:cur.title,by:e.by,kind:e.type,vote:e.vote||"",text:e.text,photo:String(e.photo||"").replace(/^data:image\/jpeg;base64,/,""),website:e.web||""})});
+ const res=await fetch(API(),{method:"POST",body:JSON.stringify({recipe:cur.id,title:cur.title,by:e.by,kind:e.type,vote:e.vote||"",text:e.text,photos:pics(e).map(x=>String(x).replace(/^data:image\/jpeg;base64,/,"")),photo:String(pics(e)[0]||"").replace(/^data:image\/jpeg;base64,/,""),website:e.web||""})});
  const j=await res.json();if(!j.ok)throw new Error(j.error||"The note could not be sent.")}
 function loadShots(){
- (api.notes[cur.id]||[]).forEach(n=>{if(!n.photo||shots[n.photo]!==undefined)return;shots[n.photo]="";const r=cur;
-  fetch(API()+"?photo="+encodeURIComponent(n.photo)).then(x=>x.json()).then(j=>{if(j.ok&&j.data){shots[n.photo]=j.data;if(cur===r){drawLog();drawPhotos()}}}).catch(()=>{delete shots[n.photo]})})}
+ (api.notes[cur.id]||[]).forEach(n=>pics(n).forEach(id=>{if(!id||shots[id]!==undefined)return;shots[id]="";const r=cur;
+  fetch(API()+"?photo="+encodeURIComponent(id)).then(x=>x.json()).then(j=>{if(j.ok&&j.data){shots[id]=j.data;if(cur===r){drawLog();drawPhotos()}}}).catch(()=>{delete shots[id]})}))}
 /* ---------- status and votes: labels and reactions on the recipe's GitHub issue ---------- */
 let meta={};
 async function loadMeta(force){
@@ -260,6 +278,10 @@ function drawSources(){
  const list=cur.sources||[],isWeb=u=>/^https?:\/\//.test(u||"");
  $("srcs").innerHTML=list.length?list.map(s=>`<div class="srcrow"><div class="role">${esc(s.role||"source")}</div><b>${esc(s.name)}</b>${s.author?" · "+esc(s.author):""}${s.note?`<div class="hint">${esc(s.note)}</div>`:""}${isWeb(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\/(www\.)?/,""))}</a>`:""}</div>`).join(""):`<div class="empty">No source recorded.</div>`}
 
+function stepFigs(s,i){const p=stepPics(s);return p.length?`<div class="sph">${p.map(x=>`<figure><button type="button" class="sp"><img src="${esc(x.file)}" alt="${esc(x.caption||"Step "+(i+1)+" photo")}" data-cap="${esc(x.caption||"")}" loading="lazy"></button>${x.caption?`<figcaption>${esc(x.caption)}</figcaption>`:""}</figure>`).join("")}</div>`:""}
+function stepClick(e){const b=e.target.closest("button.sp");if(!b)return;let d=$("lb");
+ if(!d){d=document.createElement("dialog");d.id="lb";d.innerHTML=`<img alt=""><p></p><button type="button" class="btn pri">Close</button>`;d.onclick=()=>d.close();document.body.appendChild(d)}
+ const im=b.querySelector("img"),c=d.querySelector("p");d.querySelector("img").src=im.currentSrc||im.src;d.querySelector("img").alt=im.alt;c.textContent=im.dataset.cap||"";c.hidden=!c.textContent;d.showModal()}
 function render(){
  const r=cur,k=serv/r.yield.amount;
  $("sv").textContent=serv;$("mServ").textContent=serv;
@@ -267,7 +289,7 @@ function render(){
  $("ings").innerHTML=r.groups.map(g=>`<div class="grp">${esc(g.name)}</div><ul class="ing">`+g.items.map(it=>{
   const o=qty(it,k),q=o.q,sub=o.sub,nm=o.one&&it.name_one?it.name_one:it.name;if(it.prep)sub.push(it.prep);const on=checked.has(it.id);
   return `<li class="${on?"done":""}"><input type="checkbox" data-id="${esc(it.id)}" ${on?"checked":""} aria-label="Got ${esc(it.name)}"><span class="q">${esc(q)}</span><span class="n">${esc(nm)}${it.est?' <span class="est">est.</span>':""}${sub.length?`<small>${esc(sub.join(" · "))}</small>`:""}</span></li>`}).join("")+"</ul>").join("");
- $("steps").innerHTML=r.steps.map(s=>`<li>${fill(s,r,k)}</li>`).join("");
+ $("steps").innerHTML=r.steps.map((s,i)=>`<li>${fill(stepText(s),r,k)}${stepFigs(s,i)}</li>`).join("");
  $("notes").innerHTML=(r.notes||[]).map(n=>`<div class="note"><b>${esc(n.title)}.</b> ${fill(n.text,r,k)}</div>`).join("");
  $("warn").innerHTML=k!==1&&r.scaling&&r.scaling.note?`<div class="warn"><b>Scaled to ${Math.round(k*100)/100}× the tested batch.</b> ${esc(r.scaling.note)}</div>`:"";
  document.querySelectorAll("#presets button").forEach(b=>b.classList.toggle("on",+b.dataset.v===serv));
@@ -278,39 +300,42 @@ const pendKey=()=>"cookbook.pending."+cur.id;
 const pending=()=>store.get(pendKey(),[]);
 function drawPhotos(){
  const r=cur,all=[...(r.photos||[]).map(p=>({src:p.file,cap:[p.caption,p.by,p.date].filter(Boolean).join(" · ")})),
-  ...(r.log||[]).filter(e=>e.photo).map(e=>({src:e.photo,cap:[e.by,e.date].filter(Boolean).join(" · ")})),
+  ...(r.log||[]).flatMap(e=>pics(e).map(x=>({src:x,cap:[e.by,e.date].filter(Boolean).join(" · ")}))),
   ...remote.flatMap(e=>e.imgs.map(u=>({src:u,cap:e.by+" · "+e.date}))),
-  ...(api.notes[r.id]||[]).filter(n=>shots[n.photo]).map(n=>({src:shots[n.photo],cap:n.by+" · "+n.date})),
-  ...pending().filter(e=>e.photo).map(e=>({src:e.photo,cap:e.by+" · on this device only"}))];
+  ...(api.notes[r.id]||[]).flatMap(n=>pics(n).filter(id=>shots[id]).map(id=>({src:shots[id],cap:n.by+" · "+n.date}))),
+  ...pending().flatMap(e=>pics(e).map(x=>({src:x,cap:e.by+" · on this device only"})))];
  $("photos").innerHTML=all.length?`<div class="strip">${all.map(p=>`<figure><img src="${esc(p.src)}" alt="${esc(p.cap||r.title)}" loading="lazy"><figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div>`:`<div class="empty">No photos yet. Add one with a note below.</div>`}
 const kind=t=>t==="suggestion"?"Suggestion":"How it turned out";
 function drawLog(){
+ const pg=(a,by)=>a.length?`<div class="pics">${a.map(x=>`<img src="${esc(x)}" alt="Photo from ${esc(by)}">`).join("")}</div>`:"";
  const r=cur,pub=(r.log||[]).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")),pen=pending();
- const one=(e,i,p)=>`<div class="entry${p?" pending":""}"><div class="who"><b>${esc(e.by)}</b> · ${esc(e.date)} · ${kind(e.type)}${p?" · <b>"+(API()?"not sent yet":"on this device only")+"</b>":""}</div><div class="txt">${esc(e.text)}</div>${e.photo?`<img src="${esc(e.photo)}" alt="Photo from ${esc(e.by)}">`:""}${p?`<div class="acts"><button class="btn pri" data-send="${i}">${API()?"Send again":gh(cur)?"Copy my note":"Send to "+esc(book.keeper||"keeper")}</button><button class="btn" data-del="${i}">Remove</button></div>`:""}</div>`;
+ const one=(e,i,p)=>`<div class="entry${p?" pending":""}"><div class="who"><b>${esc(e.by)}</b> · ${esc(e.date)} · ${kind(e.type)}${p?" · <b>"+(API()?"not sent yet":"on this device only")+"</b>":""}</div><div class="txt">${esc(e.text)}</div>${pg(pics(e),e.by)}${p?`<div class="acts"><button class="btn pri" data-send="${i}">${API()?"Send again":gh(cur)?"Copy my note":"Send to "+esc(book.keeper||"keeper")}</button><button class="btn" data-del="${i}">Remove</button></div>`:""}</div>`;
  const rem=remote.map(e=>`<div class="entry"><div class="who"><b>${esc(e.by)}</b> · ${esc(e.date)}</div><div class="txt">${esc(e.text)}</div>${e.imgs.map(u=>`<img src="${esc(u)}" alt="Photo from ${esc(e.by)}" loading="lazy">`).join("")}</div>`).join("");
  const msg=remoteMsg?`<div class="empty">${esc(remoteMsg)}</div>`:"";
- const app=(api.notes[r.id]||[]).map(n=>`<div class="entry"><div class="who"><b>${esc(n.by)}</b> · ${esc(n.date)} · ${esc(n.kind)}${n.vote?" · "+esc(n.vote):""}</div><div class="txt">${esc(n.text)}</div>${shots[n.photo]?`<img src="${esc(shots[n.photo])}" alt="Photo from ${esc(n.by)}">`:n.photo?`<div class="hint">Loading photo…</div>`:""}</div>`).join("");
+ const app=(api.notes[r.id]||[]).map(n=>`<div class="entry"><div class="who"><b>${esc(n.by)}</b> · ${esc(n.date)} · ${esc(n.kind)}${n.vote?" · "+esc(n.vote):""}</div><div class="txt">${esc(n.text)}</div>${pg(pics(n).filter(id=>shots[id]).map(id=>shots[id]),n.by)}${pics(n).some(id=>!shots[id])?`<div class="hint">Loading photo…</div>`:""}</div>`).join("");
  $("log").innerHTML=(msg+pen.map((e,i)=>one(e,i,true)).join("")+app+rem+pub.map(e=>one(e,0,false)).join(""))||`<div class="empty">No notes yet. Be the first to say how it turned out.</div>`}
 function shrink(file){return new Promise(res=>{const img=new Image(),u=URL.createObjectURL(file);
  img.onload=()=>{const m=900,s=Math.min(1,m/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL("image/jpeg",0.72))};
  img.onerror=()=>{URL.revokeObjectURL(u);res("")};img.src=u})}
 async function addNote(ev){
  ev.preventDefault();const by=$("fBy").value.trim(),text=$("fText").value.trim();if(!by||!text)return;
- const f=$("fPhoto").files[0],photo=f?await shrink(f):"";
+ const fs=[...$("fPhoto").files],n=lim();if(fs.length>n){$("fMsg").textContent="Choose up to "+n+" photos.";return}
+ const photos=(await Promise.all(fs.map(shrink))).filter(Boolean);
  const d=new Date(),date=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
- const entry={date,by,type:$("fType").value,vote:$("fVote").value,text,photo,web:$("fWeb").value};
+ const entry={date,by,type:$("fType").value,vote:$("fVote").value,text,photos,web:$("fWeb").value};
  store.set("cookbook.name",by);
  if(API()){const go=$("fGo");go.disabled=true;$("fMsg").textContent="Sending…";
   try{await sendNote(entry);$("fMsg").textContent="Sent. It will show here for everyone once "+(book.keeper||"the cookbook keeper")+" approves it.";$("fText").value="";$("fPhoto").value="";$("fVote").value="";go.disabled=false;return}
   catch(err){go.disabled=false;$("fMsg").textContent="It could not be sent just now. It is saved below; tap Send again when you are back online."}}
  const list=pending();list.unshift(entry);
- const ok=store.set(pendKey(),list)||(list[0].photo="",store.set(pendKey(),list));
+ const ok=store.set(pendKey(),list)||(list[0].photo="",list[0].photos=[],store.set(pendKey(),list));
  store.set("cookbook.name",by);
  if(!API())$("fMsg").textContent=ok?"Saved on this device. Use Send so it can be added for everyone.":"This browser would not save the note. Copy your text before leaving the page.";
  if(ok){$("fText").value="";$("fPhoto").value=""}
  drawLog();drawPhotos()}
-function message(e){const j={date:e.date,by:e.by,type:e.type,text:e.text,photo:e.photo?"photos/"+cur.id+"/"+e.date+"-"+e.by.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".jpg":""};
- return `Cookbook note for "${cur.title}"\nFrom ${e.by} on ${e.date} (${kind(e.type)}):\n${e.text}\n${e.photo?"\nPhoto attached or sent with this message.\n":""}\nLine for recipes/${cur.id}.json, in "log":\n${JSON.stringify(j)}`}
+function message(e){const ps=pics(e),nm=i=>"photos/"+cur.id+"/"+e.date+"-"+e.by.toLowerCase().replace(/[^a-z0-9]+/g,"-")+(ps.length>1?"-"+(i+1):"")+".jpg",j={date:e.date,by:e.by,type:e.type,text:e.text};
+ if(ps.length>1)j.photos=ps.map((x,i)=>nm(i));else j.photo=ps.length?nm(0):"";
+ return `Cookbook note for "${cur.title}"\nFrom ${e.by} on ${e.date} (${kind(e.type)}):\n${e.text}\n${ps.length?"\n"+(ps.length>1?"Photos":"Photo")+" attached or sent with this message.\n":""}\nLine for recipes/${cur.id}.json, in "log":\n${JSON.stringify(j)}`}
 async function logClick(ev){
  const t=ev.target,list=pending();
  if(t.dataset.del!=null){list.splice(+t.dataset.del,1);store.set(pendKey(),list);drawLog();drawPhotos();return}
@@ -319,16 +344,16 @@ async function logClick(ev){
   try{await sendNote(list[i]);list.splice(i,1);store.set(pendKey(),list);drawLog();drawPhotos();if($("fMsg"))$("fMsg").textContent="Sent. It will show here once it is approved."}
   catch(err){t.disabled=false;t.textContent="Send again";let tip=box.querySelector(".hint");if(!tip){tip=document.createElement("p");tip.className="hint";box.appendChild(tip)}tip.textContent=err.message||"It could not be sent just now."}
   return}
- const e=list[+t.dataset.send],text=gh(cur)?e.text:message(e);let how="";
+ const e=list[+t.dataset.send],text=gh(cur)?e.text:message(e),ps=pics(e),pl=ps.length>1?"photos":"photo";let how="";
  try{ if(!gh(cur)&&navigator.share){const data={title:"Cookbook note",text};
-   if(e.photo&&navigator.canShare){const blob=await(await fetch(e.photo)).blob(),file=new File([blob],"cookbook-photo.jpg",{type:"image/jpeg"});if(navigator.canShare({files:[file]}))data.files=[file]}
+   if(ps.length&&navigator.canShare){const files=await Promise.all(ps.map(async(x,i)=>new File([await(await fetch(x)).blob()],"cookbook-photo"+(ps.length>1?"-"+(i+1):"")+".jpg",{type:"image/jpeg"})));if(navigator.canShare({files}))data.files=files}
    await navigator.share(data);how="shared"}}catch(err){if(err&&err.name==="AbortError")return}
  if(!how){try{await navigator.clipboard.writeText(text);how="copied"}catch(err){}}
  const box=t.closest(".entry");let out=box.querySelector("#sendbox");
  if(!out){out=document.createElement("textarea");out.id="sendbox";out.readOnly=true;box.appendChild(out)}
  out.value=text;
  let tip=box.querySelector(".hint");if(!tip){tip=document.createElement("p");tip.className="hint";box.appendChild(tip)}
- tip.textContent=gh(cur)?(how==="copied"?"Copied. Paste it into the GitHub notes page, then remove this copy.":"Select the text above and copy it into the GitHub notes page."):how==="shared"?"Handed to your share sheet.":how==="copied"?"Copied. Paste it into a text or email"+(e.photo?", and send the photo with it.":"."):"Select the text above, copy it, and send it by text or email"+(e.photo?", along with the photo.":".")}
+ tip.textContent=gh(cur)?(how==="copied"?"Copied. Paste it into the GitHub notes page, then remove this copy.":"Select the text above and copy it into the GitHub notes page."):how==="shared"?"Handed to your share sheet.":how==="copied"?"Copied. Paste it into a text or email"+(ps.length?", and send the "+pl+" with it.":"."):"Select the text above, copy it, and send it by text or email"+(ps.length?", along with the "+pl+".":".")}
 
 /* ---------- keep screen on ---------- */
 async function toggleLock(){

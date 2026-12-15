@@ -2,6 +2,7 @@
  * Acree Family Cookbook: notes approval list.
  * Receives notes from the cookbook page, files them in a Google Sheet,
  * emails the owner, and gives the page back only the rows ticked Approved.
+ * A note may carry up to MAX_PHOTOS photos; the page learns the limit from doGet.
  * Deploy as a web app: Execute as "Me", Who has access "Anyone".
  */
 const BOOK_NAME = 'Acree Family Cookbook notes';
@@ -9,6 +10,7 @@ const PHOTO_FOLDER = 'Acree Family Cookbook note photos';
 const DAILY_LIMIT = 40;          // most notes accepted in one day
 const MAX_TEXT = 1200;           // characters in a note
 const MAX_PHOTO_B64 = 1400000;   // about 1 MB of photo
+const MAX_PHOTOS = 4;            // photos kept per note
 const RECIPES = [
   ['blueberry-banana-muffins', 'Blueberry banana muffins'],
   ['rosemary-grissini', 'Rosemary grissini'],
@@ -18,7 +20,7 @@ const RECIPES = [
   ['sweet-and-sour-chicken', 'Sweet and sour chicken'],
   ['potato-soup', 'Acree family potato soup']
 ];
-// Notes columns: A Approved, B Date, C Recipe, D Name, E Kind, F Vote, G Note, H Photo, I Recipe id, J Photo id
+// Notes columns: A Approved, B Date, C Recipe, D Name, E Kind, F Vote, G Note, H Photo, I Recipe id, J Photo ids (Drive file ids joined with commas)
 
 function book_() {
   const props = PropertiesService.getScriptProperties();
@@ -70,8 +72,10 @@ function doPost(e) {
     if (!by || !text) return out_({ ok: false, error: 'A name and a note are both needed.' });
     const kind = d.kind === 'suggestion' ? 'Suggestion' : 'How it turned out';
     const vote = d.vote === 'up' ? 'Make again' : d.vote === 'down' ? 'Needs work' : '';
-    const photo = String(d.photo || '');
-    if (photo.length > MAX_PHOTO_B64) return out_({ ok: false, error: 'That photo is too large.' });
+    const photos = (Array.isArray(d.photos) && d.photos.length ? d.photos : [d.photo])
+      .filter(function (p) { return typeof p === 'string' && p; }).slice(0, MAX_PHOTOS);
+    if (photos.some(function (p) { return p.length > MAX_PHOTO_B64; }))
+      return out_({ ok: false, error: 'One of the photos is too large.' });
 
     const lock = LockService.getScriptLock();
     lock.waitLock(20000);
@@ -87,26 +91,41 @@ function doPost(e) {
       list.forEach(function (r) { if (r[0] === recipe) title = r[1]; });
       if (!title) { title = clean_(d.title, 80) || recipe; rec.appendRow([recipe, title, 'testing']); }
 
-      let photoId = '', photoCell = '';
-      if (photo) {
+      const ids = [], urls = [];
+      if (photos.length) {
         const props = PropertiesService.getScriptProperties();
         let folder = null;
         const fid = props.getProperty('folder');
         if (fid) { try { folder = DriveApp.getFolderById(fid); } catch (err) { folder = null; } }
         if (!folder) { folder = DriveApp.createFolder(PHOTO_FOLDER); props.setProperty('folder', folder.getId()); }
-        const blob = Utilities.newBlob(Utilities.base64Decode(photo), 'image/jpeg', recipe + '-' + today + '-' + Date.now() + '.jpg');
-        const file = folder.createFile(blob);
-        photoId = file.getId();
-        photoCell = '=HYPERLINK("' + file.getUrl() + '","View photo")';
+        photos.forEach(function (p, i) {
+          const blob = Utilities.newBlob(Utilities.base64Decode(p), 'image/jpeg', recipe + '-' + today + '-' + Date.now() + '-' + (i + 1) + '.jpg');
+          const file = folder.createFile(blob);
+          ids.push(file.getId());
+          urls.push(file.getUrl());
+        });
       }
-      notes.appendRow([false, today, title, by, kind, vote, text, photoCell, recipe, photoId]);
-      notes.getRange(notes.getLastRow(), 1).insertCheckboxes();
+      const photoCell = urls.length === 1 ? '=HYPERLINK("' + urls[0] + '","View photo")' : '';
+      notes.appendRow([false, today, title, by, kind, vote, text, photoCell, recipe, ids.join(',')]);
+      const row = notes.getLastRow();
+      notes.getRange(row, 1).insertCheckboxes();
+      if (urls.length > 1) {                                      // several photos: one link per line in column H
+        try {
+          const labels = urls.map(function (u, i) { return 'Photo ' + (i + 1); });
+          const rt = SpreadsheetApp.newRichTextValue().setText(labels.join('\n'));
+          let pos = 0;
+          labels.forEach(function (l, i) { rt.setLinkUrl(pos, pos + l.length, urls[i]); pos += l.length + 1; });
+          notes.getRange(row, 8).setRichTextValue(rt.build()).setWrap(true);
+        } catch (err) {                                           // the note is already saved; fall back to plain links
+          try { notes.getRange(row, 8).setValue(urls.join('\n')); } catch (err2) { /* ids are still in column J */ }
+        }
+      }
 
       try {
         MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
           'Cookbook note waiting: ' + title,
           by + ' left a note on ' + title + ' (' + kind + (vote ? ', ' + vote : '') + '):\n\n' + text +
-          (photoId ? '\n\nA photo is attached to the row.' : '') +
+          (ids.length ? '\n\n' + (ids.length === 1 ? 'A photo is attached to the row.' : ids.length + ' photos are attached to the row.') : '') +
           '\n\nTick the Approved box on its row to publish it:\n' + ss.getUrl());
       } catch (err) { /* the note is saved even if the email fails */ }
     } finally { lock.releaseLock(); }
@@ -124,16 +143,16 @@ function doGet(e) {
 
     const want = e && e.parameter && e.parameter.photo;
     if (want) {                                                   // one photo, only if its note is approved
-      if (!approved.some(function (r) { return r[9] === want; })) return out_({ ok: false });
+      if (!approved.some(function (r) { return String(r[9] || '').split(',').indexOf(want) >= 0; })) return out_({ ok: false });
       const b = DriveApp.getFileById(want).getBlob();
       return out_({ ok: true, data: 'data:image/jpeg;base64,' + Utilities.base64Encode(b.getBytes()) });
     }
 
-    const res = { ok: true, notes: {}, votes: {}, status: {} };
+    const res = { ok: true, max_photos: MAX_PHOTOS, notes: {}, votes: {}, status: {} };
     approved.forEach(function (r) {
-      const id = r[8];
+      const id = r[8], pids = String(r[9] || '').split(',').filter(function (x) { return x; });
       (res.notes[id] = res.notes[id] || []).push({
-        date: day_(r[1]), by: String(r[3]), kind: String(r[4]), vote: String(r[5]), text: String(r[6]), photo: String(r[9] || '') });
+        date: day_(r[1]), by: String(r[3]), kind: String(r[4]), vote: String(r[5]), text: String(r[6]), photos: pids, photo: pids[0] || '' });
       const v = res.votes[id] = res.votes[id] || { up: 0, down: 0 };
       if (r[5] === 'Make again') v.up++; else if (r[5] === 'Needs work') v.down++;
     });

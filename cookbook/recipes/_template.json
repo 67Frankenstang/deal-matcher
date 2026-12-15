@@ -132,7 +132,15 @@
   ],
   "steps": [
     "Mix {flour} with {salt}. Write every amount as a placeholder so it scales.",
-    "Cut the dough into {pieces} pieces."
+    {
+      "text": "Cut the dough into {pieces} pieces.",
+      "photos": [
+        {
+          "file": "photos/file-name-without-json/steps/02-cutting.jpg",
+          "caption": "Optional caption"
+        }
+      ]
+    }
   ],
   "notes": [
     {
