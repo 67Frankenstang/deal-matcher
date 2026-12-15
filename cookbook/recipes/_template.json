@@ -133,6 +133,7 @@
   "steps": [
     "Mix {flour} with {salt}. Write every amount as a placeholder so it scales.",
     {
+      "section": "Optional heading above this step",
       "text": "Cut the dough into {pieces} pieces.",
       "photos": [
         {

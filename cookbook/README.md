@@ -25,9 +25,12 @@ A `wet` item may use `ml` when the source gives millilitres. `yield.label` repla
 ## Sources
 List every source under `"sources"`. Use role `adapted from` for the original recipe and `reference` for anything else you drew on. A web `url` becomes a link; leave it empty for a book.
 
+## Layout
+Ingredients come first, in two columns on a tablet and one on a phone. The steps run full width below them, then Notes. A group is never split across columns. For a recipe with several parts, name the groups by component ("Sauce", "Chicken and coating") in cooking order instead of by measure type. To head a stretch of steps, make that step an object with a `section`: `{"section": "Make the sauce", "text": "..."}`. Numbers keep counting across sections, and plain-string steps still work.
+
 ## Photos, notes and status
 - Recipe photos go in `photos/<id>/` and are listed under `"photos"`.
-- Step photos go in `photos/<id>/steps/`. A step is normally a string. To add photos, make it an object: `{"text": "Shape the dough.", "photos": [{"file": "photos/<id>/steps/03-shaping.jpg", "caption": "Seam side down"}]}`. `caption` is optional. Tapping a step photo opens it enlarged.
+- Step photos go in `photos/<id>/steps/`. A step is normally a string. To add photos, make it an object: `{"text": "Shape the dough.", "photos": [{"file": "photos/<id>/steps/03-shaping.jpg", "caption": "Seam side down"}]}`. `caption` is optional. Photos sit under the step text in a grid (about two across on a phone, three or four on a tablet), 4:3 and cropped to fit, so shoot landscape. Tapping a step photo opens it enlarged.
 - Family notes: the form on each recipe sends the note to a Google Sheet through the web app address in `notes_api` (in `recipes/index.json`). A note shows on the site once its Approved box is ticked. The script is in `notes-backend/Code.gs`.
 - A note can carry up to 4 photos (`MAX_PHOTOS` in `Code.gs`). Until the script is redeployed, the page falls back to one photo per note.
 - After changing `notes-backend/Code.gs`, paste it into the Apps Script editor, then use Deploy → Manage deployments → edit (pencil) → New version. This keeps the web app address the same, so `notes_api` does not change.
