@@ -183,6 +183,19 @@
   "scaling": {
     "note": "Amounts scale with the weight of the bird. Roasting time does not scale in a straight line, so go by the thermometer. The source gives about 3 hours for a 12-lb turkey."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/roasted-butter-herb-turkey/2023-11-23-a.jpg",
+      "caption": "Out of the oven",
+      "by": "DeWayne",
+      "date": "2023-11-23"
+    },
+    {
+      "file": "photos/roasted-butter-herb-turkey/2023-11-23-b.jpg",
+      "caption": "Breast side, from above",
+      "by": "DeWayne",
+      "date": "2023-11-23"
+    }
+  ],
   "log": []
 }
