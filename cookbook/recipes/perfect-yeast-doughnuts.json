@@ -24,6 +24,13 @@
       "url": "https://sallysbakingaddiction.com/how-to-make-homemade-glazed-doughnuts/",
       "role": "reference",
       "note": "Glaze amounts and method"
+    },
+    {
+      "name": "Tornadough Alli",
+      "author": "",
+      "url": "https://tornadoughalli.com/cinnamon-sugar-twist-donuts/",
+      "role": "reference",
+      "note": "Brown sugar and cinnamon coating, scaled 1½ times"
     }
   ],
   "status": "testing",
@@ -211,6 +218,41 @@
           "optional": true
         }
       ]
+    },
+    {
+      "name": "Cinnamon sugar coating (optional)",
+      "items": [
+        {
+          "id": "cwsugar",
+          "name": "Granulated sugar",
+          "short": "granulated sugar",
+          "kind": "dry",
+          "qty": 150,
+          "unit": "g",
+          "ref": "¾ cup",
+          "optional": true
+        },
+        {
+          "id": "cbsugar",
+          "name": "Light brown sugar, packed",
+          "short": "brown sugar",
+          "kind": "dry",
+          "qty": 60,
+          "unit": "g",
+          "ref": "4½ Tbsp",
+          "est": true,
+          "optional": true
+        },
+        {
+          "id": "ccinn",
+          "name": "Ground cinnamon",
+          "short": "cinnamon",
+          "kind": "small",
+          "qty": 2.25,
+          "unit": "Tbsp",
+          "optional": true
+        }
+      ]
     }
   ],
   "derived": [
@@ -282,6 +324,10 @@
     {
       "title": "Glaze instead of sugar",
       "text": "Whisk {gsugar}, {gmilk} and {gvanilla} until smooth. Dip both sides of each doughnut while it is still warm and set it on a rack. The glaze sets in about 20 minutes. The glaze amounts come from a 12-doughnut recipe."
+    },
+    {
+      "title": "Cinnamon sugar instead of plain sugar",
+      "text": "Stir together {cwsugar}, {cbsugar} and {ccinn}. Roll the doughnuts in it while they are still warm. These amounts are 1½ times the source's coating, an estimate to cover the full batch with holes."
     }
   ],
   "scaling": {
