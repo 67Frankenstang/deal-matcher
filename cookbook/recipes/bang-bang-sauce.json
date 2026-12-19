@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "bang-bang-sauce",
+  "title": "Bang bang sauce",
+  "subtitle": "A sweet, creamy, spicy mayo sauce for dipping shrimp, chicken or fries",
+  "category": "sides",
+  "sources": [
+    {
+      "name": "Allrecipes",
+      "author": "Jeff Sellegren",
+      "url": "https://www.allrecipes.com/recipe/277784/bang-bang-sauce/",
+      "role": "adapted from",
+      "note": "Original recipe"
+    },
+    {
+      "name": "Allrecipes reader reviews",
+      "author": "",
+      "url": "https://www.allrecipes.com/recipe/277784/bang-bang-sauce/#reviews",
+      "role": "reference",
+      "note": "Optional honey, chilling to deepen flavor, serving ideas"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "sauce",
+    "dip",
+    "no-cook"
+  ],
+  "yield": {
+    "amount": 5,
+    "unit": "servings"
+  },
+  "presets": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "facts": [
+    {
+      "label": "Ready",
+      "text": "about 5 min"
+    },
+    {
+      "label": "Makes",
+      "text": "about ¾ cup at base size"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Sauce",
+      "items": [
+        {
+          "id": "mayo",
+          "name": "Mayonnaise",
+          "short": "mayonnaise",
+          "kind": "wet",
+          "qty": 0.5,
+          "unit": "cup"
+        },
+        {
+          "id": "chili",
+          "name": "Sweet Thai chili sauce",
+          "short": "sweet Thai chili sauce",
+          "kind": "wet",
+          "qty": 2,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "sriracha",
+          "name": "Sriracha",
+          "short": "sriracha",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "vinegar",
+          "name": "Rice vinegar",
+          "short": "rice vinegar",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Optional",
+      "items": [
+        {
+          "id": "honey",
+          "name": "Honey",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp",
+          "optional": true,
+          "short": "honey"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    "Put {mayo}, {chili}, {sriracha} and {vinegar} in a small bowl and stir until smooth and evenly colored.",
+    "Taste. For more heat, add another squeeze of sriracha; for a sweeter sauce, stir in the optional {honey}.",
+    "Serve right away, or cover and chill. The flavor gets better after some time in the fridge."
+  ],
+  "notes": [
+    {
+      "title": "Heat level",
+      "text": "Start with half the sriracha if serving kids or anyone heat-shy; you can always add more."
+    },
+    {
+      "title": "Ways to use it",
+      "text": "Dip for fried or air-fried shrimp and chicken tenders, toss with pan-fried shrimp, or mix into slaw for shrimp tacos."
+    },
+    {
+      "title": "Storage",
+      "text": "Keep covered in the fridge and use within a few days (mayo-based)."
+    }
+  ],
+  "scaling": {
+    "note": "Everything scales directly. A small bowl works up to a double batch."
+  },
+  "photos": [],
+  "log": []
+}
