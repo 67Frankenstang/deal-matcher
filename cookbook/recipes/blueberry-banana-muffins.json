@@ -197,9 +197,41 @@
   ],
   "steps": [
     "Heat the oven to 425°F. Line {cups} muffin cups with paper liners.",
-    "Beat {butter} and {sugar} with a mixer until creamy. Lightly beat {eggs}, add them, and mix until combined.",
-    "Stir in {banana} and {vanilla}.",
-    "In a second bowl, whisk {flour}, {soda}, {bpowder} and {salt}. Add this to the batter and stop mixing as soon as no dry flour shows.",
+    {
+      "text": "Beat {butter} and {sugar} with a mixer until creamy. Lightly beat {eggs}, add them, and mix until combined.",
+      "photos": [
+        {
+          "file": "photos/blueberry-banana-muffins/steps/02a-into-bowl.jpg",
+          "caption": "Butter, sugar, eggs and vanilla ready to beat"
+        },
+        {
+          "file": "photos/blueberry-banana-muffins/steps/02b-creamed.jpg",
+          "caption": "Creamed and combined"
+        }
+      ]
+    },
+    {
+      "text": "Stir in {banana} and {vanilla}.",
+      "photos": [
+        {
+          "file": "photos/blueberry-banana-muffins/steps/03a-banana.jpg",
+          "caption": "Very ripe banana"
+        },
+        {
+          "file": "photos/blueberry-banana-muffins/steps/03b-banana-mixed.jpg",
+          "caption": "Banana mixed in"
+        }
+      ]
+    },
+    {
+      "text": "In a second bowl, whisk {flour}, {soda}, {bpowder} and {salt}. Add this to the batter and stop mixing as soon as no dry flour shows.",
+      "photos": [
+        {
+          "file": "photos/blueberry-banana-muffins/steps/04-dry-mix.jpg",
+          "caption": "Dry ingredients whisked"
+        }
+      ]
+    },
     "Toss {blueberries} with {flour2}, then fold them in gently.",
     "Divide the batter among the cups, filling each almost to the top. A spring-release scoop makes this even. Sprinkle with {coarse} if you like.",
     "Bake 5 minutes at 425°F. Without opening the door, turn the oven down to 350°F and bake 18–22 minutes more, until lightly golden and a toothpick comes out clean.",
