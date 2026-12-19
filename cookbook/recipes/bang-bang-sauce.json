@@ -114,6 +114,10 @@
       "text": "Dip for fried or air-fried shrimp and chicken tenders, toss with pan-fried shrimp, or mix into slaw for shrimp tacos."
     },
     {
+      "title": "DeWayne's tip: grilled bang bang shrimp",
+      "text": "Before grilling, brush the raw shrimp with a thin coat of plain Greek yogurt so they stay **moist instead of dry**. Grill about 2 minutes per side, then toss in the sauce or serve it on the side for dipping."
+    },
+    {
       "title": "Storage",
       "text": "Keep covered in the fridge and use within a few days (mayo-based)."
     }
@@ -122,5 +126,13 @@
     "note": "Everything scales directly. A small bowl works up to a double batch."
   },
   "photos": [],
-  "log": []
+  "log": [
+    {
+      "date": "2026-12-19",
+      "by": "DeWayne",
+      "type": "suggestion",
+      "text": "For grilled shrimp to serve with this sauce, brush the raw shrimp with Greek yogurt first so they stay moist.",
+      "photo": ""
+    }
+  ]
 }
