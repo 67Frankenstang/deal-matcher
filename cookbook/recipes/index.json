@@ -1,7 +1,7 @@
 {
   "cookbook": "Acree Family Cookbook",
   "keeper": "DeWayne",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "breads",
@@ -47,7 +47,8 @@
     "seafood-pasta-shrimp-scallops",
     "easy-chicken-fajitas",
     "bacon-wrapped-scallops",
-    "smashed-turkey-pitas-with-cucumber-salad"
+    "smashed-turkey-pitas-with-cucumber-salad",
+    "cream-cheese-cutouts"
   ],
   "notes_api": "https://script.google.com/macros/s/AKfycbyGqbhnL8NINSw7Jvs53YbOeQQivnUvxnaTjUQRe5mGwim2jT8qq8Y-qlNgWnrBrRC0/exec"
 }
