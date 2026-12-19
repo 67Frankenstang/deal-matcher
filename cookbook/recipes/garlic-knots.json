@@ -236,6 +236,13 @@
   "scaling": {
     "note": "Shaping is written per 9 knots: one 15-inch log each. Oven temperature and bake time stay the same; use more baking sheets as needed."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/garlic-knots/2026-04-25-a.jpg",
+      "caption": "Fresh from the oven, brushed with garlic butter and fresh basil",
+      "by": "DeWayne",
+      "date": "2026-04-25"
+    }
+  ],
   "log": []
 }
