@@ -415,8 +415,8 @@ function route(){const id=decodeURIComponent(location.hash.replace(/^#/,""));
  showList();if(id&&$("sec-"+id))scrollSec(id,false);else window.scrollTo(0,0)}
 async function load(){
  try{
-  book=await(await fetch("recipes/index.json")).json();
-  const got=await Promise.all(book.recipes.map(id=>fetch("recipes/"+id+".json").then(r=>r.json()).catch(()=>null)));
+  book=await(await fetch("recipes/index.json",{cache:"no-cache"})).json();
+  const got=await Promise.all(book.recipes.map(id=>fetch("recipes/"+id+".json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>null)));
   got.forEach(r=>{if(r&&r.id)recipes[r.id]=r});
   await Promise.race([Promise.all([loadMeta(false),loadApi(false)]),new Promise(r=>setTimeout(r,3500))]);
   route();window.addEventListener("hashchange",route);
