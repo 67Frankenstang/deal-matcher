@@ -182,6 +182,7 @@ function vol(t){ // t is teaspoons
  return frac(t)+" tsp"}
 const gr=g=>g>=2000?(Math.round(g/100)/10)+" kg":g<10?(Math.round(g*2)/2)+" g":Math.round(g)+" g";
 function qty(it,k){ // -> {q, sub}
+ if(it.scale_rate&&k>1)k=1+(k-1)*it.scale_rate; // e.g. 0.5: a double batch gets 1.5x of this item
  const sub=[];
  if(it.kind==="note")return{q:it.text||"",sub};
  if(it.ref&&k===1)sub.push(it.ref);

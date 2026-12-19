@@ -132,7 +132,8 @@
           "kind": "dry",
           "qty": 57,
           "unit": "g",
-          "ref": "4 Tbsp"
+          "ref": "4 Tbsp",
+          "scale_rate": 0.5
         },
         {
           "id": "gsalt",
@@ -140,7 +141,8 @@
           "short": "garlic salt",
           "kind": "small",
           "qty": 0.5,
-          "unit": "tsp"
+          "unit": "tsp",
+          "scale_rate": 0.5
         },
         {
           "id": "bgarlic",
@@ -148,7 +150,8 @@
           "short": "garlic powder",
           "kind": "small",
           "qty": 0.5,
-          "unit": "tsp"
+          "unit": "tsp",
+          "scale_rate": 0.5
         },
         {
           "id": "basil",
@@ -157,7 +160,8 @@
           "kind": "small",
           "qty": 0.75,
           "unit": "tsp",
-          "ref": "¼ Tbsp"
+          "ref": "¼ Tbsp",
+          "scale_rate": 0.5
         },
         {
           "id": "parm",
@@ -213,8 +217,12 @@
       "text": "DeWayne uses **salted** butter. Unsalted works too; the garlic salt still seasons the butter."
     },
     {
+      "title": "Bigger batches",
+      "text": "The garlic butter does not scale one for one. For bigger batches it grows by half as much as the dough: a double batch gets 1½ times the butter, a triple batch twice the butter. The amounts shown already account for this."
+    },
+    {
       "title": "Fresh basil",
-      "text": "Use ½ Tbsp of fresh minced basil in place of the dried basil per 9 knots."
+      "text": "Use ½ Tbsp of fresh minced basil in place of the dried basil for a 9-knot batch. For bigger batches, increase it at the same half rate as the butter."
     },
     {
       "title": "Flour",
@@ -234,7 +242,7 @@
     }
   ],
   "scaling": {
-    "note": "Shaping is written per 9 knots: one 15-inch log each. Oven temperature and bake time stay the same; use more baking sheets as needed."
+    "note": "Shaping is written per 9 knots: one 15-inch log each. The garlic butter grows at half the rate of the dough (DeWayne's rule). Oven temperature and bake time stay the same; use more baking sheets as needed."
   },
   "photos": [
     {

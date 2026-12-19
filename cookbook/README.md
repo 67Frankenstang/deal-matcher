@@ -20,6 +20,7 @@ Volumes are US units only (`tsp`, `Tbsp`, `cup`); the page never shows millilitr
 - `est: true` marks a gram weight converted from a cup measure.
 - `ref` is the original measure, shown at base size only. It shows for any item, not just dry.
 - `qty_max` makes a range. `packet` shows yeast packets.
+- `scale_rate` slows how an item grows when the batch gets bigger: with `0.5`, a double batch gets 1½ times that item. Smaller batches still scale normally.
 - Write step amounts as `{id}` so they scale. Wrap words in `**double asterisks**` to bold them in a step or note. `derived` holds counts such as pieces of dough.
 
 ## Sources
