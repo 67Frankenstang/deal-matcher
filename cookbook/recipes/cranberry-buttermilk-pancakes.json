@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "id": "cranberry-buttermilk-pancakes",
+  "title": "Cranberry buttermilk pancakes",
+  "subtitle": "Fluffy buttermilk pancakes with orange zest and sugared, smashed cranberries",
+  "category": "breads",
+  "sources": [
+    {
+      "name": "Self Proclaimed Foodie",
+      "author": "Krissy Allori",
+      "url": "https://selfproclaimedfoodie.com/cranberry-buttermilk-pancakes/",
+      "role": "adapted from",
+      "note": "Original recipe"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Cup-to-gram conversions"
+    }
+  ],
+  "status": "family-approved",
+  "tags": [
+    "pancakes",
+    "breakfast"
+  ],
+  "yield": {
+    "amount": 16,
+    "unit": "pancakes"
+  },
+  "presets": [
+    8,
+    16,
+    32,
+    48
+  ],
+  "facts": [
+    {
+      "label": "Prep",
+      "text": "15 min"
+    },
+    {
+      "label": "Cook",
+      "text": "15 min"
+    },
+    {
+      "label": "Griddle",
+      "text": "medium-low"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Batter · dry",
+      "items": [
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 240,
+          "unit": "g",
+          "ref": "2 cups",
+          "est": true
+        },
+        {
+          "id": "sugar",
+          "name": "Granulated sugar",
+          "short": "sugar",
+          "kind": "small",
+          "qty": 3,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "bpowder",
+          "name": "Baking powder",
+          "short": "baking powder",
+          "kind": "small",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "soda",
+          "name": "Baking soda",
+          "short": "baking soda",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "note",
+          "text": "Pinch of salt"
+        }
+      ]
+    },
+    {
+      "name": "Batter · wet",
+      "items": [
+        {
+          "id": "buttermilk",
+          "name": "Buttermilk",
+          "short": "buttermilk",
+          "kind": "wet",
+          "qty": 3,
+          "unit": "cup"
+        },
+        {
+          "id": "butter",
+          "name": "Unsalted butter, melted",
+          "short": "melted butter",
+          "kind": "dry",
+          "qty": 57,
+          "unit": "g",
+          "ref": "4 Tbsp"
+        },
+        {
+          "id": "eggs",
+          "name": "Large eggs, beaten",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 2,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Large egg, beaten"
+        },
+        {
+          "id": "zest",
+          "name": "Orange zest",
+          "short": "orange zest",
+          "kind": "small",
+          "qty": 2,
+          "unit": "Tbsp",
+          "prep": "From 1 very large or 2 small oranges"
+        }
+      ]
+    },
+    {
+      "name": "Cranberries",
+      "items": [
+        {
+          "id": "cranberries",
+          "name": "Cranberries, fresh or frozen and thawed",
+          "short": "cranberries",
+          "kind": "dry",
+          "qty": 150,
+          "unit": "g",
+          "ref": "1½ cups",
+          "est": true
+        },
+        {
+          "id": "cran_sugar",
+          "name": "Sugar, for the cranberries",
+          "short": "sugar",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp",
+          "prep": "DeWayne's handwritten addition"
+        }
+      ]
+    },
+    {
+      "name": "Griddle",
+      "items": [
+        {
+          "id": "griddle_butter",
+          "name": "Butter, for the griddle",
+          "short": "butter",
+          "kind": "note",
+          "text": "as needed"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    {
+      "section": "Cranberries",
+      "text": "Toss {cranberries} with {cran_sugar}, then smash or roughly chop them so the juice and sugar mix together. This is DeWayne's change."
+    },
+    {
+      "section": "Batter",
+      "text": "Preheat the griddle on **medium-low** and let it heat fully."
+    },
+    "Sift {flour}, {sugar}, {bpowder}, {soda} and a pinch of salt into a large bowl, then make a well in the middle.",
+    "In a separate bowl, mix {eggs}, {zest}, {buttermilk} and {butter}. Pour this into the dry ingredients and fold gently, leaving the batter lumpy. Mix **right before cooking**, because batter that stands loses its lift.",
+    {
+      "section": "Cook",
+      "text": "Butter the griddle. Spoon on a large dollop of batter, scatter some of the sugared cranberries over it, and dab a little more batter on top."
+    },
+    "Flip once, when bubbles form and the underside is golden. Don't press the pancake down. Serve with maple syrup."
+  ],
+  "notes": [
+    {
+      "title": "DeWayne's change",
+      "text": "Sugaring and smashing the cranberries spreads their tart juice through each pancake, instead of whole berries popping. From his handwritten note on the family's printed copy."
+    },
+    {
+      "title": "Low and slow",
+      "text": "Butter, not oil, gives crisp edges. Low heat for a little longer cooks the middles before the edges burn."
+    },
+    {
+      "title": "No buttermilk?",
+      "text": "To replace {buttermilk}, use the same amount of milk plus 1 tsp lemon juice per cup. Let it rest a few minutes before using."
+    },
+    {
+      "title": "Variations",
+      "text": "Add cinnamon or pumpkin pie spice to the dry mix."
+    }
+  ],
+  "scaling": {
+    "note": "Griddle heat and the cook time per pancake don't change. The pinch of salt doesn't scale by itself, so use a bigger pinch for large batches."
+  },
+  "photos": [],
+  "log": [
+    {
+      "date": "2026-12-19",
+      "by": "DeWayne",
+      "type": "outcome",
+      "text": "Family favorite. Added with his handwritten change to sugar and smash the cranberries.",
+      "photo": ""
+    }
+  ]
+}
