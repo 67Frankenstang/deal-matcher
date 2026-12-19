@@ -116,6 +116,19 @@
       ]
     },
     {
+      "name": "Optional",
+      "items": [
+        {
+          "id": "yogurt",
+          "name": "Plain Greek yogurt",
+          "short": "Greek yogurt",
+          "kind": "note",
+          "text": "a thin coat, for brushing",
+          "optional": true
+        }
+      ]
+    },
+    {
       "name": "Garnish · optional",
       "items": [
         {
@@ -135,7 +148,7 @@
     "Put {shrimp} in a gallon zip bag or a shallow dish and pour the marinade over. If using a bag, press out the air and seal it. Rub the shrimp to coat, then refrigerate 30–60 minutes.",
     "If you're using wooden skewers, soak them in water for at least 30 minutes.",
     "Heat the grill to medium-high, about 400°F.",
-    "Thread the shrimp onto the skewers. Scrub the grates clean and brush them with olive oil.",
+    "Thread the shrimp onto the skewers. If you like, brush each skewer with a thin coat of plain Greek yogurt; it keeps the shrimp moist on the grill. Scrub the grates clean and brush them with olive oil.",
     "Grill about 2 minutes per side, until the shrimp are cooked through.",
     "Top with {garnish} if you like, and serve."
   ],
@@ -143,11 +156,23 @@
     {
       "title": "Marinating time",
       "text": "The source's range tops out at 60 minutes. The soy and honey start to change the shrimp's texture if they sit much longer."
+    },
+    {
+      "title": "DeWayne's tip: Greek yogurt",
+      "text": "Brushing the raw shrimp with Greek yogurt before grilling keeps them **moist instead of dry**. Use a thin coat so it doesn't clump. With the honey in the marinade, it browns quickly, so oil the grates well and watch for scorching. Don't go past 2 minutes per side: overcooking dries shrimp out no matter what's on them."
     }
   ],
   "scaling": {
     "note": "Grill time and temperature don't change with batch size. Grill in batches if the grates get crowded."
   },
   "photos": [],
-  "log": []
+  "log": [
+    {
+      "date": "2026-12-19",
+      "by": "DeWayne",
+      "type": "suggestion",
+      "text": "Brush Greek yogurt on raw shrimp before grilling for moist rather than dry shrimp.",
+      "photo": ""
+    }
+  ]
 }
