@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "id": "chicken-and-noodles",
+  "title": "Chicken and homemade egg noodles",
+  "subtitle": "Whole chicken simmered into a seasoned broth with hand-rolled egg noodles",
+  "category": "soups",
+  "sources": [
+    {
+      "name": "Acree family recipe card",
+      "author": "",
+      "url": "",
+      "role": "from",
+      "note": "Handwritten cards: chicken and noodles, egg noodles, and broth seasonings"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Cup-to-gram conversion for flour"
+    }
+  ],
+  "status": "family-approved",
+  "tags": [
+    "soup",
+    "chicken",
+    "noodles",
+    "family recipe"
+  ],
+  "yield": {
+    "amount": 10,
+    "unit": "servings"
+  },
+  "presets": [
+    5,
+    10,
+    20
+  ],
+  "facts": [
+    {
+      "label": "Servings",
+      "text": "8–10 per whole chicken"
+    },
+    {
+      "label": "Noodles rest",
+      "text": "30 min + 2 hr"
+    },
+    {
+      "label": "Cook",
+      "text": "about 20 min after noodles go in"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Egg noodles",
+      "items": [
+        {
+          "id": "nflour",
+          "name": "All-purpose flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 480,
+          "unit": "g",
+          "ref": "4 cups",
+          "est": true
+        },
+        {
+          "id": "nbutter",
+          "name": "Butter",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "1 stick",
+          "prep": "cut in"
+        },
+        {
+          "id": "nsalt",
+          "name": "Sea salt",
+          "short": "sea salt",
+          "kind": "small",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "bpowder",
+          "name": "Baking powder",
+          "short": "baking powder",
+          "kind": "small",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "milk",
+          "name": "Milk",
+          "short": "milk",
+          "kind": "wet",
+          "qty": 0.5,
+          "unit": "cup"
+        },
+        {
+          "id": "eggs",
+          "name": "Large eggs",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 4,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Large egg"
+        }
+      ]
+    },
+    {
+      "name": "Chicken and broth",
+      "items": [
+        {
+          "id": "chicken",
+          "name": "Whole chickens",
+          "short": "whole chickens",
+          "kind": "count",
+          "qty": 1,
+          "name_one": "Whole chicken",
+          "prep": "size not given on the card",
+          "short_one": "whole chicken"
+        },
+        {
+          "id": "onion",
+          "name": "Onions, chopped",
+          "short": "chopped onions",
+          "kind": "count",
+          "qty": 1,
+          "name_one": "Onion, chopped",
+          "short_one": "chopped onion"
+        },
+        {
+          "id": "water",
+          "name": "Water",
+          "kind": "note",
+          "text": "Enough to cover the chicken"
+        },
+        {
+          "id": "cksp",
+          "name": "Sea salt and fresh-ground pepper",
+          "kind": "note",
+          "text": "To taste"
+        }
+      ]
+    },
+    {
+      "name": "Broth seasonings",
+      "items": [
+        {
+          "id": "bouillon",
+          "name": "Chicken bouillon granules",
+          "short": "chicken bouillon granules",
+          "kind": "small",
+          "qty": 3,
+          "unit": "tsp"
+        },
+        {
+          "id": "celeryseed",
+          "name": "Celery seed",
+          "kind": "note",
+          "text": "A dash"
+        },
+        {
+          "id": "parsley",
+          "name": "Parsley (dried)",
+          "short": "parsley",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "celsalt",
+          "name": "Celery salt",
+          "short": "celery salt",
+          "kind": "small",
+          "qty": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "garlicsalt",
+          "name": "Garlic salt",
+          "short": "garlic salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "basil",
+          "name": "Basil, dried or chopped",
+          "short": "basil",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "dronion",
+          "name": "Dried minced onion",
+          "short": "dried minced onion",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp",
+          "prep": "or fresh onion; the fresh amount is cut off on the card"
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "balls",
+      "base": 4,
+      "round": "int",
+      "min": 1
+    }
+  ],
+  "steps": [
+    {
+      "section": "Make the noodles (start about 3 hours ahead)",
+      "text": "Mix {nflour}, {nsalt} and {bpowder}. Cut in {nbutter}. Add {eggs} and {milk} and mix completely into a dough."
+    },
+    "Divide the dough into {balls} balls. Roll each one out thin and let it rest **30 minutes**.",
+    "Cut the dough into thin noodles and let them dry **2 hours**.",
+    {
+      "section": "Cook the chicken",
+      "text": "Put {chicken} in a large pot, cover with water, and add {onion}, sea salt and fresh-ground pepper. Simmer on low heat until cooked through."
+    },
+    "Lift the chicken out to cool. Take out any bones left in the broth.",
+    {
+      "section": "Season the broth and finish",
+      "text": "While the chicken cools, stir into the broth {bouillon}, a dash of celery seed, {parsley}, {celsalt}, {garlicsalt}, {basil} and {dronion}."
+    },
+    "Pull the meat off the bones and return it to the pot. Bring to a slow boil.",
+    "Drop in the noodles and cook **15 to 20 minutes**, until tender."
+  ],
+  "notes": [
+    {
+      "title": "⚠ Servings",
+      "text": "The card says the noodle batch is enough for a whole chicken and 16 servings. DeWayne's count is 8–10 servings, which this page uses."
+    },
+    {
+      "title": "Fresh onion",
+      "text": "The card offers fresh onion in place of the dried minced onion, but the amount is cut off."
+    },
+    {
+      "title": "Unconfirmed amounts",
+      "text": "The card gives no chicken size, water amount or simmer time. One onion is assumed, and the parsley is assumed to be dried."
+    }
+  ],
+  "scaling": {
+    "note": "Rest and cook times stay the same. Each chicken needs one full noodle batch. A bigger batch needs a bigger pot."
+  },
+  "photos": [],
+  "log": []
+}
