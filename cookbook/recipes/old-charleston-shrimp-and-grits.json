@@ -84,13 +84,13 @@
           "text": "Per the grits bag"
         },
         {
-          "id": "milk",
-          "name": "Milk",
-          "short": "milk",
+          "id": "halfhalf",
+          "name": "Half-and-half",
+          "short": "half-and-half",
           "kind": "wet",
           "qty": 4,
           "unit": "cup",
-          "ref": "printed: 2 cups half-and-half; DeWayne uses milk, doubled"
+          "ref": "4 cups (printed: 2 cups); DeWayne doubles it"
         },
         {
           "id": "cheddar",
@@ -258,7 +258,7 @@
       "section": "Make the grits",
       "text": "Following the directions on the grits bag, bring water and salt to a boil, then stir in {grits}. Cover the pot."
     },
-    "After the grits have cooked **5 minutes**, stir in {milk}. Keep it at a gentle simmer, stirring now and then, until the grits are **thick and tender** (the printed recipe says 15 to 20 minutes). Keep warm.",
+    "After the grits have cooked **5 minutes**, stir in {halfhalf}. Keep it at a gentle simmer, stirring now and then, until the grits are **thick and tender** (the printed recipe says 15 to 20 minutes). Keep warm.",
     {
       "section": "Prep the shrimp",
       "text": "Put {shrimp} in a bowl and season with salt to taste and a pinch of cayenne. Squeeze the juice of {lemon} over them and set aside."
@@ -284,7 +284,7 @@
   "notes": [
     {
       "title": "DeWayne's changes",
-      "text": "DeWayne doubles the printed amounts of grits, bacon and cheese, and swaps the 2 cups of half-and-half for double the amount of milk. The amounts on this page already include those changes. He cooks the grits per the bag and adds the milk after the grits have cooked 5 minutes."
+      "text": "DeWayne doubles the printed amounts of grits, half-and-half, bacon and cheese. The amounts on this page already include that. He cooks the grits per the bag and adds the half-and-half after the grits have cooked 5 minutes."
     },
     {
       "title": "Grits water",
@@ -292,7 +292,7 @@
     },
     {
       "title": "DeWayne's idea to try",
-      "text": "Untested: a sticky note on the printout suggests putting the shrimp into the grits raw when the meat and vegetable mixture goes into the grits. The end of the note is cut off and unreadable on the photo. The method above is unchanged."
+      "text": "Untested idea from a sticky note on DeWayne's printout: put the shrimp into the grits **raw**, at the same time the meat and vegetable mixture goes into the grits. The method above doesn't do this yet."
     },
     {
       "title": "⚠ Estimates",
