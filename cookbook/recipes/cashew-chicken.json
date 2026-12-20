@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "id": "cashew-chicken",
+  "title": "Cashew chicken",
+  "subtitle": "Marinated chicken stir-fried with celery, carrots and onion in a hoisin–soy sauce, topped with roasted cashews, over rice",
+  "category": "mains",
+  "sources": [
+    {
+      "name": "About.com Chinese Cuisine (now The Spruce Eats)",
+      "author": "Rhonda Parkinson",
+      "url": "http://chinesefood.about.com/od/poultryrecad/r/cashewchicken.htm",
+      "role": "adapted from",
+      "note": "Printed copy dated 6/7/2007; the family makes it 3× with their own vegetables and cashew amount. The old About.com link no longer works and the current Spruce Eats page was not located."
+    },
+    {
+      "name": "Family handwritten notes",
+      "author": "",
+      "url": "",
+      "role": "reference",
+      "note": "Handwritten on the printed copy: 3× batch for 8 people, 2 cups rice, vegetables, cashews, homemade hoisin, 'Start rice first!'"
+    }
+  ],
+  "status": "family-approved",
+  "tags": [
+    "chicken",
+    "stir-fry",
+    "dinner"
+  ],
+  "yield": {
+    "amount": 8,
+    "unit": "servings"
+  },
+  "presets": [
+    4,
+    8,
+    16
+  ],
+  "facts": [
+    {
+      "label": "Marinate",
+      "text": "20 min"
+    },
+    {
+      "label": "Wok",
+      "text": "medium-high to high"
+    },
+    {
+      "label": "Serve",
+      "text": "over rice"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Rice",
+      "items": [
+        {
+          "id": "rice",
+          "name": "Long-grain white rice, uncooked",
+          "short": "uncooked rice",
+          "kind": "dry",
+          "qty": 370,
+          "unit": "g",
+          "ref": "2 cups uncooked",
+          "est": true,
+          "prep": "Cook by the package directions; start it first."
+        }
+      ]
+    },
+    {
+      "name": "Chicken and marinade",
+      "items": [
+        {
+          "id": "chicken",
+          "name": "Boneless skinless chicken breasts",
+          "short": "chicken",
+          "kind": "dry",
+          "qty": 1361,
+          "unit": "g",
+          "ref": "3 lb",
+          "prep": "Cut into bite-size cubes"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "wine",
+          "name": "Chinese rice wine or dry sherry",
+          "short": "rice wine or sherry",
+          "kind": "wet",
+          "qty": 3,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "ginger",
+          "name": "Fresh ginger juice",
+          "short": "ginger juice",
+          "kind": "wet",
+          "qty": 2,
+          "unit": "Tbsp",
+          "prep": "Grate fresh ginger and squeeze out the juice"
+        },
+        {
+          "id": "cornstarch",
+          "name": "Cornstarch",
+          "short": "cornstarch",
+          "kind": "small",
+          "qty": 3,
+          "unit": "Tbsp",
+          "prep": "Level spoonfuls"
+        }
+      ]
+    },
+    {
+      "name": "Sauce",
+      "items": [
+        {
+          "id": "hoisin",
+          "name": "Hoisin sauce",
+          "short": "hoisin sauce",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "Tbsp",
+          "prep": "Store-bought, or use the homemade hoisin below"
+        },
+        {
+          "id": "soy",
+          "name": "Dark soy sauce",
+          "short": "dark soy sauce",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "water",
+          "name": "Water",
+          "short": "water",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "sugar",
+          "name": "Granulated sugar",
+          "short": "sugar",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        }
+      ]
+    },
+    {
+      "name": "Optional · homemade hoisin",
+      "items": [
+        {
+          "id": "h_soy",
+          "name": "Soy sauce",
+          "short": "soy sauce",
+          "kind": "wet",
+          "qty": 2,
+          "unit": "Tbsp",
+          "optional": true
+        },
+        {
+          "id": "h_honey",
+          "name": "Honey",
+          "short": "honey",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "h_vinegar",
+          "name": "White vinegar",
+          "short": "white vinegar",
+          "kind": "wet",
+          "qty": 0.25,
+          "unit": "cup",
+          "optional": true
+        },
+        {
+          "id": "h_hot",
+          "name": "Hot pepper sauce",
+          "kind": "note",
+          "text": "Dash of hot pepper sauce",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Stir-fry",
+      "items": [
+        {
+          "id": "garlic",
+          "name": "Garlic cloves",
+          "short": "garlic cloves",
+          "kind": "count",
+          "qty": 3,
+          "name_one": "Garlic clove",
+          "prep": "Finely chopped"
+        },
+        {
+          "id": "celery",
+          "name": "Celery stalks",
+          "short": "celery stalks",
+          "kind": "count",
+          "qty": 6,
+          "name_one": "Celery stalk",
+          "prep": "Sliced on the diagonal"
+        },
+        {
+          "id": "carrots",
+          "name": "Large carrots",
+          "short": "large carrots",
+          "kind": "count",
+          "qty": 4,
+          "qty_max": 5,
+          "name_one": "Large carrot",
+          "prep": "Sliced thin"
+        },
+        {
+          "id": "onion",
+          "name": "Onions",
+          "short": "onions",
+          "kind": "count",
+          "qty": 1,
+          "qty_max": 1.5,
+          "name_one": "Onion",
+          "prep": "Cut in wedges or slivers"
+        },
+        {
+          "id": "oil_chicken",
+          "name": "Vegetable oil (for the chicken)",
+          "short": "oil",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "oil_veg",
+          "name": "Vegetable oil (for the vegetables)",
+          "short": "oil",
+          "kind": "wet",
+          "qty": 6,
+          "unit": "Tbsp",
+          "prep": "Or as needed"
+        }
+      ]
+    },
+    {
+      "name": "To finish",
+      "items": [
+        {
+          "id": "cashews",
+          "name": "Cashews",
+          "short": "cashews",
+          "kind": "dry",
+          "qty": 454,
+          "unit": "g",
+          "ref": "16 oz"
+        },
+        {
+          "id": "scallion",
+          "name": "Green onion",
+          "short": "green onion",
+          "kind": "small",
+          "qty": 3,
+          "unit": "Tbsp",
+          "prep": "Cut on the diagonal into 1-inch pieces"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "section": "Start the rice",
+      "text": "**Start the rice first.** Cook {rice} by the package directions. It takes the longest, so get it going before anything else."
+    },
+    {
+      "section": "Marinate the chicken",
+      "text": "Toss the cubed {chicken} with {salt}, {wine} and {ginger}. Mix in {cornstarch} last, until the pieces are evenly coated. Let the chicken marinate for 20 minutes."
+    },
+    {
+      "section": "Prep while it marinates",
+      "text": "Stir {hoisin}, {soy}, {water} and {sugar} together in a bowl and set it aside."
+    },
+    "If you are making your own hoisin, first stir {h_soy}, {h_honey}, {h_vinegar} and a dash of hot pepper sauce together, then use it in place of the store-bought hoisin above.",
+    "Chop {garlic} and cut {scallion} on the diagonal. Slice {celery} and {carrots}, and cut {onion} into wedges or slivers.",
+    {
+      "section": "Roast the cashews",
+      "text": "Warm a dry pan over medium heat and add {cashews}. Keep the pan moving for about 5 minutes, until the nuts are browned. Tip them out and set them aside."
+    },
+    {
+      "section": "Stir-fry",
+      "text": "Heat the wok over medium-high to high heat. Add {oil_chicken}, then the garlic, and cook about 30 seconds until fragrant. Add the chicken and stir-fry until it changes color and is about 80% cooked, then take it out of the wok. At this size, work in 2 or 3 batches so the wok isn't crowded, and split the oil between the batches."
+    },
+    "Add {oil_veg} to the wok and stir-fry the celery, carrots and onion until crisp-tender. Push the vegetables to the sides, pour in the sauce, and return the chicken. Heat everything through until the chicken is cooked to 165°F.",
+    {
+      "section": "Serve",
+      "text": "Spoon over the rice and top with the roasted cashews and green onion."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Family batch",
+      "text": "This is 3× the printed recipe, sized for 8 people with 2 cups of uncooked rice. The printed recipe serves 3–4 with 1 lb chicken, ¼ cup cashews and 1 cup vegetables of your choice; the family swapped in celery, carrots and onion and a lot more cashews."
+    },
+    {
+      "title": "Homemade hoisin",
+      "text": "From the handwritten note on the family copy. ⚠ Assumed to be sized for this 3× batch: it makes about 6 Tbsp, which matches {hoisin}, so use all of it in place of the bottled sauce. It is thinner and tangier than bottled hoisin."
+    },
+    {
+      "title": "Ginger juice",
+      "text": "Grate a knob of ginger on a fine grater, then squeeze the pulp through your fingers or a piece of cheesecloth. Roughly a 3-inch piece gives {ginger} (rough estimate)."
+    }
+  ],
+  "scaling": {
+    "note": "Cook the chicken in batches as the amount grows; wok heat and times don't change."
+  },
+  "photos": [],
+  "log": []
+}
