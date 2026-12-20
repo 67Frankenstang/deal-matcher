@@ -120,7 +120,7 @@
           "kind": "count",
           "qty": 1,
           "name_one": "Whole chicken",
-          "prep": "size not given on the card",
+          "prep": "full size",
           "short_one": "whole chicken"
         },
         {
@@ -224,7 +224,7 @@
     "Cut the dough into thin noodles and let them dry **2 hours**.",
     {
       "section": "Cook the chicken",
-      "text": "Put {chicken} in a large pot, cover with water, and add {onion}, sea salt and fresh-ground pepper. Simmer on low heat until cooked through."
+      "text": "Put {chicken} (full size) in a large pot, cover with water, and add {onion}, sea salt and fresh-ground pepper. Simmer on low heat **until the meat falls off the bones**."
     },
     "Lift the chicken out to cool. Take out any bones left in the broth.",
     {
@@ -245,7 +245,7 @@
     },
     {
       "title": "Unconfirmed amounts",
-      "text": "The card gives no chicken size, water amount or simmer time. One onion is assumed, and the parsley is assumed to be dried."
+      "text": "The card gives no water amount. One onion is assumed, and the parsley is assumed to be dried."
     }
   ],
   "scaling": {
