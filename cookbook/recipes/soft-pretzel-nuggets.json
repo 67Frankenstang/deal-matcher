@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "id": "soft-pretzel-nuggets",
+  "title": "Soft pretzel nuggets",
+  "subtitle": "Auntie Anne's-style copycat bites, dipped in butter, with an optional beer cheese dip",
+  "category": "appetizers",
+  "sources": [
+    {
+      "name": "The Gunny Sack",
+      "author": "Tonia Larson",
+      "url": "https://www.thegunnysack.com/auntie-annes-inspired-soft-pretzel/",
+      "role": "adapted from",
+      "note": "Original recipe: Auntie Anne's Inspired Soft Pretzel Nuggets"
+    },
+    {
+      "name": "Kroger natural cheese package label",
+      "author": "",
+      "url": "",
+      "role": "reference",
+      "note": "Beer Cheese Dip, used at half size"
+    },
+    {
+      "name": "King Arthur Baking ingredient weight chart",
+      "author": "",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+      "role": "reference",
+      "note": "Cup-to-gram conversions"
+    }
+  ],
+  "status": "family-approved",
+  "tags": [
+    "pretzel",
+    "appetizer",
+    "yeast bread",
+    "beer cheese"
+  ],
+  "yield": {
+    "amount": 60,
+    "unit": "nuggets"
+  },
+  "presets": [
+    30,
+    60,
+    120
+  ],
+  "facts": [
+    {
+      "label": "Rise",
+      "text": "1 hr"
+    },
+    {
+      "label": "Bake",
+      "text": "425°F · 7–8 min"
+    },
+    {
+      "label": "Makes",
+      "text": "~60 nuggets (5 per serving, 12 servings)"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Dough",
+      "items": [
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 480,
+          "unit": "g",
+          "ref": "4 cups",
+          "est": true
+        },
+        {
+          "id": "sugar",
+          "name": "Granulated sugar",
+          "short": "sugar",
+          "kind": "dry",
+          "qty": 25,
+          "unit": "g",
+          "ref": "2 Tbsp",
+          "est": true
+        },
+        {
+          "id": "yeast",
+          "name": "Active dry yeast",
+          "short": "active dry yeast",
+          "kind": "small",
+          "qty": 2.25,
+          "unit": "tsp",
+          "packet": 2.25
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "water",
+          "name": "Warm water",
+          "short": "warm water",
+          "kind": "wet",
+          "qty": 1.5,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "name": "Soda bath and topping",
+      "items": [
+        {
+          "id": "soda",
+          "name": "Baking soda",
+          "short": "baking soda",
+          "kind": "small",
+          "qty": 2,
+          "unit": "Tbsp",
+          "ref": "⅛ cup"
+        },
+        {
+          "id": "bathwater",
+          "name": "Warm water, for the soda bath",
+          "short": "warm water",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "cup"
+        },
+        {
+          "id": "kosher",
+          "name": "Kosher salt, for topping",
+          "short": "kosher salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "butter",
+          "name": "Butter, melted",
+          "short": "melted butter",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "½ cup (1 stick), melted"
+        }
+      ]
+    },
+    {
+      "name": "Beer cheese dip (optional)",
+      "items": [
+        {
+          "id": "beer",
+          "name": "Beer",
+          "short": "beer",
+          "kind": "wet",
+          "qty": 0.75,
+          "unit": "cup",
+          "ref": "6 oz"
+        },
+        {
+          "id": "creamcheese",
+          "name": "Cream cheese",
+          "short": "cream cheese",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "4 oz"
+        },
+        {
+          "id": "cheddar",
+          "name": "Sharp cheddar, shredded",
+          "short": "shredded sharp cheddar",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "4 oz"
+        },
+        {
+          "id": "mustard",
+          "name": "Whole grain mustard",
+          "short": "whole grain mustard",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "dipsalt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Black pepper",
+          "short": "black pepper",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "id": "ropes",
+      "base": 12,
+      "round": "int",
+      "min": 1
+    }
+  ],
+  "steps": [
+    {
+      "section": "Make the dough",
+      "text": "In a large bowl, stir {yeast}, {sugar} and {salt} into {water} and let the yeast dissolve. Stir in {flour}."
+    },
+    "Knead until the dough is smooth and elastic. Put it in a well-oiled bowl, turn it once so it is coated, cover, and let it rise for **1 hour**.",
+    {
+      "section": "Shape",
+      "text": "Heat the oven to **425°F** and grease a baking sheet. Tip the dough onto a floured counter and pat it flat, then cut it into {ropes} equal pieces."
+    },
+    "Roll each piece into a long rope, then cut the rope into small bite-size nuggets.",
+    {
+      "section": "Soda bath and bake",
+      "text": "Stir {soda} into {bathwater} until it dissolves. Dip the nuggets in the solution, let the extra drip off, and set them on the greased sheet."
+    },
+    "Sprinkle the nuggets with {kosher} and bake for **7–8 minutes**, until golden brown.",
+    "While they are still warm, dip each nugget in {butter} and serve.",
+    {
+      "section": "Beer cheese dip (optional)",
+      "text": "Put {beer}, {creamcheese}, {cheddar}, {mustard}, {dipsalt} and {pepper} in a medium pot over medium heat. Whisk now and then until the cheese has melted and the dip is smooth."
+    },
+    "Serve warm with the pretzel nuggets. It is also good with apples, celery, baguette or chips. Refrigerate any leftovers."
+  ],
+  "notes": [
+    {
+      "title": "Family changes",
+      "text": "The family's handwritten copy cuts the soda bath to ⅛ cup (2 Tbsp) of baking soda in 1 cup of warm water, instead of the printed ¼ cup in 2 cups. Marked \"very good!\" at the top of the page."
+    },
+    {
+      "title": "Topping salt",
+      "text": "The printed copy gives no amount for the kosher salt. The source's current web page lists 1 Tbsp of pretzel salt, so that is what this recipe uses. Adjust to taste."
+    },
+    {
+      "title": "Beer cheese dip",
+      "text": "The family note says to make **half** of the Beer Cheese Dip recipe from the Kroger cheese label that is taped to the page, so the amounts here are half of the label's. The label recipe serves 6. The family also says the dip is good on apples."
+    },
+    {
+      "title": "Soda bath",
+      "text": "Dip the nuggets briefly and let the extra drip off before they go on the sheet. The printed method gives no dipping time."
+    }
+  ],
+  "scaling": {
+    "note": "Oven temperature and bake time stay the same. For 120 nuggets, use two sheets or bake in batches. The soda bath keeps the same ratio of baking soda to water as it scales."
+  },
+  "photos": [],
+  "log": [
+    {
+      "date": "2015-02-13",
+      "by": "DeWayne",
+      "type": "outcome",
+      "text": "DeWayne made it.",
+      "photo": ""
+    }
+  ]
+}
