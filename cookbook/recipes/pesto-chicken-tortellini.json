@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "id": "pesto-chicken-tortellini",
+  "title": "Pesto chicken tortellini",
+  "subtitle": "Three-cheese tortellini and seasoned chicken tossed in one pot with basil pesto and sun-dried tomatoes",
+  "category": "mains",
+  "sources": [
+    {
+      "name": "Chelsea's Messy Apron",
+      "author": "Chelsea Lords",
+      "url": "https://www.chelseasmessyapron.com/pesto-chicken-tortellini/",
+      "role": "adapted from",
+      "note": "Published as \"(One Pot) Pesto Chicken Tortellini\"; serves 4."
+    }
+  ],
+  "status": "family-approved",
+  "tags": [
+    "main",
+    "pasta",
+    "chicken",
+    "one pot"
+  ],
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "presets": [
+    2,
+    4,
+    8
+  ],
+  "facts": [
+    {
+      "label": "Total",
+      "text": "20 min"
+    },
+    {
+      "label": "Marinate",
+      "text": "optional · 4–6 hr"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Optional marinade",
+      "items": [
+        {
+          "id": "buttermilk",
+          "name": "Buttermilk",
+          "short": "buttermilk",
+          "kind": "wet",
+          "qty": 0.5,
+          "unit": "cup",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Tortellini",
+      "items": [
+        {
+          "id": "tortellini",
+          "name": "Three-cheese tortellini",
+          "short": "tortellini",
+          "kind": "dry",
+          "qty": 567,
+          "unit": "g",
+          "ref": "20 oz package",
+          "est": false,
+          "prep": "We use Costco's"
+        }
+      ]
+    },
+    {
+      "name": "Chicken and coating",
+      "items": [
+        {
+          "id": "chicken",
+          "name": "Boneless skinless chicken breasts",
+          "short": "chicken",
+          "kind": "dry",
+          "qty": 227,
+          "unit": "g",
+          "ref": "½ lb, about 2 small breasts",
+          "est": false,
+          "prep": "Cut into bite-size pieces"
+        },
+        {
+          "id": "paprika",
+          "name": "Paprika",
+          "short": "paprika",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "italian",
+          "name": "Italian seasoning",
+          "short": "Italian seasoning",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Black pepper",
+          "short": "pepper",
+          "kind": "small",
+          "qty": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 15,
+          "unit": "g",
+          "ref": "2 Tbsp",
+          "est": true
+        }
+      ]
+    },
+    {
+      "name": "Sauce and finish",
+      "items": [
+        {
+          "id": "oil_cook",
+          "name": "Oil from the sun-dried tomato jar (or olive oil)",
+          "short": "tomato oil",
+          "kind": "wet",
+          "qty": 3,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic cloves",
+          "short": "cloves garlic",
+          "short_one": "clove garlic",
+          "kind": "count",
+          "qty": 2,
+          "name_one": "Garlic clove",
+          "prep": "Minced"
+        },
+        {
+          "id": "basil_sprig",
+          "name": "Fresh basil sprig",
+          "short": "basil sprig",
+          "kind": "note",
+          "text": "1 sprig",
+          "optional": true
+        },
+        {
+          "id": "tomatoes",
+          "name": "Sun-dried tomatoes in oil",
+          "short": "sun-dried tomatoes",
+          "kind": "dry",
+          "qty": 55,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": true,
+          "prep": "Coarsely chopped; save the oil from the jar"
+        },
+        {
+          "id": "pesto",
+          "name": "Basil pesto",
+          "short": "pesto",
+          "kind": "wet",
+          "qty": 0.75,
+          "unit": "cup",
+          "ref": "7 oz container"
+        },
+        {
+          "id": "oil_finish",
+          "name": "More sun-dried tomato oil",
+          "short": "more tomato oil",
+          "kind": "wet",
+          "qty": 1,
+          "qty_max": 2,
+          "unit": "Tbsp",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "To serve",
+      "items": [
+        {
+          "id": "flakes",
+          "name": "Red pepper flakes",
+          "short": "red pepper flakes",
+          "kind": "note",
+          "text": "to taste",
+          "optional": true
+        },
+        {
+          "id": "fresh_basil",
+          "name": "Fresh basil",
+          "short": "fresh basil",
+          "kind": "note",
+          "text": "for garnish",
+          "optional": true
+        },
+        {
+          "id": "parmesan",
+          "name": "Grated Parmesan",
+          "short": "grated Parmesan",
+          "kind": "note",
+          "text": "for garnish",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    {
+      "section": "Plan ahead",
+      "text": "If you want the chicken marinated, start it 4–6 hours before you cook (see step 2). Otherwise go straight to step 3. Once you begin cooking, the dish comes together in about 20 minutes."
+    },
+    "Optional: trim the chicken, cut it into bite-size pieces, and seal it in a bag with {buttermilk}. Refrigerate for 4–6 hours. Drain it before cooking.",
+    {
+      "section": "Cook the tortellini",
+      "text": "Bring a large pot of salted water to a boil. Use a large nonstick pot, since you will cook the chicken in it next. Cook {tortellini} for the time on the package, then drain and set aside."
+    },
+    {
+      "section": "Cook the chicken",
+      "text": "Stir {paprika}, {italian}, {salt} and {pepper} together in a small bowl. Cut {chicken} into bite-size pieces if you have not already, and pat it dry. Toss it with the seasoning, then with {flour}."
+    },
+    "Set the empty pot over medium heat and warm {oil_cook} for about 30 seconds. Add the basil sprig, if using, and {garlic}, and stir for 30 seconds.",
+    "Turn the heat up a little and add the chicken. Stir now and then until it is almost cooked through. If the pot looks dry, add a splash of the oil from the tomato jar.",
+    {
+      "section": "Bring it together",
+      "text": "Fish out the basil sprig. Add {tomatoes} and cook until the chicken has no pink left in the middle."
+    },
+    "Return the tortellini to the pot, turn the heat to low, and stir gently for 1–2 minutes. Take the pot off the heat.",
+    {
+      "section": "Finish",
+      "text": "Stir in {pesto}, plus {oil_finish} to taste. Add more salt and pepper if it needs it."
+    },
+    "Serve topped with red pepper flakes, fresh basil and grated Parmesan, if you like."
+  ],
+  "notes": [
+    {
+      "title": "DeWayne's tip: Costco tortellini",
+      "text": "We use the three-cheese tortellini from Costco for this recipe. It's a good fit. Package sizes vary, so weigh out {tortellini}."
+    },
+    {
+      "title": "Marinade without buttermilk",
+      "text": "No buttermilk? Stir 1 Tbsp lemon juice into 1 cup milk and let it stand for 5 minutes. That makes 1 cup; use the same amount as the buttermilk in the ingredient list."
+    },
+    {
+      "title": "Pesto amount",
+      "text": "The source's 7 oz container of pesto is about ½ cup plus 3–4 Tbsp. The list rounds this to ¾ cup."
+    },
+    {
+      "title": "Leftovers",
+      "text": "Keep leftovers in an airtight container in the fridge for up to 3 days. You can also freeze them airtight and reheat from frozen."
+    }
+  ],
+  "scaling": {
+    "note": "Cook the tortellini for the time on the package at every size. For a double batch, use a bigger pot and brown the chicken in two batches. This is our guidance and is untested; the source gives no scaling advice."
+  },
+  "photos": [],
+  "log": []
+}
