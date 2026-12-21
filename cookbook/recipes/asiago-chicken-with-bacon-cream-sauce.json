@@ -137,17 +137,6 @@
           "ref": "printed: 1 cup"
         },
         {
-          "id": "mushrooms",
-          "name": "Mushrooms",
-          "short": "mushrooms",
-          "kind": "dry",
-          "qty": 39,
-          "unit": "g",
-          "ref": "½ cup",
-          "est": true,
-          "prep": "Sliced"
-        },
-        {
           "id": "cornstarch",
           "name": "Cornstarch",
           "short": "cornstarch",
@@ -165,6 +154,17 @@
           "ref": "1 cup (printed: ½ cup)",
           "est": true,
           "prep": "Shredded"
+        },
+        {
+          "id": "mushrooms",
+          "name": "Mushrooms",
+          "short": "mushrooms",
+          "kind": "dry",
+          "qty": 39,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": true,
+          "prep": "Sliced"
         },
         {
           "id": "parsley",
@@ -200,8 +200,8 @@
       "section": "Finish the sauce",
       "text": "Lift out the chicken and **every lemon slice**. **Leaving any lemon in the pan turns the sauce sour.**"
     },
-    "In a small bowl, take a few spoonfuls from {halfhalf} and whisk in {cornstarch} while the cream is cold, until smooth. Pour the rest of the half-and-half into the skillet, stir in {mushrooms} and bring it to a gentle boil, scraping the pan. Simmer for a few minutes until the mushrooms are tender. Whisk in the cornstarch mixture and cook for about 1 minute, until thick.",
-    "Lower the heat and stir in {asiago} until it melts, about 30 seconds. Return the chicken to the pan to warm through.",
+    "In a small bowl, take a few spoonfuls from {halfhalf} and whisk in {cornstarch} while the cream is cold, until smooth. Pour the rest of the half-and-half into the skillet and bring it to a gentle boil, scraping the pan. Whisk in the cornstarch mixture and cook for about 1 minute, until thick.",
+    "Lower the heat and stir in {asiago} until it melts, about 30 seconds. Stir in {mushrooms}, return the chicken to the pan, and simmer gently for a few minutes until the mushrooms are tender and the chicken is warmed through.",
     {
       "section": "Serve",
       "text": "Spoon the sauce over the chicken, then top with the rest of the bacon and {parsley}."
