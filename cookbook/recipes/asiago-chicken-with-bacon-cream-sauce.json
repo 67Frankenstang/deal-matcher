@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "asiago-chicken-with-bacon-cream-sauce",
   "title": "Asiago chicken with bacon cream sauce",
-  "subtitle": "Pan-browned chicken simmered with mushrooms, garlic and lemon, finished in a creamy Asiago sauce with bacon",
+  "subtitle": "Pan-browned chicken simmered with garlic and lemon, finished in a creamy Asiago sauce with mushrooms and bacon",
   "category": "mains",
   "sources": [
     {
@@ -61,8 +61,8 @@
           "kind": "dry",
           "qty": 680,
           "unit": "g",
-          "ref": "1½ lb: 4 small, or 2 large halved",
-          "prep": "Small breasts, or large ones halved"
+          "ref": "1½ to 2 lb",
+          "prep": "Small breasts, or large ones halved. Up to 910 g (2 lb) works for the full batch"
         },
         {
           "id": "oil",
@@ -83,17 +83,6 @@
     {
       "name": "Bacon cream sauce",
       "items": [
-        {
-          "id": "mushrooms",
-          "name": "Mushrooms",
-          "short": "mushrooms",
-          "kind": "dry",
-          "qty": 39,
-          "unit": "g",
-          "ref": "½ cup",
-          "est": true,
-          "prep": "Sliced"
-        },
         {
           "id": "garlic",
           "name": "Garlic cloves",
@@ -148,6 +137,17 @@
           "ref": "printed: 1 cup"
         },
         {
+          "id": "mushrooms",
+          "name": "Mushrooms",
+          "short": "mushrooms",
+          "kind": "dry",
+          "qty": 39,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": true,
+          "prep": "Sliced"
+        },
+        {
           "id": "cornstarch",
           "name": "Cornstarch",
           "short": "cornstarch",
@@ -189,7 +189,7 @@
     },
     {
       "section": "Build the sauce base",
-      "text": "In the same skillet, cook {mushrooms} for a few minutes until soft. Add {garlic} and stir for 30 seconds over medium heat."
+      "text": "Turn the same skillet down to medium, add {garlic} and stir for 30 seconds."
     },
     "Measure out {stock}. Pour in just a splash first and scrape up the browned bits from the bottom of the pan, then add the rest. Stir in half of the chopped bacon.",
     {
@@ -200,7 +200,7 @@
       "section": "Finish the sauce",
       "text": "Lift out the chicken and **every lemon slice**. **Leaving any lemon in the pan turns the sauce sour.**"
     },
-    "In a small bowl, take a few spoonfuls from {halfhalf} and whisk in {cornstarch} while the cream is cold, until smooth. Pour the rest of the half-and-half into the skillet and bring it to a gentle boil, scraping the pan. Whisk in the cornstarch mixture and cook for about 1 minute, until thick.",
+    "In a small bowl, take a few spoonfuls from {halfhalf} and whisk in {cornstarch} while the cream is cold, until smooth. Pour the rest of the half-and-half into the skillet, stir in {mushrooms} and bring it to a gentle boil, scraping the pan. Simmer for a few minutes until the mushrooms are tender. Whisk in the cornstarch mixture and cook for about 1 minute, until thick.",
     "Lower the heat and stir in {asiago} until it melts, about 30 seconds. Return the chicken to the pan to warm through.",
     {
       "section": "Serve",
@@ -210,15 +210,15 @@
   "notes": [
     {
       "title": "Family version",
-      "text": "The sauce liquids and cheese are doubled over the printed recipe (printed: 1 cup stock, 1 cup half-and-half, ½ cup Asiago, no cornstarch or mushrooms, serves 4). The chicken and bacon amounts are unchanged."
+      "text": "The sauce liquids and cheese are doubled over the printed recipe (printed: 1 cup stock, 1 cup half-and-half, ½ cup Asiago, no cornstarch or mushrooms, serves 4). The bacon amount is unchanged, and the chicken goes up to 2 lb if you want it."
     },
     {
-      "title": "⚠ Chicken for 8",
-      "text": "The chicken stays at 1½ lb as on the card, which is about 85 g (3 oz) raw each for 8. For full portions, use 6–8 small breasts (about 2½–3 lb / 1.1–1.4 kg) in two pans or batches; there is sauce enough for the full batch."
+      "title": "Chicken for 6–8",
+      "text": "Use 1½ to 2 lb (680–910 g) for the full batch. The list shows the low end. For 8 people that is about 3 to 4 oz raw each, so use the full 2 lb for bigger appetites. If the pan is crowded, brown the chicken in two batches."
     },
     {
-      "title": "Mushrooms and cornstarch",
-      "text": "The card gives the amounts but not when to add them, so the timing here is our assumption. A faint pencil note says 1 tsp cornstarch; the darker one by the ingredients says 2 Tbsp, which is used here. If you like a thinner sauce, start with half of the cornstarch mixture."
+      "title": "Cornstarch",
+      "text": "A faint pencil note says 1 tsp cornstarch; the darker one by the ingredients says 2 Tbsp, which is used here. The card doesn't say when to add it, so the timing is our assumption. If you like a thinner sauce, start with half of the cornstarch mixture."
     }
   ],
   "scaling": {
