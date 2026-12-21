@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "grilled-asparagus",
+  "title": "Grilled asparagus",
+  "subtitle": "Thick asparagus spears grilled over medium heat until crisp-tender with light char marks",
+  "category": "sides",
+  "sources": [
+    {
+      "name": "FoodieCrush",
+      "author": "Heidi Larsen",
+      "url": "https://www.foodiecrush.com/grilled-asparagus/",
+      "role": "adapted from",
+      "note": "Original recipe"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "vegetables",
+    "side dish",
+    "grilling"
+  ],
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "presets": [
+    2,
+    4,
+    8,
+    12
+  ],
+  "facts": [
+    {
+      "label": "Prep",
+      "text": "5 min"
+    },
+    {
+      "label": "Grill",
+      "text": "350–400°F · 6–10 min, lid closed"
+    }
+  ],
+  "groups": [
+    {
+      "name": "By weight",
+      "items": [
+        {
+          "id": "asparagus",
+          "name": "Asparagus, thick spears",
+          "short": "asparagus",
+          "kind": "dry",
+          "qty": 454,
+          "unit": "g",
+          "ref": "1 lb",
+          "est": false
+        }
+      ]
+    },
+    {
+      "name": "Small amounts · by spoon",
+      "items": [
+        {
+          "id": "salt",
+          "name": "Kosher salt",
+          "short": "kosher salt",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "pepper",
+          "name": "Freshly ground black pepper",
+          "short": "freshly ground black pepper",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Wet · by volume",
+      "items": [
+        {
+          "id": "oil",
+          "name": "Olive oil (extra virgin)",
+          "short": "olive oil",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "Tbsp"
+        }
+      ]
+    },
+    {
+      "name": "To serve",
+      "items": [
+        {
+          "id": "lemon",
+          "name": "Lemon wedges",
+          "short": "lemon wedges",
+          "kind": "note",
+          "text": "for serving",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Heat the grill to medium (350–400°F) and clean the grates.",
+    "Hold each spear at both ends and bend it; it snaps where the tough part ends, about two-thirds of the way down. Trim the cut edges neat with a knife if you like. Discard the woody ends.",
+    "On a platter or sheet pan, toss {asparagus} with {oil} by hand until glossy. Add {salt} and {pepper} and toss again.",
+    "Lay the spears across the grate bars so they can't fall through. Close the lid and grill 6–10 minutes, rolling them with tongs now and then for even marks, until crisp-tender.",
+    "Serve warm or at room temperature, with a little extra olive oil and a squeeze of lemon if you like."
+  ],
+  "notes": [
+    {
+      "title": "Pick thick spears",
+      "text": "Thick spears are easier to grill: they're less likely to overcook or slip through the grates."
+    },
+    {
+      "title": "Leftovers",
+      "text": "Keep in the fridge 3–5 days. Reheat in the microwave or eat cold. Good in sandwiches, frittatas, egg bakes, salads, risotto and orzo."
+    },
+    {
+      "title": "Grill time",
+      "text": "The source's recipe card lists a 4 minute cook time, but its own step says 6–10. This recipe uses the step's time; start checking early for thinner spears."
+    }
+  ],
+  "scaling": {
+    "note": "Temperature and time stay the same. Grill in batches if the grate is crowded."
+  },
+  "photos": [],
+  "log": []
+}
