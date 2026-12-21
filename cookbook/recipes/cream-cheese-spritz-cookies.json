@@ -154,6 +154,19 @@
   "scaling": {
     "note": "Oven temperature and bake time don't change. Bake in more sheets or more rounds. If your mixer bowl is too small, mix a double batch in two bowls (our own untested guidance)."
   },
-  "photos": [],
+  "photos": [
+    {
+      "file": "photos/cream-cheese-spritz-cookies/2026-12-21-a.jpg",
+      "caption": "Snowflakes, baked, on the cookie sheet",
+      "by": "DeWayne",
+      "date": "2026-12-21"
+    },
+    {
+      "file": "photos/cream-cheese-spritz-cookies/2026-12-21-b.jpg",
+      "caption": "Trees and snowflakes, baked",
+      "by": "DeWayne",
+      "date": "2026-12-21"
+    }
+  ],
   "log": []
 }
