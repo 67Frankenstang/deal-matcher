@@ -4,7 +4,7 @@ A static recipe site. One page (`index.html`) renders every recipe from a JSON f
 
 ## Add a recipe
 1. Copy `recipes/_template.json` to `recipes/<id>.json` and fill it in.
-2. Add `<id>` to the list in `recipes/index.json`. Set the recipe's `category` to one of the ids in `categories` in `recipes/index.json` (breads, appetizers, soups, mains, sides, desserts); the home page groups recipes by it, and anything else lands under "Other".
+2. Add `<id>` to the list in `recipes/index.json`. Set the recipe's `category` to one of the ids in `categories` in `recipes/index.json` (breads, appetizers, soups, mains, sides, desserts); the home page groups recipes by it, and anything else lands under "Other". The home page sorts each section alphabetically by title, so the position in the list doesn't matter.
 
 ## House rules for amounts
 | kind | unit | used for |

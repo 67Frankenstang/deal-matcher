@@ -212,7 +212,7 @@ function loadUpdated(){if(updTried)return;updTried=true;
 
 /* ---------- list view ---------- */
 function groupsOf(){const cs=(book.categories||[]).filter(c=>c&&c.id).map(c=>({id:c.id,label:c.label||c.id}));
- const known=new Set(cs.map(c=>c.id)),all=book.recipes.map(id=>recipes[id]).filter(Boolean);
+ const known=new Set(cs.map(c=>c.id)),all=book.recipes.map(id=>recipes[id]).filter(Boolean).sort((a,b)=>(a.title||"").localeCompare(b.title||"",undefined,{sensitivity:"base"}));
  const g=cs.map(c=>({...c,items:all.filter(r=>r.category===c.id)})),o=all.filter(r=>!known.has(r.category));
  if(o.length)g.push({id:"other",label:"Other",items:o});return g}
 function showList(){
