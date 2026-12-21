@@ -238,10 +238,6 @@
   ],
   "notes": [
     {
-      "title": "Filling amount",
-      "text": "The card lists half these filling amounts and says \"double\" beside them. The doubling is already built in here, so don't double again."
-    },
-    {
       "title": "Filling method",
       "text": "The card lists the filling ingredients but gives no method. Mixing them to a spreadable paste, with the walnuts finely chopped or ground, is our assumption."
     },
@@ -260,6 +256,10 @@
     {
       "title": "2 or 3 rolls",
       "text": "The card says to divide the dough into 2 or 3 equal parts. At the base size, you can make 3 smaller rolls instead of 2 large ones."
+    },
+    {
+      "title": "Why the filling is doubled",
+      "text": "We double the filling on the original card for a better filled, better tasting kolachi. The amounts above are already doubled."
     }
   ],
   "scaling": {
