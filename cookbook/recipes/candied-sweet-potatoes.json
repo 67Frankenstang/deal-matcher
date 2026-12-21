@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "id": "candied-sweet-potatoes",
+  "title": "Candied sweet potatoes",
+  "subtitle": "Sliced sweet potatoes baked in a buttery maple and brown sugar sauce with cinnamon, nutmeg and ginger",
+  "category": "sides",
+  "sources": [
+    {
+      "name": "Sally's Baking Addiction",
+      "author": "Sally McKenney",
+      "url": "https://sallysbakingaddiction.com/candied-sweet-potatoes/",
+      "role": "adapted from",
+      "note": "Published as \"Candied Sweet Potatoes\"; serves 8–10."
+    }
+  ],
+  "status": "family-approved",
+  "tags": [
+    "side",
+    "sweet potato",
+    "oven"
+  ],
+  "yield": {
+    "amount": 8,
+    "unit": "servings"
+  },
+  "presets": [
+    4,
+    8,
+    16
+  ],
+  "facts": [
+    {
+      "label": "Prep",
+      "text": "15 min"
+    },
+    {
+      "label": "Bake",
+      "text": "375°F · 1 hr"
+    },
+    {
+      "label": "Total",
+      "text": "1 hr 25 min"
+    },
+    {
+      "label": "Full batch",
+      "text": "serves 8–10"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Sweet potatoes",
+      "items": [
+        {
+          "id": "potatoes",
+          "name": "Sweet potatoes",
+          "short": "sweet potatoes",
+          "kind": "dry",
+          "qty": 1588,
+          "unit": "g",
+          "ref": "5–6 medium, 3–4 lb",
+          "est": false,
+          "prep": "Peeled and sliced ½ inch thick"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Brown sugar sauce",
+      "items": [
+        {
+          "id": "butter",
+          "name": "Unsalted butter",
+          "short": "unsalted butter",
+          "kind": "dry",
+          "qty": 113,
+          "unit": "g",
+          "ref": "½ cup",
+          "est": false,
+          "prep": "Cut into pieces"
+        },
+        {
+          "id": "water",
+          "name": "Water",
+          "short": "water",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "Tbsp"
+        },
+        {
+          "id": "syrup",
+          "name": "Pure maple syrup",
+          "short": "maple syrup",
+          "kind": "wet",
+          "qty": 0.25,
+          "unit": "cup"
+        },
+        {
+          "id": "sugar",
+          "name": "Light or dark brown sugar",
+          "short": "brown sugar",
+          "kind": "dry",
+          "qty": 200,
+          "unit": "g",
+          "ref": "1 cup",
+          "est": false,
+          "prep": "Packed"
+        },
+        {
+          "id": "cinnamon",
+          "name": "Ground cinnamon",
+          "short": "cinnamon",
+          "kind": "small",
+          "qty": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "id": "nutmeg",
+          "name": "Ground nutmeg",
+          "short": "nutmeg",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "ginger",
+          "name": "Ground ginger",
+          "short": "ginger",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "vanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "kind": "small",
+          "qty": 1,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "name": "Optional finish",
+      "items": [
+        {
+          "id": "zest",
+          "name": "Orange zest",
+          "short": "orange zest",
+          "kind": "small",
+          "qty": 2,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "rosemary",
+          "name": "Chopped fresh or dried rosemary",
+          "short": "rosemary",
+          "kind": "note",
+          "text": "for garnish",
+          "optional": true
+        },
+        {
+          "id": "flaky",
+          "name": "Flaky sea salt",
+          "short": "flaky sea salt",
+          "kind": "note",
+          "text": "for garnish",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    {
+      "section": "Prepare the potatoes",
+      "text": "Heat the oven to 375°F. Grease a 9×13-inch or other 3-quart baking dish (a smaller or second dish if you have scaled the batch; see the scaling note)."
+    },
+    "Peel {potatoes} and cut them into slices about ½ inch thick. Put them in the dish and toss with {salt}.",
+    {
+      "section": "Make the sauce",
+      "text": "In a medium saucepan over medium heat, combine {butter}, {water}, {syrup}, {sugar}, {cinnamon}, {nutmeg} and {ginger}."
+    },
+    "Stir until the butter has melted, then stop stirring. Let the sauce come to a gentle boil and boil it for 2 minutes without stirring.",
+    "Take the pan off the heat and stir in {vanilla}, plus {zest} if you are using it.",
+    {
+      "section": "Bake",
+      "text": "Pour the sauce over the potatoes and toss until the slices are coated."
+    },
+    "Bake for about 1 hour, until the potatoes are tender, stirring every 20 minutes. Cover the dish with foil after the first 20 minutes.",
+    {
+      "section": "Finish",
+      "text": "Remove the foil and, if you like, scatter chopped rosemary and flaky sea salt over the top."
+    },
+    "Let the dish cool, uncovered, for 10 minutes. The sauce thickens as it cools."
+  ],
+  "notes": [
+    {
+      "title": "Make ahead",
+      "text": "The potatoes can be peeled and sliced up to 1 day ahead and kept covered in the fridge. The sauce can be made 1–2 days ahead and kept in the fridge; warm it until it is liquid again before pouring it over the potatoes."
+    },
+    {
+      "title": "Freezing",
+      "text": "The baked dish freezes for up to 3 months. Thaw it in the fridge, cover it with foil, and reheat at 350°F for about 25 minutes, or until hot all the way through."
+    },
+    {
+      "title": "Leftovers",
+      "text": "Keep leftovers covered in the fridge for up to 1 week. The sauce thickens when cold and loosens again in the microwave."
+    },
+    {
+      "title": "Potato weight",
+      "text": "The source calls for 5–6 medium sweet potatoes, 3–4 lb (1,361–1,814 g). The list uses 1,588 g (3½ lb), the middle of that range."
+    }
+  ],
+  "scaling": {
+    "note": "Oven temperature stays at 375°F at every size. A double batch needs two 9×13-inch dishes. For a half batch, use a smaller dish and check for tenderness early. This is our guidance and is untested; the source gives no scaling advice."
+  },
+  "photos": [],
+  "log": []
+}
