@@ -32,6 +32,7 @@ Ingredients come first, in two columns on a tablet and one on a phone. The steps
 ## Photos, notes and status
 - Recipe photos go in `photos/<id>/` and are listed under `"photos"`.
 - Step photos go in `photos/<id>/steps/`. A step is normally a string. To add photos, make it an object: `{"text": "Shape the dough.", "photos": [{"file": "photos/<id>/steps/03-shaping.jpg", "caption": "Seam side down"}]}`. `caption` is optional. Photos sit under the step text in a grid (about two across on a phone, three or four on a tablet), 4:3 and cropped to fit, so shoot landscape. Tapping a step photo opens it enlarged.
+- Print and Share: a recipe link can carry a batch size as `#<id>/<n>` (a whole number from 1 to 200; anything else opens at the base size). The Share button sends that link at the size on screen, and Print uses the print layout.
 - Last updated: the home page shows the date of the newest commit that touched `cookbook/` (read from the GitHub API). If that lookup fails, it shows `updated` from `recipes/index.json`, so bump that date when you push.
 - Family notes: the form on each recipe sends the note to a Google Sheet through the web app address in `notes_api` (in `recipes/index.json`). A note shows on the site once its Approved box is ticked. The script is in `notes-backend/Code.gs`.
 - A note can carry up to 4 photos (`MAX_PHOTOS` in `Code.gs`). Until the script is redeployed, the page falls back to one photo per note.

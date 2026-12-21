@@ -35,7 +35,8 @@ header .sub{font-family:Spectral,serif;font-style:italic;opacity:.88;margin-top:
 .ctl button.on{background:var(--gold);color:#1c2218;border-color:var(--gold)}
 .ctl output{font:700 24px Spectral,serif;min-width:2.2em;text-align:center}
 .ctl .lbl{font-size:15px;opacity:.9}
-.ctl .gap{flex:1 1 20px}
+.ctl .tools{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ctl input{flex:1 1 100%;height:46px;border-radius:10px;border:1px solid #ffffff55;background:#ffffff14;color:inherit;font:inherit;padding:0 12px}
 </style>
 <header><div class="wrap" id="head"><h1>Acree Family Cookbook</h1></div></header>
 
@@ -185,9 +186,10 @@ function qty(it,k){ // -> {q, sub}
  if(it.scale_rate&&k>1)k=1+(k-1)*it.scale_rate; // e.g. 0.5: a double batch gets 1.5x of this item
  const sub=[];
  if(it.kind==="note")return{q:it.text||"",sub};
- const pr=x=>/^\(/.test(x)?x:"("+x+")";
+ const pr=x=>/\(/.test(x)?x:"("+x+")";
  if(it.kind==="dry"&&it.est){ // grams converted from a cup or spoon measure: show the original measure too
-  if(it.ref_qty){if(it.ref_note&&k===1)sub.push(it.ref_note);return{q:gr(it.qty*k),sub,est:true,nat:pr(vol(it.ref_qty*(TSP[it.ref_unit]||1)*k))}}
+  if(it.ref_qty){if(it.ref_note&&k===1)sub.push(it.ref_note);const u=it.ref_unit==="cup"?(it.ref_qty>1.06?"cups":"cup"):it.ref_unit; // base size: the source's own measure; scaled: nearest kitchen measure
+  return{q:gr(it.qty*k),sub,est:true,nat:pr(k===1?frac(it.ref_qty)+" "+u:vol(it.ref_qty*(TSP[it.ref_unit]||1)*k))}}
   return{q:gr(it.qty*k),sub,est:true,nat:it.ref&&k===1?pr(it.ref):""}}
  if(it.ref&&k===1)sub.push(pr(it.ref));
  if(it.kind==="dry")return{q:gr(it.qty*k),sub};
@@ -237,9 +239,9 @@ function scrollSec(id,smooth){const h=$("sec-"+id);if(h)h.scrollIntoView({behavi
 
 /* ---------- recipe view ---------- */
 function crumbs(r){const c=(book.categories||[]).find(x=>x&&x.id===r.category);return `<nav class="crumbs" aria-label="Breadcrumb"><a href="#">All recipes</a>${c?` › <a href="#${esc(c.id)}">${esc(c.label||c.id)}</a>`:""}</nav>`}
-function showRecipe(r){
+function showRecipe(r,n){
  cur=r;document.title=r.title+" · "+book.cookbook;
- const saved=store.get("cookbook.serv."+r.id,0);serv=saved>0&&saved<=200?saved:r.yield.amount;
+ const saved=store.get("cookbook.serv."+r.id,0);serv=n>0?n:n===0?r.yield.amount:saved>0&&saved<=200?saved:r.yield.amount;
  const isWeb=u=>/^https?:\/\//.test(u||"");
  const m=(r.sources||[]).find(x=>x.role!=="reference"),nm=m?(isWeb(m.url)?`<a href="${esc(m.url)}" target="_blank" rel="noopener"><i>${esc(m.name)}</i></a>`:`<i>${esc(m.name)}</i>`):"";
  const src=m?`${esc(m.role)} ${nm}${m.author?" ("+esc(m.author)+")":""}`:"";
@@ -249,7 +251,7 @@ function showRecipe(r){
  <div class="ctl"><span class="lbl">${esc(r.yield.label||r.yield.unit[0].toUpperCase()+r.yield.unit.slice(1))}</span>
   <button id="dn" aria-label="Fewer">−</button><output id="sv" aria-live="polite"></output><button id="up" aria-label="More">+</button>
   <span id="presets">${(r.presets||[]).map(v=>`<button data-v="${v}">${v}</button>`).join(" ")}</span>
-  <span class="gap"></span><button id="cook" hidden aria-pressed="false">Keep screen on</button></div>`;
+  <span class="tools"><span class="lbl noprint" id="shmsg" role="status"></span><button id="print" class="noprint">Print</button><button id="share" class="noprint">Share</button><button id="cook" hidden aria-pressed="false">Keep screen on</button></span><input id="shurl" class="noprint" readonly hidden aria-label="Recipe link"></div>`;
  $("app").innerHTML=`<div id="warn"></div>
  <section><h2>Ingredients</h2><p class="estnote" id="estnote" hidden>Amounts marked ≈ were converted to grams from the recipe's original cup or spoon measure, so treat them as estimates. The original amount is shown in parentheses.</p><div id="ings"></div></section>
  <section class="blk"><h2>Method</h2><ol class="steps" id="steps"></ol></section>
@@ -279,6 +281,7 @@ ${gh(r)?`<div class="add noprint ghadd"><h3 style="font-size:20px">Add a note or
  if($("add"))$("add").onsubmit=addNote;
  if($("reload"))$("reload").onclick=()=>{loadNotes(true);loadMeta(true).then(drawMeta)};
  $("log").onclick=logClick;$("steps").onclick=stepClick;
+ $("print").onclick=()=>window.print();$("share").onclick=shareLink;
  if("wakeLock" in navigator){$("cook").hidden=false;$("cook").onclick=toggleLock}
  remote=[];remoteMsg="";render();drawPhotos();drawLog();drawSources();window.scrollTo(0,0);if(gh(r))loadNotes(false);if(API()){loadShots();loadApi(true).then(()=>{if(cur===r){photoUI();drawLog();drawPhotos();drawMeta();loadShots()}})}}
 /* ---------- notes approval list: a Google Sheet behind book.notes_api ---------- */
@@ -405,6 +408,15 @@ async function logClick(ev){
  let tip=box.querySelector(".hint");if(!tip){tip=document.createElement("p");tip.className="hint";box.appendChild(tip)}
  tip.textContent=gh(cur)?(how==="copied"?"Copied. Paste it into the GitHub notes page, then remove this copy.":"Select the text above and copy it into the GitHub notes page."):how==="shared"?"Handed to your share sheet.":how==="copied"?"Copied. Paste it into a text or email"+(ps.length?", and send the "+pl+" with it.":"."):"Select the text above, copy it, and send it by text or email"+(ps.length?", along with the "+pl+".":".")}
 
+/* ---------- print and share: link carries the batch size as #id/n ---------- */
+async function shareLink(){
+ const r=cur,y=r.yield,url=location.origin+location.pathname+"#"+encodeURIComponent(r.id)+"/"+serv,msg=$("shmsg"),box=$("shurl"),
+  text=r.title+" · "+book.cookbook+" · "+(y.label?y.label+": "+serv:"makes "+serv+" "+y.unit);
+ box.hidden=true;
+ if(navigator.share){try{await navigator.share({title:r.title,text,url});return}catch(err){if(err&&err.name==="AbortError")return}}
+ try{await navigator.clipboard.writeText(url);clearTimeout(msg._t);msg.textContent="Link copied";msg._t=setTimeout(()=>{msg.textContent=""},3000)}
+ catch(err){box.value=url;box.hidden=false;box.focus();box.select()}}
+
 /* ---------- keep screen on ---------- */
 async function toggleLock(){
  if(lock){releaseLock();return}
@@ -416,8 +428,9 @@ document.addEventListener("visibilitychange",()=>{const b=$("cook");if(document.
 document.addEventListener("click",e=>{if(e.target.id==="cook")setTimeout(()=>{e.target.dataset.want=lock?"1":"0"},300)});
 
 /* ---------- load ---------- */
-function route(){const id=decodeURIComponent(location.hash.replace(/^#/,""));
- if(id&&recipes[id]){showRecipe(recipes[id]);return}
+function route(){const raw=decodeURIComponent(location.hash.replace(/^#/,"")),i=raw.indexOf("/"),id=i<0?raw:raw.slice(0,i),sz=i<0?"":raw.slice(i+1),
+  n=i<0?undefined:/^\d{1,3}$/.test(sz)&&+sz>=1&&+sz<=200?+sz:0;
+ if(id&&recipes[id]){showRecipe(recipes[id],n);return}
  showList();if(id&&$("sec-"+id))scrollSec(id,false);else window.scrollTo(0,0)}
 async function load(){
  try{
