@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "butter-spritz-cookies",
+  "title": "Butter spritz cookies",
+  "subtitle": "Buttery pressed cookies, with butter citrus and lemon poppy seed variations",
+  "category": "desserts",
+  "sources": [
+    {
+      "name": "OXO Cookie Press recipe booklet",
+      "author": "Fraya Berg",
+      "url": "https://www.oxo.com/blog/cooking-and-baking/a-guide-to-the-oxo-cookie-press",
+      "role": "adapted from",
+      "note": "Printed booklet that came with the press; OXO posts the same recipe online"
+    },
+    {
+      "name": "OXO: A guide to the OXO cookie press",
+      "author": "",
+      "url": "https://www.oxo.com/blog/cooking-and-baking/a-guide-to-the-oxo-cookie-press",
+      "role": "reference",
+      "note": "Cookie press tips"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "cookies",
+    "baking",
+    "dessert",
+    "christmas"
+  ],
+  "yield": {
+    "amount": 12,
+    "unit": "dozen cookies"
+  },
+  "presets": [
+    6,
+    12,
+    24
+  ],
+  "facts": [
+    {
+      "label": "Bake",
+      "text": "400°F · 6 min"
+    },
+    {
+      "label": "Tool",
+      "text": "cookie press, any disk"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Dough",
+      "items": [
+        {
+          "id": "butter",
+          "name": "Unsalted butter, room temperature",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 340,
+          "unit": "g",
+          "ref": "1½ cups (3 sticks)",
+          "est": false
+        },
+        {
+          "id": "sugar",
+          "name": "Granulated sugar",
+          "short": "sugar",
+          "kind": "dry",
+          "qty": 198,
+          "unit": "g",
+          "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
+          "est": true
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "id": "eggs",
+          "name": "Large eggs, room temperature",
+          "short": "eggs",
+          "kind": "count",
+          "qty": 2,
+          "grams_each": 50,
+          "grams_label": "beaten",
+          "name_one": "Large egg, room temperature"
+        },
+        {
+          "id": "vanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 480,
+          "unit": "g",
+          "ref": "4 cups",
+          "ref_qty": 4,
+          "ref_unit": "cup",
+          "est": true
+        }
+      ]
+    },
+    {
+      "name": "Optional · butter citrus",
+      "items": [
+        {
+          "id": "zest",
+          "name": "Orange zest",
+          "short": "orange zest",
+          "kind": "small",
+          "qty": 1,
+          "unit": "Tbsp",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Optional · lemon poppy seed",
+      "items": [
+        {
+          "id": "lemon",
+          "name": "Lemon extract",
+          "short": "lemon extract",
+          "kind": "wet",
+          "qty": 2,
+          "unit": "tsp",
+          "optional": true
+        },
+        {
+          "id": "poppy",
+          "name": "Poppy seeds",
+          "short": "poppy seeds",
+          "kind": "small",
+          "qty": 2,
+          "unit": "Tbsp",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Heat the oven to 400°F. Put the metal cookie sheets in the freezer. Leave them ungreased.",
+    "In a large bowl, beat {butter}, {sugar} and {salt} with a mixer until light and fluffy.",
+    "Beat in {vanilla} (or swap in a variation's flavoring, see Notes), then {eggs}, adding them singly if there is more than one. Keep beating the whole time.",
+    "Add {flour} a little at a time, mixing until it is fully blended.",
+    "Fill the cookie press with dough and press the cookies onto an ungreased cookie sheet.",
+    "Bake at 400°F for **6 minutes**, until the edges are golden. Turn the sheet halfway through.",
+    "Rest the cookies on the sheet for a minute or two, then move them to a wire rack."
+  ],
+  "notes": [
+    {
+      "title": "Why 6 minutes",
+      "text": "The printed booklet says 8 to 10 minutes. That time is crossed out by hand and 6 minutes is written in, so 6 is the family's version."
+    },
+    {
+      "title": "Butter citrus variation",
+      "text": "Leave out the {vanilla} and beat in {zest} in its place."
+    },
+    {
+      "title": "Lemon poppy seed variation",
+      "text": "Leave out the {vanilla} and beat in {lemon} and {poppy} in its place."
+    },
+    {
+      "title": "Cookie press tips",
+      "text": "Chill the metal cookie sheets in the freezer before pressing, so the dough stays cold and keeps its shape. Pump the press until the dough comes out evenly, wipe off the first bit that comes out, then start pressing. Space the cookies about 1 inch apart, since they spread very little. Let them rest on the sheet for a minute or two, then move them to a wire rack."
+    }
+  ],
+  "scaling": {
+    "note": "Oven temperature and bake time don't change. Bake in more sheets or more rounds. If your mixer bowl is too small, mix a double batch in two bowls (our own untested guidance)."
+  },
+  "photos": [],
+  "log": [
+    {
+      "date": "2024-12-23",
+      "by": "Family",
+      "type": "outcome",
+      "text": "Date handwritten on the booklet page, with the bake time changed to 6 minutes.",
+      "photo": ""
+    }
+  ]
+}

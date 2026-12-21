@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "id": "cream-cheese-spritz-cookies",
+  "title": "Cream cheese spritz cookies",
+  "subtitle": "Pressed cookies made with cream cheese and a little cinnamon",
+  "category": "desserts",
+  "sources": [
+    {
+      "name": "OXO Cookie Press recipe booklet",
+      "author": "OXO Test Kitchen",
+      "url": "https://www.oxo.com/blog/cooking-and-baking/a-guide-to-the-oxo-cookie-press",
+      "role": "adapted from",
+      "note": "Printed booklet that came with the press; OXO posts the same recipe online"
+    },
+    {
+      "name": "OXO: A guide to the OXO cookie press",
+      "author": "",
+      "url": "https://www.oxo.com/blog/cooking-and-baking/a-guide-to-the-oxo-cookie-press",
+      "role": "reference",
+      "note": "Cookie press tips"
+    }
+  ],
+  "status": "testing",
+  "tags": [
+    "cookies",
+    "baking",
+    "dessert",
+    "christmas"
+  ],
+  "yield": {
+    "amount": 8,
+    "unit": "dozen cookies"
+  },
+  "presets": [
+    4,
+    8,
+    16
+  ],
+  "facts": [
+    {
+      "label": "Bake",
+      "text": "350°F · 12 to 15 min"
+    },
+    {
+      "label": "Tool",
+      "text": "cookie press, any disk"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Dough",
+      "items": [
+        {
+          "id": "butter",
+          "name": "Unsalted butter, cold, cubed",
+          "short": "butter",
+          "kind": "dry",
+          "qty": 227,
+          "unit": "g",
+          "ref": "1 cup (2 sticks)",
+          "est": false
+        },
+        {
+          "id": "cheese",
+          "name": "Cream cheese (brick), softened",
+          "short": "cream cheese",
+          "kind": "dry",
+          "qty": 85,
+          "unit": "g",
+          "ref": "3 oz",
+          "est": false
+        },
+        {
+          "id": "sugar",
+          "name": "Granulated sugar",
+          "short": "sugar",
+          "kind": "dry",
+          "qty": 198,
+          "unit": "g",
+          "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
+          "est": true
+        },
+        {
+          "id": "yolk",
+          "name": "Egg yolks",
+          "short": "egg yolks",
+          "kind": "count",
+          "qty": 1,
+          "grams_each": 18,
+          "grams_label": "yolk",
+          "name_one": "Egg yolk"
+        },
+        {
+          "id": "vanilla",
+          "name": "Vanilla extract",
+          "short": "vanilla",
+          "kind": "wet",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "id": "flour",
+          "name": "All-purpose flour",
+          "short": "flour",
+          "kind": "dry",
+          "qty": 300,
+          "unit": "g",
+          "ref": "2½ cups",
+          "ref_qty": 2.5,
+          "ref_unit": "cup",
+          "est": true
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "short": "salt",
+          "kind": "small",
+          "qty": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "id": "cinnamon",
+          "name": "Ground cinnamon",
+          "short": "cinnamon",
+          "kind": "small",
+          "qty": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "derived": [],
+  "steps": [
+    "Heat the oven to 350°F. Put the metal cookie sheets in the freezer. Leave them ungreased.",
+    "In a large bowl, beat the cold {butter} and {cheese} together with a mixer.",
+    "Add {sugar} and {yolk} and beat until light and fluffy. Mix in {vanilla}.",
+    "In a separate bowl, stir together {flour}, {salt} and {cinnamon}. Add this to the butter mixture a little at a time.",
+    "Fill the cookie press with dough and press the cookies onto an ungreased cookie sheet.",
+    "Bake at 350°F for 12 to 15 minutes, until the edges are golden brown. Turn the sheet halfway through.",
+    "Rest the cookies on the sheet for a minute or two, then move them to a wire rack."
+  ],
+  "notes": [
+    {
+      "title": "Cold butter",
+      "text": "The butter goes in cold here, unlike the other three spritz recipes."
+    },
+    {
+      "title": "Cookie press tips",
+      "text": "Chill the metal cookie sheets in the freezer before pressing, so the dough stays cold and keeps its shape. Pump the press until the dough comes out evenly, wipe off the first bit that comes out, then start pressing. Space the cookies about 1 inch apart, since they spread very little. Let them rest on the sheet for a minute or two, then move them to a wire rack."
+    }
+  ],
+  "scaling": {
+    "note": "Oven temperature and bake time don't change. Bake in more sheets or more rounds. If your mixer bowl is too small, mix a double batch in two bowls (our own untested guidance)."
+  },
+  "photos": [],
+  "log": []
+}
