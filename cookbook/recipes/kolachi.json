@@ -153,9 +153,9 @@
           "name": "Walnuts",
           "short": "walnuts",
           "kind": "dry",
-          "qty": 227,
+          "qty": 454,
           "unit": "g",
-          "ref": "2 cups",
+          "ref": "4 cups",
           "est": true
         },
         {
@@ -163,9 +163,9 @@
           "name": "Brown sugar",
           "short": "brown sugar",
           "kind": "dry",
-          "qty": 107,
+          "qty": 213,
           "unit": "g",
-          "ref": "½ cup",
+          "ref": "1 cup",
           "est": true
         },
         {
@@ -173,7 +173,7 @@
           "name": "Milk",
           "short": "milk",
           "kind": "wet",
-          "qty": 0.25,
+          "qty": 0.5,
           "unit": "cup"
         },
         {
@@ -181,7 +181,7 @@
           "name": "Eggs",
           "short": "eggs",
           "kind": "count",
-          "qty": 1,
+          "qty": 2,
           "grams_each": 50,
           "name_one": "Egg",
           "short_one": "egg"
@@ -191,7 +191,7 @@
           "name": "Vanilla",
           "short": "vanilla",
           "kind": "wet",
-          "qty": 1,
+          "qty": 2,
           "unit": "tsp"
         },
         {
@@ -199,7 +199,7 @@
           "name": "Lemon extract",
           "short": "lemon extract",
           "kind": "wet",
-          "qty": 0.25,
+          "qty": 0.5,
           "unit": "tsp"
         }
       ]
@@ -238,8 +238,8 @@
   ],
   "notes": [
     {
-      "title": "⚠ Filling amount",
-      "text": "The card says \"double\" beside the filling heading. The amounts here are as written on the card. It is unclear whether to double them."
+      "title": "Filling amount",
+      "text": "The card lists half these filling amounts and says \"double\" beside them. The doubling is already built in here, so don't double again."
     },
     {
       "title": "Filling method",
