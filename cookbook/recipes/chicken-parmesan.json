@@ -119,6 +119,8 @@
           "qty": 40,
           "unit": "g",
           "ref": "⅓ cup",
+          "ref_qty": 0.3333,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -166,6 +168,8 @@
           "qty": 25,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -176,6 +180,8 @@
           "qty": 50,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true,
           "prep": "The fine, powdery store-bought kind sticks best"
         },

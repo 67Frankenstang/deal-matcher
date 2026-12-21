@@ -71,6 +71,8 @@
           "qty": 133,
           "unit": "g",
           "ref": "⅔ cup",
+          "ref_qty": 0.6667,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -81,6 +83,8 @@
           "qty": 210,
           "unit": "g",
           "ref": "1¾ cups",
+          "ref_qty": 1.75,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -91,6 +95,8 @@
           "qty": 230,
           "unit": "g",
           "ref": "1½ cups",
+          "ref_qty": 1.5,
+          "ref_unit": "cup",
           "est": true,
           "prep": "Don't thaw frozen berries. A cup weighs 140–170 g, so this is a midpoint."
         }

@@ -99,6 +99,8 @@
           "qty": 5,
           "unit": "g",
           "ref": "about 1¾ tsp",
+          "ref_qty": 1.75,
+          "ref_unit": "tsp",
           "est": true,
           "prep": "King Arthur lists 2 tsp instant yeast at 6 g"
         }
@@ -228,6 +230,8 @@
           "qty": 30,
           "unit": "g",
           "ref": "2¼ Tbsp",
+          "ref_qty": 2.25,
+          "ref_unit": "Tbsp",
           "est": true
         },
         {

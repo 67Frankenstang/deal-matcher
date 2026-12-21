@@ -75,7 +75,8 @@ ul.ing input{width:26px;height:26px;margin:1px 0 0;accent-color:var(--acc)}
 ul.ing .q{font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 ul.ing small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
 ul.ing li.done .q,ul.ing li.done .n{opacity:.45;text-decoration:line-through}
-.est{color:var(--acc);font-weight:700;font-size:13px}
+ul.ing .nat{display:block;font-weight:400;font-size:14px;line-height:1.35;color:var(--mute)}
+.estnote{font-size:14px;line-height:1.4;color:var(--mute);margin:0 0 12px}
 ol.steps{list-style:none;padding:0;margin:0;counter-reset:step}
 ol.steps li{counter-increment:step;display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:14px;padding:0 0 16px;font-size:18px;line-height:1.55}
 ol.steps li+li{border-top:1px solid var(--rule);padding-top:16px}
@@ -148,7 +149,6 @@ header .sub a{color:inherit}
  ul.ing li{grid-template-columns:6.4em 1fr}
  h2{color:#000!important}
  .note,.warn{background:#fff;border-left-color:#000}
- .est{color:#000}
  .sph{grid-template-columns:repeat(auto-fill,1.3in)}
  .wrap{max-width:none;padding:0}
  #ings{columns:2;column-gap:24px}
@@ -185,7 +185,11 @@ function qty(it,k){ // -> {q, sub}
  if(it.scale_rate&&k>1)k=1+(k-1)*it.scale_rate; // e.g. 0.5: a double batch gets 1.5x of this item
  const sub=[];
  if(it.kind==="note")return{q:it.text||"",sub};
- if(it.ref&&k===1)sub.push(it.ref);
+ const pr=x=>/^\(/.test(x)?x:"("+x+")";
+ if(it.kind==="dry"&&it.est){ // grams converted from a cup or spoon measure: show the original measure too
+  if(it.ref_qty){if(it.ref_note&&k===1)sub.push(it.ref_note);return{q:gr(it.qty*k),sub,est:true,nat:pr(vol(it.ref_qty*(TSP[it.ref_unit]||1)*k))}}
+  return{q:gr(it.qty*k),sub,est:true,nat:it.ref&&k===1?pr(it.ref):""}}
+ if(it.ref&&k===1)sub.push(pr(it.ref));
  if(it.kind==="dry")return{q:gr(it.qty*k),sub};
  if(it.kind==="count"){const h=x=>it.grams_each?x:Math.max(0.5,Math.round(x*2)/2),n=h(it.qty*k),near=x=>Math.abs(x-Math.round(x))<0.06,f=x=>near(x)?String(Math.round(x)):frac(x);
   if(!near(n)&&it.grams_each)sub.push("≈ "+Math.round(n*it.grams_each)+" g"+(it.grams_label?" "+it.grams_label:""));
@@ -247,7 +251,7 @@ function showRecipe(r){
   <span id="presets">${(r.presets||[]).map(v=>`<button data-v="${v}">${v}</button>`).join(" ")}</span>
   <span class="gap"></span><button id="cook" hidden aria-pressed="false">Keep screen on</button></div>`;
  $("app").innerHTML=`<div id="warn"></div>
- <section><h2>Ingredients</h2><div id="ings"></div></section>
+ <section><h2>Ingredients</h2><p class="estnote" id="estnote" hidden>Amounts marked ≈ were converted to grams from the recipe's original cup or spoon measure, so treat them as estimates. The original amount is shown in parentheses.</p><div id="ings"></div></section>
  <section class="blk"><h2>Method</h2><ol class="steps" id="steps"></ol></section>
  <section class="blk" id="nsec" hidden><h2>Notes</h2><div id="notes"></div></section>
  <section class="blk"><h2>Photos</h2><div id="photos"></div></section>
@@ -266,7 +270,7 @@ ${gh(r)?`<div class="add noprint ghadd"><h3 style="font-size:20px">Add a note or
    <p class="hint" id="fMsg">${API()?"Your note goes to "+esc(book.keeper||"the cookbook keeper")+" first and shows here for everyone once it is approved.":"A new note is saved on this device first. Send it to "+esc(book.keeper||"the cookbook keeper")+" so it can be added for the whole family."}</p>
   </form>`}</section>
  <section class="blk"><h2>Sources</h2><div id="srcs"></div></section>
- <p class="src">Amounts marked <span class="est">est.</span> are gram weights converted from a cup measure, so weigh them and adjust once you have baked it. Recipe file: recipes/${esc(r.id)}.json</p>`;
+ <p class="src">Recipe file: recipes/${esc(r.id)}.json</p>`;
  if($("fBy"))$("fBy").value=store.get("cookbook.name","");photoUI();
  $("dn").onclick=()=>{if(serv>1){serv--;render()}};
  $("up").onclick=()=>{if(serv<200){serv++;render()}};
@@ -333,7 +337,8 @@ function render(){
  const checked=new Set([...document.querySelectorAll("#ings input:checked")].map(i=>i.dataset.id));
  $("ings").innerHTML=r.groups.map(g=>`<div class="igrp"><div class="grp">${esc(g.name)}</div><ul class="ing">`+g.items.map(it=>{
   const o=qty(it,k),q=o.q,sub=o.sub,nm=o.one&&it.name_one?it.name_one:it.name;if(it.prep)sub.push(it.prep);const on=checked.has(it.id);
-  return `<li class="${on?"done":""}"><input type="checkbox" data-id="${esc(it.id)}" ${on?"checked":""} aria-label="Got ${esc(it.name)}"><span class="q">${esc(q)}</span><span class="n">${esc(nm)}${it.est?' <span class="est">est.</span>':""}${sub.length?`<small>${esc(sub.join(" · "))}</small>`:""}</span></li>`}).join("")+"</ul></div>").join("");
+  return `<li class="${on?"done":""}"><input type="checkbox" data-id="${esc(it.id)}" ${on?"checked":""} aria-label="Got ${esc(it.name)}"><span class="q">${o.est?"≈ ":""}${esc(q)}${o.nat?`<span class="nat">${esc(o.nat)}</span>`:""}</span><span class="n">${esc(nm)}${sub.length?`<small>${esc(sub.join(" · "))}</small>`:""}</span></li>`}).join("")+"</ul></div>").join("");
+ $("estnote").hidden=!r.groups.some(g=>g.items.some(it=>it.est));
  $("steps").innerHTML=r.steps.map((s,i)=>{const sc=stepSec(s);return `<li>${sc?`<h3 class="sec">${esc(sc)}</h3>`:""}<div class="stx">${fill(stepText(s),r,k)}${stepFigs(s,i)}</div></li>`}).join("");
  $("notes").innerHTML=(r.notes||[]).map(n=>`<div class="note"><b>${esc(n.title)}.</b> ${fill(n.text,r,k)}</div>`).join("");$("nsec").hidden=!(r.notes&&r.notes.length);
  $("warn").innerHTML=k!==1&&r.scaling&&r.scaling.note?`<div class="warn"><b>Scaled to ${Math.round(k*100)/100}× the tested batch.</b> ${esc(r.scaling.note)}</div>`:"";

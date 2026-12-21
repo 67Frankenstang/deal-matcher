@@ -62,6 +62,8 @@
           "qty": 330,
           "unit": "g",
           "ref": "2¾ cups",
+          "ref_qty": 2.75,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -72,6 +74,8 @@
           "qty": 50,
           "unit": "g",
           "ref": "¼ cup",
+          "ref_qty": 0.25,
+          "ref_unit": "cup",
           "est": true
         }
       ]
@@ -156,6 +160,8 @@
           "qty": 107,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true,
           "prep": "⚠ The source doesn't say light or dark, or packed. Weight assumes packed."
         },
@@ -183,6 +189,8 @@
           "qty": 28,
           "unit": "g",
           "ref": "¼ cup",
+          "ref_qty": 0.25,
+          "ref_unit": "cup",
           "est": true,
           "optional": true,
           "prep": "DeWayne's addition. Use more or less to taste."
@@ -195,6 +203,8 @@
           "qty": 28,
           "unit": "g",
           "ref": "¼ cup",
+          "ref_qty": 0.25,
+          "ref_unit": "cup",
           "est": true,
           "optional": true,
           "prep": "DeWayne's addition. Use more or less to taste."

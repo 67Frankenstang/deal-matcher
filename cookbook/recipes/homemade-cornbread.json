@@ -60,6 +60,8 @@
           "qty": 120,
           "unit": "g",
           "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -70,6 +72,8 @@
           "qty": 138,
           "unit": "g",
           "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -80,6 +84,8 @@
           "qty": 132,
           "unit": "g",
           "ref": "⅔ cup",
+          "ref_qty": 0.6667,
+          "ref_unit": "cup",
           "est": true
         },
         {

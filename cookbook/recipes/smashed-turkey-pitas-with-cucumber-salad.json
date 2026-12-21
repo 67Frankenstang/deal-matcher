@@ -77,6 +77,8 @@
           "qty": 70,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true
         },
         {

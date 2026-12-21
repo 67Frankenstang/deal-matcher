@@ -70,6 +70,8 @@
           "qty": 50,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true,
           "prep": "The fine, powdery kind. The author found shredded doesn't coat evenly."
         }

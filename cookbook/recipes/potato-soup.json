@@ -75,6 +75,8 @@
           "qty": 75,
           "unit": "g",
           "ref": "10 Tbsp",
+          "ref_qty": 10,
+          "ref_unit": "Tbsp",
           "est": true
         },
         {
@@ -94,6 +96,8 @@
           "qty": 113,
           "unit": "g",
           "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -104,6 +108,8 @@
           "qty": 113,
           "unit": "g",
           "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": true
         }
       ]
@@ -230,6 +236,8 @@
           "qty": 240,
           "unit": "g",
           "ref": "2 cups",
+          "ref_qty": 2,
+          "ref_unit": "cup",
           "est": true,
           "prep": "Just enough to make a dough you can pinch"
         },

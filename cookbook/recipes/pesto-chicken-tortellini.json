@@ -124,6 +124,8 @@
           "qty": 15,
           "unit": "g",
           "ref": "2 Tbsp",
+          "ref_qty": 2,
+          "ref_unit": "Tbsp",
           "est": true
         }
       ]
@@ -165,6 +167,8 @@
           "qty": 55,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true,
           "prep": "Coarsely chopped; save the oil from the jar"
         },

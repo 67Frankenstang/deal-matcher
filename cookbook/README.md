@@ -17,8 +17,8 @@ A static recipe site. One page (`index.html`) renders every recipe from a JSON f
 
 Volumes are US units only (`tsp`, `Tbsp`, `cup`); the page never shows millilitres. Convert a metric source to US volume and put the source's own measure in `ref`. `yield.label` replaces "Makes N" when a recipe scales by something other than servings, such as turkey weight.
 
-- `est: true` marks a gram weight converted from a cup measure.
-- `ref` is the original measure, shown at base size only. It shows for any item, not just dry.
+- `est: true` marks a gram weight converted from a cup or spoon measure. The page shows it as `≈ 330 g` with the original measure in parentheses under it, e.g. `(2¾ cups)`, and a note above the ingredient list explains the ≈.
+- `ref` is the original measure as written. For an `est` item also give `ref_qty` (a number) and `ref_unit` (`tsp`, `Tbsp` or `cup`): the parenthesised measure is computed from them, so it scales with the batch. `ref_note` holds extra text such as `printed: ½ cup`, shown under the name at base size only. For any other item, `ref` shows in parentheses under the name at base size only.
 - `qty_max` makes a range. `packet` shows yeast packets.
 - `scale_rate` slows how an item grows when the batch gets bigger: with `0.5`, a double batch gets 1½ times that item. Smaller batches still scale normally.
 - Write step amounts as `{id}` so they scale. Wrap words in `**double asterisks**` to bold them in a step or note. `derived` holds counts such as pieces of dough.

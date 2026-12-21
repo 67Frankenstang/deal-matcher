@@ -69,6 +69,9 @@
           "qty": 320,
           "unit": "g",
           "ref": "2 cups (printed: 1 cup); DeWayne doubles it",
+          "ref_qty": 2,
+          "ref_unit": "cup",
+          "ref_note": "printed: 1 cup; DeWayne doubles it",
           "est": true
         },
         {
@@ -100,6 +103,9 @@
           "qty": 226,
           "unit": "g",
           "ref": "2 cups shredded (printed: 1 cup); DeWayne doubles it",
+          "ref_qty": 2,
+          "ref_unit": "cup",
+          "ref_note": "printed: 1 cup; DeWayne doubles it",
           "est": true
         }
       ]
@@ -199,6 +205,8 @@
           "qty": 160,
           "unit": "g",
           "ref": "1 cup chopped",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -231,6 +239,8 @@
           "qty": 30,
           "unit": "g",
           "ref": "1/4 cup",
+          "ref_qty": 0.25,
+          "ref_unit": "cup",
           "est": true
         },
         {

@@ -152,6 +152,9 @@
           "qty": 113,
           "unit": "g",
           "ref": "1 cup (printed: ½ cup)",
+          "ref_qty": 1,
+          "ref_unit": "cup",
+          "ref_note": "printed: ½ cup",
           "est": true,
           "prep": "Shredded"
         },
@@ -163,6 +166,8 @@
           "qty": 39,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true,
           "prep": "Sliced"
         },

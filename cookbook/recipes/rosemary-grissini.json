@@ -62,6 +62,8 @@
           "qty": 360,
           "unit": "g",
           "ref": "3 cups",
+          "ref_qty": 3,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -72,6 +74,8 @@
           "qty": 81.5,
           "unit": "g",
           "ref": "½ cup",
+          "ref_qty": 0.5,
+          "ref_unit": "cup",
           "est": true,
           "prep": "Plus extra for dusting the pans"
         }
@@ -156,6 +160,8 @@
           "qty": 25,
           "unit": "g",
           "ref": "¼ cup",
+          "ref_qty": 0.25,
+          "ref_unit": "cup",
           "est": true,
           "optional": true,
           "prep": "Or the same volume of grated cheddar, about 28 g at base size"
@@ -220,7 +226,7 @@
     },
     {
       "title": "Weights",
-      "text": "Gram figures marked est. are converted from the book's cups with King Arthur Baking's weight chart: all-purpose flour 120 g per cup, semolina 163 g per cup. Cup-to-gram conversion varies about ±5% with how the cup is filled."
+      "text": "Gram figures marked ≈ are converted from the book's cups with King Arthur Baking's weight chart: all-purpose flour 120 g per cup, semolina 163 g per cup. Cup-to-gram conversion varies about ±5% with how the cup is filled."
     }
   ],
   "scaling": {

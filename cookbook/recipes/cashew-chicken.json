@@ -61,6 +61,8 @@
           "qty": 370,
           "unit": "g",
           "ref": "2 cups uncooked",
+          "ref_qty": 2,
+          "ref_unit": "cup",
           "est": true,
           "prep": "Cook by the package directions; start it first."
         }

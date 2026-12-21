@@ -62,6 +62,8 @@
           "qty": 480,
           "unit": "g",
           "ref": "4 cups",
+          "ref_qty": 4,
+          "ref_unit": "cup",
           "est": true
         },
         {

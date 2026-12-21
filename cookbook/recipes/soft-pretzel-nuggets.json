@@ -69,6 +69,8 @@
           "qty": 480,
           "unit": "g",
           "ref": "4 cups",
+          "ref_qty": 4,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -79,6 +81,8 @@
           "qty": 25,
           "unit": "g",
           "ref": "2 Tbsp",
+          "ref_qty": 2,
+          "ref_unit": "Tbsp",
           "est": true
         },
         {

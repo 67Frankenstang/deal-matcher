@@ -94,6 +94,8 @@
           "qty": 7,
           "unit": "g",
           "ref": "½ Tbsp",
+          "ref_qty": 0.5,
+          "ref_unit": "Tbsp",
           "est": true
         }
       ]

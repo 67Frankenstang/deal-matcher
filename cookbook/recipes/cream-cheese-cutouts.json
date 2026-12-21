@@ -75,6 +75,8 @@
           "qty": 240,
           "unit": "g",
           "ref": "2 cups",
+          "ref_qty": 2,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -85,6 +87,8 @@
           "qty": 198,
           "unit": "g",
           "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": true
         },
         {

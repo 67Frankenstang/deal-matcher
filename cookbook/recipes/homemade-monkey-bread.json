@@ -211,6 +211,8 @@
           "qty": 57,
           "unit": "g",
           "ref": "4 Tbsp",
+          "ref_qty": 4,
+          "ref_unit": "Tbsp",
           "est": true
         },
         {
@@ -221,6 +223,8 @@
           "qty": 71,
           "unit": "g",
           "ref": "⅓ cup",
+          "ref_qty": 0.3333,
+          "ref_unit": "cup",
           "est": true,
           "prep": "From King Arthur's 213 g per packed cup"
         },

@@ -88,6 +88,8 @@
           "qty": 50,
           "unit": "g",
           "ref": "¼ cup",
+          "ref_qty": 0.25,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -126,6 +128,8 @@
           "qty": 780,
           "unit": "g",
           "ref": "6½ cups",
+          "ref_qty": 6.5,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -156,6 +160,8 @@
           "qty": 454,
           "unit": "g",
           "ref": "4 cups",
+          "ref_qty": 4,
+          "ref_unit": "cup",
           "est": true
         },
         {
@@ -166,6 +172,8 @@
           "qty": 213,
           "unit": "g",
           "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": true
         },
         {

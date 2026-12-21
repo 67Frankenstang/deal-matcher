@@ -55,6 +55,8 @@
           "qty": 120,
           "unit": "g",
           "ref": "1 cup",
+          "ref_qty": 1,
+          "ref_unit": "cup",
           "est": false,
           "prep": ""
         }
