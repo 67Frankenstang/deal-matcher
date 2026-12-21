@@ -1,7 +1,7 @@
 {
   "cookbook": "Acree Family Cookbook",
   "keeper": "DeWayne",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "categories": [
     {
       "id": "breads",
@@ -58,7 +58,8 @@
     "old-charleston-shrimp-and-grits",
     "homemade-cornbread",
     "soft-pretzel-nuggets",
-    "cashew-chicken"
+    "cashew-chicken",
+    "asiago-chicken-with-bacon-cream-sauce"
   ],
   "notes_api": "https://script.google.com/macros/s/AKfycbyGqbhnL8NINSw7Jvs53YbOeQQivnUvxnaTjUQRe5mGwim2jT8qq8Y-qlNgWnrBrRC0/exec"
 }
