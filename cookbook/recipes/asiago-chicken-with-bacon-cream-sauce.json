@@ -128,6 +128,14 @@
       "name": "To finish",
       "items": [
         {
+          "id": "cornstarch",
+          "name": "Cornstarch",
+          "short": "cornstarch",
+          "kind": "small",
+          "qty": 2,
+          "unit": "Tbsp"
+        },
+        {
           "id": "halfhalf",
           "name": "Half-and-half",
           "short": "half-and-half",
@@ -135,14 +143,6 @@
           "qty": 2,
           "unit": "cup",
           "ref": "printed: 1 cup"
-        },
-        {
-          "id": "cornstarch",
-          "name": "Cornstarch",
-          "short": "cornstarch",
-          "kind": "small",
-          "qty": 2,
-          "unit": "Tbsp"
         },
         {
           "id": "asiago",
@@ -200,7 +200,8 @@
       "section": "Finish the sauce",
       "text": "Lift out the chicken and **every lemon slice**. **Leaving any lemon in the pan turns the sauce sour.**"
     },
-    "In a small bowl, take a few spoonfuls from {halfhalf} and whisk in {cornstarch} while the cream is cold, until smooth. Pour the rest of the half-and-half into the skillet and bring it to a gentle boil, scraping the pan. Whisk in the cornstarch mixture and cook for about 1 minute, until thick.",
+    "Right after the lemon comes out, thicken the sauce base. In a small bowl, whisk {cornstarch} into a few cold spoonfuls taken from {halfhalf} until smooth, then whisk that into the simmering stock and cook for about 1 minute, until it thickens.",
+    "Pour in the rest of the half-and-half and bring it to a gentle boil, stirring and scraping the pan.",
     "Lower the heat and stir in {asiago} until it melts, about 30 seconds. Stir in {mushrooms}, return the chicken to the pan, and simmer gently for a few minutes until the mushrooms are tender and the chicken is warmed through.",
     {
       "section": "Serve",
@@ -218,7 +219,7 @@
     },
     {
       "title": "Cornstarch",
-      "text": "A faint pencil note says 1 tsp cornstarch; the darker one by the ingredients says 2 Tbsp, which is used here. The card doesn't say when to add it, so the timing is our assumption. If you like a thinner sauce, start with half of the cornstarch mixture."
+      "text": "A faint pencil note says 1 tsp cornstarch; the darker one by the ingredients says 2 Tbsp, which is used here. It goes in right after the lemon slices come out. Mixing it with cold half-and-half first keeps it from clumping. If you like a thinner sauce, start with half of the cornstarch mixture."
     }
   ],
   "scaling": {
